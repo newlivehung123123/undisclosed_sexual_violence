@@ -1,0 +1,53 @@
+item,where
+1,Title
+2,Abstract
+3a,Introduction
+3b,Introduction
+3c,Introduction
+4,"Introduction, research questions and hypotheses"
+5a,"Methods, data"
+5b,"Methods, data and Table 1"
+6a,"Methods, data"
+6b,"Methods, data"
+6c,Not applicable. No treatment is studied
+7,"Methods, measures and Tables S3 to S6"
+8a,"Methods, measures and Table S3"
+8b,"Methods, measures"
+8c,Not applicable. Outcome and predictors come from one interview
+9a,"Methods, measures and Table S4"
+9b,"Methods, measures and Table S4"
+9c,Not applicable. Predictors are answers to closed questions
+10,"Methods, statistical power and the table on power"
+11,"Methods, measures and Table S6"
+12a,"Methods, models"
+12b,"Methods, measures and Table S4"
+12c,"Methods, models and the table on penalties"
+12d,"Methods, models"
+12e,"Methods, models and hypothesis tests"
+12f,"Methods, correction for women who never told anyone"
+12g,"Methods, models"
+13,Not applicable. No class imbalance method is used
+14,"Methods, hypothesis tests"
+15,"Methods, models"
+16,"Methods, sensitivity checks"
+17,Compliance with Ethical Standards
+18a,Declarations
+18b,Declarations
+18c,"Methods, hypothesis tests"
+18d,Not registered
+18e,Declarations
+18f,Declarations
+19,Declarations
+20a,Table 1 and Table S5
+20b,Table 2
+20c,Table 1
+21,Table 1 and Table S5
+22,Table of coefficients and public Python code
+23a,"Tables of accuracy, risk rank and flagged women by country"
+23b,Table 3 and the tables of results by country
+24,Table 5
+25,Discussion
+26,"Discussion, limitations"
+27a,"Discussion, limitations"
+27b,Discussion
+27c,Discussion

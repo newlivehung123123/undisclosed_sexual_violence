@@ -1,0 +1,7 @@
+# DHS microdata may not be redistributed
+data_raw/
+data/
+drafts/
+notes/
+.DS_Store
+__pycache__/
