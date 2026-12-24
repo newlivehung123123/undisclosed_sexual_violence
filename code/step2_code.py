@@ -4,6 +4,7 @@ Output: data/women.parquet, one row per woman interviewed about violence.
 Missing answers keep their own category in the predictors and are counted in a log.
 """
 import json
+from pathlib import Path
 import numpy as np, pandas as pd
 import config as C
 
@@ -174,6 +175,25 @@ def code_survey(stem, country, iso, years):
     return o, log, source
 
 
+def compare_sampling(sources):
+    """Women, primary sampling units and strata of ALL women in each file beside the numbers in the national report (report_sampling.csv)."""
+    r = pd.read_csv(Path(__file__).with_name("report_sampling.csv")).set_index("file")
+    rows = []
+    for stem, source in sources.items():
+        info = json.loads((C.DATA / "extract" / f"{stem}_labels.json").read_text())
+        s = info.get("sampling")
+        if s is None:
+            continue
+        row = dict(file=stem, women_file=info["all_women"], women_report=r.women[stem], units_file=s["V021"], units_report=r.units[stem],
+                   strata_V022=s["V022"], strata_V023=s["V023"], strata_region_residence=s["V024 and V025"],
+                   source=source, strata_file=s[source], strata_report=r.strata[stem])
+        for k in ("women", "units", "strata"):
+            a, b = row[f"{k}_file"], row[f"{k}_report"]
+            row[f"{k}_check"] = "not in the report" if pd.isna(b) else "same" if a == b else "different"
+        rows.append(row)
+    return pd.DataFrame(rows)
+
+
 if __name__ == "__main__":
     done = [code_survey(s, c, i, y) for s, _, c, i, y in C.SURVEYS if (C.DATA / "extract" / f"{s}.parquet").exists()]
     w = pd.concat([o for o, *_ in done], ignore_index=True)
@@ -182,6 +202,13 @@ if __name__ == "__main__":
     units = w.groupby(["file", "stratum"]).psu.nunique()
     pd.DataFrame([dict(file=o.file.iloc[0], source=s, strata=len(units[o.file.iloc[0]]), units=int(units[o.file.iloc[0]].sum()),
                        strata_with_one_unit=int((units[o.file.iloc[0]] == 1).sum())) for o, _, s in done]).to_csv(C.TAB / "log_strata.csv", index=False)
+    x = compare_sampling({o.file.iloc[0]: s for o, _, s in done})
+    if len(x):
+        x.to_csv(C.TAB / "log_sampling.csv", index=False)
+        print("Numbers that differ from the national report:")
+        for k in ("women", "units", "strata"):
+            for q in x[x[f"{k}_check"] == "different"].itertuples():
+                print(f"  {q.file}: {k} {getattr(q, k + '_file')} in the file, {getattr(q, k + '_report'):.0f} in the report")
     steps = w.groupby(["country", "file"]).agg(
         interviewed=("sv", "size"), sexual_violence=("sv", "sum"), sexual_only=("sv_only", "sum"),
         violence_missing=("sv", lambda x: int(x.isna().sum())),

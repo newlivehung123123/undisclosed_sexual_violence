@@ -1,0 +1,19 @@
+file,report,women,units,strata,pages,note
+AFIR71,FR323,29461,,,,number of women from the DHS API; no text of the report at hand
+KHIR73,FR312,17578,611,38,"27, 30, 31, 304",
+KHIR82,FR377,19496,709,49,"32, 37, 427, 434",
+IAIR52,FRIND3,124385,,,30,the report gives no total for the primary sampling units or the strata
+IAIR74,FR339,699686,28522,,"33, 40",28586 units selected and 28522 completed; no total for the strata
+IAIR7E,FR375,724115,30198,,"38, 48",30456 units selected and 30198 completed; no total for the strata
+MMIR71,FR324,12885,441,30,"24, 33, 34, 333, 340",442 units selected and 441 completed
+NPIR61,FR257,12674,289,25,"16, 32, 34",
+NPIR7H,FR336,12862,383,14,"38, 46, 424, 430",
+NPIR82,FR379,14845,476,14,"41, 47, 48, 570, 578",
+PKIR71,FR354,15068,561,16,"42, 47, 388, 396",580 units selected and 561 completed; women are 12364 in Pakistan and 1720 in Azad Jammu and Kashmir and 984 in Gilgit Baltistan
+PGIR71,FR364,15198,767,43,"30, 35, 36, 38, 360",800 units selected and 767 completed
+PHIR52,FR224,13594,794,,"20, 31, 33, 261",792 units used for the sampling errors; no total for the strata
+PHIR61,FR294,16155,800,,"22, 23, 233, 241",strata are region by urban and rural residence and the report gives no total
+PHIR71,FR347,25074,1250,117,"26, 31, 286, 292",
+PHIR82,FR381,27821,1247,117,"32, 40, 424, 432",
+TLIR61,FR235,13137,455,26,"24, 38, 288, 295",
+TLIR71,FR329,12607,,,,number of women from the DHS API; no text of the report at hand

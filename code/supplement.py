@@ -294,10 +294,22 @@ def write(save, t, h, est, wmean, W):
          "One characteristic at a time means that the regression has the characteristic and the survey indicators, and also the indicators of marital status when the characteristic is no say in household decisions. SE is the bootstrap standard error, and the p-values are not adjusted.")
     if (C.TAB / "log_strata.csv").exists():
         x = read("log_strata.csv").set_index("file").reindex([f[0] for f in C.SURVEYS]).dropna().reset_index()
-        x = pd.DataFrame({"Country": x.file.map({f[0]: f[2] for f in C.SURVEYS}), "Survey": x.file.map({f[0]: f[4] for f in C.SURVEYS}), "DHS variable for the strata": x.source,
-                          **{l: x[c].map(lambda v: f"{int(v):,}") for c, l in (("strata", "Strata"), ("units", "Primary sampling units"), ("strata_with_one_unit", "Strata with one unit"))}})
-        save("table_S64", x, "Strata and primary sampling units in the 18 surveys",
-             "Strata are taken from variable V022, from variable V023 when V022 is empty or has a single value, and from region and urban or rural residence when neither variable gives more than one stratum. Strata with one primary sampling unit are joined to one stratum within the survey before the bootstrap samples are drawn.")
+        whole = lambda v: "" if pd.isna(v) else f"{int(v):,}"
+        cols = {"Country": x.file.map({f[0]: f[2] for f in C.SURVEYS}), "Survey": x.file.map({f[0]: f[4] for f in C.SURVEYS})}
+        note = ""
+        if (C.TAB / "log_sampling.csv").exists():
+            r = read("log_sampling.csv").set_index("file").reindex(x.file).reset_index()
+            for c, l in (("women", "Women"), ("units", "Primary sampling units"), ("strata", "Strata")):
+                cols[f"{l}, data file"], cols[f"{l}, report"] = r[f"{c}_file"].map(whole), r[f"{c}_report"].map(whole)
+            note = (" The columns “data file” count all women in the file, women outside the violence module included, and the columns “report” hold the totals in the final report of the survey (see Table S47). "
+                    "Women are the women interviewed, and primary sampling units are the units with completed fieldwork. An empty entry means that I found no total in the final report. "
+                    "The numbers of women in Afghanistan in 2015 and Timor-Leste in 2016 come from the DHS Program (ICF, 2026) instead of the final reports. The columns “violence module” count only women in the violence module.")
+        cols["DHS variable for the strata"] = x.source
+        if not note:
+            cols["Strata, violence module"] = x.strata.map(whole)
+        cols["Primary sampling units, violence module"], cols["Strata with one unit, violence module"] = x.units.map(whole), x.strata_with_one_unit.map(whole)
+        save("table_S64", pd.DataFrame(cols), "Strata and primary sampling units in the 18 surveys",
+             "Strata are taken from variable V022, from variable V023 when V022 is empty or has a single value, and from region and urban or rural residence when neither variable gives more than one stratum. Strata with one primary sampling unit are joined to one stratum within the survey before the bootstrap samples are drawn." + note)
     more = pd.read_csv(f, index_col=0) if (f := C.TAB / "check_other_corrections.csv").exists() else t.iloc[:0]
     x = pd.concat([t, more.loc[[i for i in more.index if i not in t.index]]])
     rows = []

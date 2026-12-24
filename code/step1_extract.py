@@ -39,9 +39,14 @@ def read_survey(stem):
         cols = {c.upper(): c for c in meta.column_names}
         want = [cols[k] for k in C.KEEP if k in cols]
         parts, n_all = [], 0
+        seen = {k: set() for k in ("V021", "V022", "V023", "V024 and V025")}   # sampling variables of all women, for the comparison with the report
         for df, _ in pyreadstat.read_file_in_chunks(pyreadstat.read_sav, str(sav), chunksize=200_000, usecols=want):
             df.columns = [c.upper() for c in df.columns]
             n_all += len(df)
+            for k in seen:
+                if k in df:
+                    seen[k].update(df[k].dropna().unique())
+            seen["V024 and V025"].update((df["V024"] * 10 + df["V025"]).dropna().unique())
             parts.append(df[df["V044"] == 1])
         d = pd.concat(parts, ignore_index=True)
         d.insert(0, "FILE", stem)
@@ -50,7 +55,8 @@ def read_survey(stem):
         (C.DATA / "extract").mkdir(exist_ok=True)
         d.to_parquet(C.DATA / "extract" / f"{stem}.parquet")
         (C.DATA / "extract" / f"{stem}_labels.json").write_text(json.dumps(
-            dict(all_women=n_all, module_women=len(d), missing_columns=[k for k in C.KEEP if k not in cols],
+            dict(all_women=n_all, module_women=len(d), sampling={k: len(v) for k, v in seen.items()},
+                 missing_columns=[k for k in C.KEEP if k not in cols],
                  labels=labels, values=values), ensure_ascii=False, indent=1))
         return stem, len(d), f"{n_all} women in the file"
     finally:
