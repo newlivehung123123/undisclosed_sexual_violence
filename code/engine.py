@@ -123,7 +123,8 @@ class Study:
         near = self.cache.get((family, j)) if self.borrow else None
         if boot and old is not None:
             # start from the full-sample solution plus the movement of the related model in this bootstrap sample
-            b0, b, H, sd = old
+            b0, b, H, _ = old
+            sd = enet.spread(self.Z, w / w[tr].sum(), tr, self.k)      # as in a complete refit
             m = self.moved.get((family, j), (0.0, 0.0))
             b0, b, _ = enet.fit(self.Z, y, w, tr, self.k, self.lam, self.a, start=(b0 + m[0], b + m[1]), H=H, sd=sd,
                                 tol=1e-6, step_tol=3e-3)

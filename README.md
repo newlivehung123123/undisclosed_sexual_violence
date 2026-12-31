@@ -53,9 +53,9 @@ python3 code/tests/make_simulated_files.py FOLDER 0.2 published
 DHS_ROOT=FOLDER python3 code/step1_extract.py
 ```
 
-- `test_coding.py` checks the coding of violence and telling on 19 invented women.
+- `test_coding.py` checks the coding of violence and telling on 23 invented women.
 - `test_enet.py` checks the elastic-net estimates.
-- `test_bootstrap_fits.py` compares the faster fits of the bootstrap with full fits.
+- `test_bootstrap_fits.py` compares the faster fits of the bootstrap with full fits. The average risk ranks may differ by less than 0.05 points.
 - `test_table2.py` checks that Table 2 equals the average of the nine country means, computed again from the survey weights.
 - `test_saved_pieces.py` checks that saved bootstrap pieces are not used again after a change in the data or the settings.
 
