@@ -155,7 +155,7 @@ def survey(j, stem, country, root=None, scale=1.0, scen="published", rep=0):
         d["D105K"], lab["D105K"] = code(marr & (rng.random(n) < .03)), "CS Ever tried or attempted to force sexual intercourse"
         d["D105L"], lab["D105L"] = code(marr & (rng.random(n) < .03)), "CS Ever persuaded or threatened to have sexual intercourse"
         for a, b in (("A", "physically"), ("B", "verbally")):
-            d[f"D119{a}"], lab[f"D119{a}"] = np.where(v | pv, rng.random(n) < .25, np.nan), f"CS Fought back {b}"
+            d[f"S1133{a}"], lab[f"S1133{a}"] = np.where(v | pv, rng.random(n) < .25, np.nan), f"Fought back {b}"
     elif stem not in ("IAIR52", "NPIR61", "TLIR61"):
         d["D105K"], lab["D105K"] = code(items["I"] & (k == 1)), "Ever been physically forced to perform sexual acts respondent didn't want to"
     d["D108"] = np.where(marr, by_partner * 1., np.nan)

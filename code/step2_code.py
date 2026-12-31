@@ -95,9 +95,12 @@ def code_survey(stem, country, iso, years):
 
     # ---- telling
     # Philippines 2008 lists "fought back" among the sources of help, and fighting back is neither help nor telling
-    fought = [k for k in C.D119 if any(t in (info["labels"].get(k) or "").lower() for t in FOUGHT)]
+    fought = [k for k in C.D119 + C.FOUGHT_BACK if k in d and any(t in (info["labels"].get(k) or "").lower() for t in FOUGHT)]
     src = [k for k in C.D119 if k in d and k != "D119Y" and k not in fought]
-    helped = (d[src] == 1).any(axis=1) if src else pd.Series(False, index=d.index)
+    named = (d[src] == 1).any(axis=1) if src else pd.Series(False, index=d.index)
+    # "sought help from no one" (Y) equal to 0 means that the woman sought help, also when the file gives no source
+    unnamed = (col(d, "D119Y") == 0) & ~named & ~(d[fought] == 1).any(axis=1)
+    helped = named | unnamed
     asked = d[[k for k in C.D119 if k in d]].notna().any(axis=1)
     told = col(d, "D128") == 1
     not_told = col(d, "D128") == 0
@@ -169,6 +172,10 @@ def code_survey(stem, country, iso, years):
     o["widowed"], o["never"] = (ms == "widowed").astype(float), never.astype(float)
     o["nocash"] = 1 - o["cash_12m"]
     o["nosay"] = np.where(~union, 0., np.where(o["p_say"] == "missing", np.nan, (o["p_say"] == "none").astype(float)))
+    # ---- used only for the comparison with the DHS tables, which count forced first intercourse and fighting back
+    o["first_forced"] = (col(d, "D123") == 2).astype(float)
+    o["help_or_fought"] = np.where(helped | (d[fought] == 1).any(axis=1), 1., 0.)
+    o["source_unknown"] = unnamed.astype(float)
     log = [dict(file=stem, variable=k, label=info["labels"][k], used_as=use)
            for ks, use in ((acts, "forced sexual act"), (other_physical, "physical act"), (attempts, "attempt, not counted"),
                            (src, "source of help"), (fought, "fought back, not counted")) for k in ks if k in info["labels"]]
@@ -213,6 +220,7 @@ if __name__ == "__main__":
         interviewed=("sv", "size"), sexual_violence=("sv", "sum"), sexual_only=("sv_only", "sum"),
         violence_missing=("sv", lambda x: int(x.isna().sum())),
         telling_missing=("told", lambda x: int((x.isna() & (w.loc[x.index, "sv"] == 1)).sum())),
+        help_source_unknown=("source_unknown", lambda x: int(((x == 1) & (w.loc[x.index, "sv"] == 1)).sum())),
         zero_weight=("dweight", lambda x: int((~(x > 0)).sum()))).reset_index()
     keep = (w["dweight"] > 0) & w["sv"].notna() & ~((w["sv"] == 1) & w["told"].isna())
     steps["analysed"] = w[keep].groupby(["country", "file"]).size().values
@@ -220,5 +228,6 @@ if __name__ == "__main__":
     preds = [c for c in w if c[:2] in ("p_", "q_")]
     miss = w.groupby("file")[preds].agg(lambda x: 100 * (x == "missing").mean()).T
     miss.to_csv(C.TAB / "log_missing_answers.csv")
-    w[keep].reset_index(drop=True).to_parquet(C.DATA / "women.parquet")
+    w.loc[w["dweight"] > 0, ["file", "dweight", "sv", "pv", "told", "first_forced", "help_or_fought"]].to_parquet(C.DATA / "comparison.parquet")
+    w[keep].drop(columns=["first_forced", "help_or_fought", "source_unknown"]).reset_index(drop=True).to_parquet(C.DATA / "women.parquet")
     print(steps.to_string(index=False)); print("women analysed:", int(keep.sum()))

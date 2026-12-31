@@ -16,13 +16,13 @@ LABELS = {"D105H": "Ever been physically forced into unwanted sex by husband/par
           "D105K": "Ever been physically forced to perform sexual acts respondent didn't want to",
           "D105L": "Ever tried or attempted to force sexual intercourse",
           "D119A": "Source of help: own family", "D119B": "Source of help: fought back", "D119XE": "Source of help: police",
-          "D119Y": "Source of help: no one"}
+          "D119Y": "Source of help: no one", "S1133A": "Fought back physically", "S1133B": "Fought back verbally"}
 BASE = dict(V012=30, V013=4, V021=1, V022=1, V023=1, V024=1, V025=1, D005=1_000_000, V005=1_000_000, V044=1, V106=1, V133=5, V155=2, V190=3,
             V201=2, V213=0, V501=1, V502=1, V511=20, V714=1, V731=1, V741=1, V743A=1, V743B=2, V743D=4, V744A=0, V744B=0, V744C=1, V744D=0,
             V744E=0, V157=0, V158=2, V159=3, V467B=1, V467C=2, V467D=0, V467F=1, V730=35, V701=1, V705=2, D113=1, D114=1, D121=0,
             D101A=0, D101B=1, D101C=1, D101D=1, D101E=0, D108=0, D105A=0, D105B=0, D105C=0, D105D=0, D105E=0, D105F=0, D105G=0,
             D105H=0, D105I=0, D105K=0, D105L=0, D124=0, D125=0, D115Y=1, D118Y=1,
-            D119A=np.nan, D119B=np.nan, D119XE=np.nan, D119Y=np.nan, D128=np.nan)
+            D119A=np.nan, D119B=np.nan, D119XE=np.nan, D119Y=np.nan, D128=np.nan, S1133A=np.nan, S1133B=np.nan, D123=np.nan)
 HELP0 = dict(D119A=0, D119B=0, D119XE=0, D119Y=1)
 WOMEN = {                       # what is changed from BASE, and what the coded row must hold
     "no violence": ({}, dict(sv=0, pv=0)),
@@ -34,6 +34,10 @@ WOMEN = {                       # what is changed from BASE, and what the coded 
     "asked family for help": (dict(D105H=1, D105A=1, **{**HELP0, "D119A": 1, "D119Y": 0}), dict(sv=1, pv=1, sv_only=0, told=1, told_formal=0)),
     "went to the police": (dict(D105I=1, **{**HELP0, "D119XE": 1, "D119Y": 0}), dict(sv=1, told=1, told_formal=1)),
     "fought back only": (dict(D105H=1, D128=0, **{**HELP0, "D119B": 1, "D119Y": 0}), dict(sv=1, told=0, told_formal=0)),
+    "sought help, source not in the file": (dict(D105H=1, **{**HELP0, "D119Y": 0}), dict(sv=1, told=1, sought_help=1, told_formal=0)),
+    "fought back in a question of its own": (dict(D105H=1, S1133A=1, S1133B=0, **{**HELP0, "D119Y": 0}), dict(sv=1, told=np.nan, sought_help=0, help_or_fought=1)),
+    "forced first intercourse only": (dict(D123=2), dict(sv=0, first_forced=1)),
+    "refused the question on sexual acts": (dict(D125=3), dict(sv=0)),
     "no say": (dict(V743A=4, V743B=5, V743D=4), dict(nosay=1, p_say="none")),
     "say in two decisions": ({}, dict(nosay=0, p_say="two")),
     "works without cash": (dict(V741=0), dict(nocash=1, p_work="works, no cash")),

@@ -136,21 +136,25 @@ def write(save, t, h, est, wmean, W):
          "A missing answer has its own category. No predictor asks about violence that a woman experienced herself. The models also hold an indicator for every survey.")
     x = read("log_sample_steps.csv")
     x["Survey"] = x.file.map({f[0]: f[4] for f in C.SURVEYS})
-    x = x[["country", "Survey", "interviewed", "sexual_violence", "sexual_only", "violence_missing", "telling_missing", "zero_weight", "analysed"]]
+    x = x[["country", "Survey", "interviewed", "sexual_violence", "sexual_only", "violence_missing", "telling_missing", "help_source_unknown", "zero_weight", "analysed"]]
     x = pd.concat([x.iloc[:, :2], x.iloc[:, 2:].map(lambda v: "" if pd.isna(v) else f"{int(v):,}")], axis=1)
-    save(s(), x.set_axis(["Country", "Survey", "Women interviewed about violence", "Women with sexual violence", "Women with sexual violence only", "No answer on sexual violence", "No answer on telling", "Survey weight of zero", "Women analysed"], axis=1),
-         "Number of women at every step", "Numbers are not weighted.")
+    save(s(), x.set_axis(["Country", "Survey", "Women interviewed about violence", "Women with sexual violence", "Women with sexual violence only", "No answer on sexual violence", "No answer on telling", "Sought help, source not recorded", "Survey weight of zero", "Women analysed"], axis=1),
+         "Number of women at every step", "Numbers are not weighted. In the Philippines 2008 survey, women who fought back and gave no source of help were not asked whether they had told anyone, and such women have no answer on telling. "
+         "Women who sought help from a source that the data file does not record count as women who told someone.")
     m = read("log_missing_answers.csv", index_col=0).rename(columns=name)
     m = m.map(lambda v: num(v, 1)).reset_index(names="Predictor")
     m["Predictor"] = m.Predictor.map(PLAB)
     save(s(), m, "Missing answers by predictor and survey, %", "The denominator is all women interviewed about violence in a survey. A value of 100 means that the survey did not ask the question.")
     if (C.TAB / "comparison_with_published.csv").exists():
         x = read("comparison_with_published.csv")
-        out = pd.DataFrame({"Survey": x.file.map(name)})
-        for c, l, k in (("women", "Women interviewed", 0), ("prevalence", "Sexual violence, %", 1), ("both_never", "Physical and sexual violence, never told, %", 1), ("both_help", "Physical and sexual violence, sought help, %", 1),
+        out = pd.DataFrame({"Survey": x.file.map(name), "Women interviewed": x.women.map(lambda v: num(v, 0)),
+                            "Sexual violence, %, definition of the study": x.prevalence_study.map(lambda v: num(v, 1))})
+        for c, l, k in (("prevalence", "Sexual violence, %", 1), ("both_never", "Physical and sexual violence, never told, %", 1), ("both_help", "Physical and sexual violence, sought help, %", 1),
                         ("only_never", "Sexual violence only, never told, %", 1), ("only_help", "Sexual violence only, sought help, %", 1)):
-            out[l + ", this study"], out[l + ", DHS"] = x[c].map(lambda v: num(v, k)), x[f"{c}_published"].map(lambda v: num(v, k))
-        save(s(), out, "Coded data compared with published DHS tables", "Published values come from the DHS Program indicator database. Percentages use survey weights. An empty entry means that the DHS Program published no value.")
+            out[l + ", DHS definition"], out[l + ", DHS table"] = x[f"{c}_dhs"].map(lambda v: num(v, k)), x[f"{c}_published"].map(lambda v: num(v, k))
+        save(s(), out, "Coded data compared with the tables of the DHS Program", "Percentages use survey weights. The columns headed DHS table hold values from the DHS Program indicator database, and the columns headed DHS definition were calculated from the data files. "
+             "The DHS definition counts forced first intercourse as sexual violence and fighting back as seeking help, and the study does neither. Forced first intercourse was asked about in Nepal 2011, the Philippines 2008 and Timor-Leste 2009–10. "
+             "The DHS table for sexual violence only in Nepal 2011 excludes women whose only answer concerned forced first intercourse. An empty entry means that the DHS Program gives no value.")
     # Part 2. Models
     x, best = read("tuning.csv"), json.loads((C.TAB / "tuning.json").read_text())
     goal = {"all": "All cases", "disclosed": "Disclosed cases", "random": "Random cases", "telling": "Telling among women with sexual violence"}
