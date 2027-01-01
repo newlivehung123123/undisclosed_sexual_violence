@@ -15,7 +15,7 @@ SHORT = {"H1": "H1", "H2": "H2", "H3 union": "H3a", "H3 nocash": "H3b", "H3 nosa
 PREDICTORS = [  # name in the data, label, DHS variables, categories
     ("p_age", "Age", "V013", "Five-year groups from 15–19 to 45–49"),
     ("p_school", "Schooling", "V106", "None, primary, secondary, higher"),
-    ("p_literacy", "Reading ability", "V155, V106", "Cannot read, reads part of a sentence, reads a whole sentence. Women with secondary or higher schooling who were not given the reading test count as able to read"),
+    ("p_literacy", "Reading ability", "V155, V106", "Cannot read, reads part of a sentence, reads a whole sentence, other (no card in the language of the woman, or visually impaired). Women with secondary or higher schooling who were not given the reading test count as able to read"),
     ("p_wealth", "Wealth quintile", "V190", "Poorest, poorer, middle, richer, richest within the survey"),
     ("p_urban", "Place of residence", "V025", "Urban, rural"),
     ("p_marital", "Marital status", "V501", "In a union (married or living with a partner), widowed, separated or divorced, never married"),
@@ -44,7 +44,7 @@ OUTCOMES = [
     ("Sexual violence by another person", "D124, D125", "Ever forced to have sexual intercourse or to perform a sexual act by a person other than a husband or partner"),
     ("Sexual violence", "All variables above", "Yes when a woman reported either form of sexual violence"),
     ("Told someone", "D119 series, D128", "Yes when a woman sought help from any person or service, or told any person, family and friends included. Fighting back is not counted"),
-    ("Told a formal source", "D119XB, D119XE, D119XG, D119XH", "Yes when a woman sought help from a social service organisation, the police, a lawyer or a doctor"),
+    ("Told a formal source", "D119XB, D119XE, D119XG, D119XH", "Yes when a woman sought help from a social service organisation, the police, a lawyer or a doctor. Help from a source that the data file does not record is not counted. Local sources that only some surveys record are not counted either, namely village chiefs (Cambodia 2021–22), government officials (Philippines 2008), barangay (village) centres (Philippines 2022), and safe homes and judicial committees (Nepal 2022). With the local sources, the percentage in Table 1 of the paper would be 14.3% instead of 6.8% in Cambodia 2021–22, 9.0% instead of 6.7% in the Philippines 2008, 10.0% instead of 6.8% in the Philippines 2022 and 3.1% instead of 2.6% in Nepal 2022"),
     ("Never told anyone", "D119 series, D128", "Yes when a woman who experienced sexual violence neither sought help nor told any person"),
     ("Sexual violence only", "D105A–D105G, D105J, D115Y, D118Y, D130A", "Yes when a woman reported sexual violence and no physical violence by any person"),
     ("Paid work for cash in the past 12 months", "V731, V741", "Yes when a woman worked in the past 12 months and was paid in cash or in cash and kind"),
@@ -62,17 +62,17 @@ CHECKS = [  # file, title, note
     ("without_india", "all countries except India", "The three surveys of India are excluded."),
     ("population_weights", "countries weighted by population", "The weight of a country is proportional to the number of women aged 15–49 in the World Bank population data."),
     ("never_told_excluded_from_training", "women who never told anyone excluded from training", "The disclosed-cases model learns from disclosed cases and women without sexual violence. Women who never told anyone are excluded from training and still receive a risk rank."),
-    ("trees_forest", "random forests", "A random forest replaces the elastic-net logistic regression in all models. The forests are not fitted again in the bootstrap samples, and the standard errors therefore exclude the variation that comes from training."),
-    ("trees_boosting", "gradient-boosted trees", "Gradient-boosted trees replace the elastic-net logistic regression in all models. The trees are not fitted again in the bootstrap samples, and the standard errors therefore exclude the variation that comes from training."),
-    ("second_predictor_set", "three more predictors", "The models also use alcohol use and controlling behaviour of the husband or partner and whether the father of a woman beat her mother."),
+    ("trees_forest", "random forests", "A random forest replaces the elastic-net logistic regression in all models. The forests are not fitted again in the bootstrap samples, and the standard errors therefore exclude the variation that comes from training. Table S67 reports standard errors from forests trained again in every bootstrap sample."),
+    ("trees_boosting", "gradient-boosted trees", "Gradient-boosted trees replace the elastic-net logistic regression in all models. The trees are not fitted again in the bootstrap samples, and the standard errors therefore exclude the variation that comes from training. Table S67 reports standard errors from trees trained again in every bootstrap sample."),
+    ("second_predictor_set", "three more characteristics", "The models also use alcohol use and controlling behaviour of the husband or partner and whether the father of a woman beat her mother."),
     ("eight_countries_to_ninth", "training on eight countries and testing on the ninth", "The models for a country are trained on the other eight countries and hold no survey indicators.")]
 LATER = [  # checks added after the first review, with table numbers after the tables that existed
     ("weaker_penalty", "a penalty ten times smaller", "The penalties of the risk models and of the model of telling are one tenth of the penalties chosen by cross-validation."),
     ("stronger_penalty", "a penalty ten times larger", "The penalties of the risk models and of the model of telling are ten times the penalties chosen by cross-validation."),
     ("cases_within_type_of_violence", "random cases selected within type of violence", "The random cases are selected separately among women with sexual violence only and among women with both sexual and physical violence. The two models therefore have the same number of cases of either type in every survey and fold."),
-    ("no_marital_status", "models without marital status", "The models exclude the six predictors that show whether a woman is married, which are marital status, years since first union, the final say in household decisions, and the age, the schooling and the work of the husband or partner.")]
+    ("no_marital_status", "models without marital status", "The models exclude the six predictors that show whether a woman is married, which are marital status, age at first union, the final say in household decisions, and the age, the schooling and the work of the husband or partner.")]
 CHECK_NOTE = (" Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. "
-              "Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses.")
+              "Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples.")
 CORRECTIONS = [("corrected approved 40", "Correction in the paper"), ("corrected weights 40", "Weights only"), ("corrected answers 40", "Survey answers and disclosed cases, no weights"), ("corrected survey 40", "Survey answers only, no disclosed cases"),
                ("corrected unbiased 40", "Unbiased risk estimator (Bekker et al., 2020)"), ("corrected constant 40", "Constant probability of telling (Elkan and Noto, 2008)")]
 POWER = Path(__file__).with_name("power_results.csv")          # written by power.py table
@@ -83,7 +83,7 @@ def num(x, k=2):
 
 
 def pv(p):
-    return "" if pd.isna(p) else ("<0.001" if p < 0.0005 else f"{p:.3f}")
+    return "" if pd.isna(p) else "< .001" if p < 0.0005 else "> .999" if p >= 0.9995 else f"{p:.3f}".removeprefix("0")          # APA style, no zero before the decimal point
 
 
 def es(t, s, k=2):
@@ -93,6 +93,8 @@ def es(t, s, k=2):
 
 def term(x):
     p, _, v = x.partition("=")
+    if p == "p_union_age" and v == "None":          # 14 women in the two surveys of India have V511 = 0
+        return PLAB[p], "Implausible, 0"
     if p == "file":
         return "Survey", {s[0]: f"{s[2]} {s[4]}" for s in C.SURVEYS}[v]
     return ("Intercept", "") if p == "intercept" else (PLAB[p], re.sub(r"(?<=\d)-(?=\d)", "–", v[:1].upper() + v[1:]))
@@ -144,7 +146,7 @@ def write(save, t, h, est, wmean, W):
     m = read("log_missing_answers.csv", index_col=0).rename(columns=name)
     m = m.map(lambda v: num(v, 1)).reset_index(names="Predictor")
     m["Predictor"] = m.Predictor.map(PLAB)
-    save(s(), m, "Missing answers by predictor and survey, %", "The denominator is all women interviewed about violence in a survey. A value of 100 means that the survey did not ask the question.")
+    save(s(), m, "Missing answers by characteristic and survey (%)", "The denominator is all women interviewed about violence in a survey.")
     if (C.TAB / "comparison_with_published.csv").exists():
         x = read("comparison_with_published.csv")
         out = pd.DataFrame({"Survey": x.file.map(name), "Women interviewed": x.women.map(lambda v: num(v, 0)),
@@ -154,20 +156,20 @@ def write(save, t, h, est, wmean, W):
             out[l + ", DHS definition"], out[l + ", DHS table"] = x[f"{c}_dhs"].map(lambda v: num(v, k)), x[f"{c}_published"].map(lambda v: num(v, k))
         save(s(), out, "Coded data compared with the tables of the DHS Program", "Percentages use survey weights. The columns headed DHS table hold values from the DHS Program indicator database, and the columns headed DHS definition were calculated from the data files. "
              "The DHS definition counts forced first intercourse as sexual violence and fighting back as seeking help, and the study does neither. Forced first intercourse was asked about in Nepal 2011, the Philippines 2008 and Timor-Leste 2009–10. "
-             "The DHS table for sexual violence only in Nepal 2011 excludes women whose only answer concerned forced first intercourse. An empty entry means that the DHS Program gives no value.")
+             "The DHS table for sexual violence only in Nepal 2011 excludes women whose only answer concerned forced first intercourse. In the columns for the study, women with sexual violence but no answer on telling someone count as women without sexual violence, and Table 1 of the paper excludes the women without an answer. An empty entry means that the DHS Program gives no value.")
     # Part 2. Models
     x, best = read("tuning.csv"), json.loads((C.TAB / "tuning.json").read_text())
     goal = {"all": "All cases", "disclosed": "Disclosed cases", "random": "Random cases", "telling": "Telling among women with sexual violence"}
     x = x.assign(label=x.label.map(lambda v: goal.get(v, v)), lam=x.lam.map(lambda v: f"{v:.2g}"), loss=x.loss.map(lambda v: num(v, 5)))
     x = x.pivot(index=["a", "lam"], columns="label", values="loss").reset_index().sort_values(["a", "lam"], key=lambda c: c.astype(float))
     save(s(), x.rename(columns={"a": "Share of the absolute-value penalty", "lam": "Penalty"}), "Prediction error in five-fold cross-validation for every penalty",
-         "Values are the average logistic loss for women in the fold that was not used for training. A smaller value means a more accurate prediction. The penalty is a weighted average of the sum of absolute coefficients and the sum of squared coefficients.")
+         "Values are the average logistic loss for women in the cross-validation group that was not used for training. A smaller value means a more accurate prediction. The penalty is a weighted average of the sum of absolute coefficients and the sum of squared coefficients.")
     x = read("coefficients.csv")
     a = pd.DataFrame(x.term.map(term).tolist(), columns=["Predictor", "Category"])
     for c, l in goal.items():
         if c in x:
             a[l] = x[c].map(lambda v: num(v, 3))
-    save(s(), a, "Coefficients of the models fitted to all women", "Coefficients are in log odds. The elastic-net penalty moves coefficients towards zero, so every category of a predictor has a coefficient and no category is a reference. The random-cases column comes from one random draw.")
+    save(s(), a, "Coefficients of the models fitted to all women", "Coefficients are in log odds. The elastic-net penalty moves coefficients towards zero, so every category of a predictor has a coefficient and no category is a reference. In the surveys of India 2015–16 and 2019–21, 14 women had an implausible age at first union of 0. The random-cases column comes from one random draw.")
     q = pd.read_parquet(C.DATA / "scores.parquet")
     rows = []
     for v, l, y in (("all", "All cases", q.sv), ("disclosed", "Disclosed cases", q.told)):
@@ -191,12 +193,11 @@ def write(save, t, h, est, wmean, W):
     f = pd.DataFrame({"Hypothesis": h.hypothesis.map(CONTENT), "Expected sign": h.expected_sign.map({-1: "Negative", 1: "Positive"}), "Estimate": h.estimate.map(num), "SE": h.se.map(num),
                       "95% CI": [f"[{num(r.low)}, {num(r.high)}]" for r in h.itertuples()], "p": h.p.map(pv), "Holm-adjusted p": h.p_holm.map(pv),
                       "p, telling at random": h.p_placebo.map(pv), "Bootstrap mean minus estimate": h["shift"].map(num), "Supported": h.supported.map({True: "Yes", False: "No"})})
-    save(s(), f, "All six hypothesis tests", "Estimates are differences in risk rank on a scale from 0 to 100. SE is the standard error and CI the confidence interval from bootstrap samples of primary sampling units. The Holm adjustment is for six tests. The p-value for telling at random compares the estimate with the estimates obtained when telling is assigned at random. A hypothesis is supported when the Holm-adjusted p-value is below 0.05 and the estimate has the expected sign.")
+    save(s(), f, "All six hypothesis tests", "Estimates are differences in risk rank on a scale from 0 to 100. SE is the standard error and CI the confidence interval from bootstrap samples of primary sampling units. The Holm adjustment is for six tests. The p-value for telling at random compares the estimate with 100 estimates obtained when telling is assigned at random. The p-value is two-sided and equals (1 + k)/101, where k is the number of random estimates that are at least as far from the average of the 100 random estimates as the estimate in the table. With 100 selections, the smallest possible p-value is .0099 before and .059 after the Holm adjustment. A hypothesis is supported when the Holm-adjusted p-value is below 0.05 and the estimate has the expected sign.")
     q = pd.read_csv(POWER, keep_default_na=False)          # one scenario is called null
     q = q[q.tests == "paper"].set_index(["scenario", "hypothesis"])
     share = lambda sc, a: f"{round(q.loc[(sc, a), 'power_holm'] * q.loc[(sc, a), 'data_sets'] / 100)} of {int(q.loc[(sc, a), 'data_sets'])}"
-    rows = [(CONTENT[a], "None assumed", f"80% for a difference of {num(q.loc[('published', a), 'detectable'], 1)} points or larger", "Not simulated") if a == "H3c" else
-            (CONTENT[a], num(abs(q.loc[("published", a), "mean"]), 1), share("published", a), share("half", a)) for a in CONTENT]
+    rows = [(CONTENT[a], "None assumed" if a == "H3c" else num(abs(q.loc[("published", a), "mean"]), 1), share("published", a), share("half", a)) for a in CONTENT]
     none = q.loc[("null", "H1")]
     save(s(), pd.DataFrame(rows, columns=["Hypothesis", "Average simulated difference, points of risk rank", "Simulated data sets that support the hypothesis",
                                           "Simulated data sets that support the hypothesis when women differ half as much in telling someone"]),
@@ -223,7 +224,7 @@ def write(save, t, h, est, wmean, W):
     label = {**{k: CONTENT[v] for k, v in SHORT.items()}, "H4, corrected approved 40": "Gain of never-told women, corrected minus disclosed cases, 40% of women surveyed"}
     rows = [{"Estimate": label[c], "Estimate in the paper": num(t.estimate[c]), "Mean": num(p[c].mean()), "SD": num(p[c].std()), "2.5th percentile": num(p[c].quantile(.025)),
              "97.5th percentile": num(p[c].quantile(.975)), "Random draws": int(p[c].notna().sum())} for c in label if c in p]
-    save(s(), pd.DataFrame(rows), "Estimates when telling is assigned at random", "In every random draw, the number of women who told someone in a survey and fold is the observed number, and the women are selected at random from all women with sexual violence. "
+    save(s(), pd.DataFrame(rows), "Estimates when telling is assigned at random", "In every random draw, the number of women who told someone in a survey and cross-validation group is the observed number, and the women are selected at random from all women with sexual violence. "
          "The mean gain can differ from zero, because the corrected model also learns from the survey answers of additional women. H4 is the gain in the paper minus the mean gain in the last row.")
     if (C.TAB / "learning_curve.csv").exists():
         x = read("learning_curve.csv").groupby("share")[["gain", "rank", "flagged10", "flagged20"]].agg(["mean", "std"])
@@ -246,7 +247,7 @@ def write(save, t, h, est, wmean, W):
     got = {c: read(f"check_{c}.csv", index_col=0) for c, _, _ in have}
     rows = [{"Analysis": "Estimates in the paper", **{l: es(t, k) for k, l in SHORT.items()}}]
     rows += [{"Analysis": a[:1].upper() + a[1:], **{l: es(got[c], k) for k, l in SHORT.items()}} for c, a, _ in have]
-    save(s(), pd.DataFrame(rows), "All six estimates in every sensitivity check", "Bootstrap standard errors are in parentheses. The estimates are differences in risk rank on a scale from 0 to 100. H1, H2, H3a, H3b and H3c are expected to be negative and H4 is expected to be positive.")
+    save(s(), pd.DataFrame(rows), "All six estimates in every sensitivity check", "Bootstrap standard errors are in parentheses, from 1,000 bootstrap samples for the estimates in the paper and for the two rows with random forests and gradient-boosted trees, and from 200 bootstrap samples for the other sensitivity checks. In the two rows with random forests and gradient-boosted trees, the trees are not trained again in the bootstrap samples, and the standard errors exclude the variation between trained models. Table S67 shows standard errors from bootstrap samples in which the trees are trained again. The estimates are differences in risk rank on a scale from 0 to 100. H1, H2, H3a, H3b and H3c are expected to be negative and H4 is expected to be positive.")
     for c, a, b in have:
         if (c, a, b) in CHECKS:
             check_table(s(), c, a, b, got[c])
@@ -324,3 +325,30 @@ def write(save, t, h, est, wmean, W):
     save("table_S65", pd.DataFrame(rows), "Gain of women who never told anyone, for every correction and share of women surveyed",
          "Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. The gain when telling is random repeats the correction after the women who told someone are selected at random. "
          "Gain in women found is the share of never-told women who are flagged by the corrected model minus the share who are flagged by the disclosed-cases model, in percentage points. Bootstrap standard errors are in parentheses.")
+    if (f := C.TAB / "within_folds.csv").exists():          # post hoc analysis, step9_within_folds.py
+        w, d = pd.read_csv(f, index_col=0), pd.read_csv(C.TAB / "within_folds_placebo_draws.csv")
+        names = {"H1": "H1. Women who never told anyone, disclosed cases minus random cases", "H2": "H2. Change for women who never told anyone minus change for women who told someone",
+                 "H3 union": "H3a. In a union compared with separated or divorced", "H3 nocash": "H3b. No paid work for cash compared with paid work",
+                 "H3 nosay": "H3c. No say in household decisions compared with say", "H4 above random telling, corrected approved 40": "H4. Gain after the correction minus gain when telling is random"}
+        rows = [{"Hypothesis": l, "Estimate, rank within country": num(t.estimate[s]), "SE, rank within country": num(t.se[s]), "p, rank within country": pv(t.p[s]),
+                 "Estimate, rank within group": num(w.estimate[s]), "SE, rank within group": num(w.se[s]), "95% CI, rank within group": f"[{num(w.low[s])}, {num(w.high[s])}]", "p, rank within group": pv(w.p[s]),
+                 "Average, telling at random": f"{num(d[s].mean())} ({num(d[s].std() / len(d) ** 0.5)})" if s in d else ""} for s, l in names.items()]
+        save("table_S66", pd.DataFrame(rows), "Six estimates with risk ranks within a cross-validation group, post hoc analysis",
+             "Rank within country is the risk rank of Table S18. Rank within group compares a woman only with women of her country who belong to the same cross-validation group. SE is the standard error and CI the confidence interval from 1,000 bootstrap samples "
+             f"for ranks within country and from 200 bootstrap samples for ranks within group. The p-values are not adjusted. The last column is the average of {len(d)} estimates with ranks within group when the women who told someone are selected at random, with the standard error of the average in parentheses. "
+             "The test of H4 already subtracts the average gain when telling is random, and the last column is, therefore, empty for H4.")
+    kinds = {k: f for k in ("forest", "boosting") if (f := C.TAB / f"trees_bootstrap_{k}.csv").exists()}   # step10_trees_bootstrap.py
+    if kinds:
+        d = pd.read_csv(C.TAB / "placebo_draws.csv")
+        t0 = t.assign(at_random=d.mean(numeric_only=True).reindex(t.index), at_random_se=(d.std(numeric_only=True) / len(d) ** 0.5).reindex(t.index))
+        names = {"H1": "H1. Women who never told anyone, disclosed cases minus random cases", "H2": "H2. Change for women who never told anyone minus change for women who told someone",
+                 "H3 union": "H3a. In a union compared with separated or divorced", "H3 nocash": "H3b. No paid work for cash compared with paid work",
+                 "H3 nosay": "H3c. No say in household decisions compared with say",
+                 "change, In a union": "Change, women in a union who never told anyone", "change, Separated or divorced": "Change, separated or divorced women who never told anyone"}
+        rows = [{"Model": m, "Hypothesis": l, "Estimate": num(x.estimate[s]), "SE": num(x.se[s]), "95% CI": f"[{num(x.low[s])}, {num(x.high[s])}]", "p": pv(x.p[s]),
+                 "Average, telling at random": f"{num(x.at_random[s])} ({num(x.at_random_se[s])})" if s.startswith("H") else "", "Estimate minus average": num(x.estimate[s] - x.at_random[s]) if s.startswith("H") else ""}
+                for m, x in [("Elastic net", t0)] + [({"forest": "Random forest", "boosting": "Gradient-boosted trees"}[k], pd.read_csv(f, index_col=0)) for k, f in kinds.items()] for s, l in names.items()]
+        save("table_S67", pd.DataFrame(rows), "Estimates of the tree models with standard errors, post hoc analysis",
+             "Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. H3a, H3b and H3c are the coefficients of Equation 2 in the manuscript. H3a, therefore, controls for the other characteristics and differs from the change for women in a union minus the change for separated or divorced women. SE is the standard error and CI is the confidence interval, from 1,000 bootstrap samples for the elastic net and 100 bootstrap samples for the tree models. The trees are trained again in every bootstrap sample. "
+             "The p-values are not adjusted. The average when telling is random treats every random selection of cases as if the selected women had told someone, with 100 selections for the elastic net and 20 selections for the tree models, "
+             "and the standard error of the average is in parentheses. The estimates of the tree models average over 20 random selections of cases, and the estimates in Tables S39 and S40 average over 10 random selections.")

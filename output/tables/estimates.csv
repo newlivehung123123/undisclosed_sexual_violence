@@ -1,0 +1,1423 @@
+statistic,estimate
+"rank never told, disclosed",65.73543606620063
+"rank never told, disclosed|Afghanistan",62.84152148190379
+"rank never told, disclosed|Cambodia",67.63593003147312
+"rank never told, disclosed|India",67.24529648981309
+"rank never told, disclosed|Myanmar",69.88689667104082
+"rank never told, disclosed|Nepal",67.58428880370175
+"rank never told, disclosed|Pakistan",64.14136103643641
+"rank never told, disclosed|Papua New Guinea",60.14393224220036
+"rank never told, disclosed|Philippines",66.3468122762033
+"rank never told, disclosed|Timor-Leste",65.79288556303305
+"rank told, disclosed",68.66330323758974
+"rank told, disclosed|Afghanistan",67.8268157864791
+"rank told, disclosed|Cambodia",67.45624608658328
+"rank told, disclosed|India",70.10167456984533
+"rank told, disclosed|Myanmar",74.91876505358738
+"rank told, disclosed|Nepal",64.8720497648499
+"rank told, disclosed|Pakistan",72.42684993053156
+"rank told, disclosed|Papua New Guinea",62.95637692869932
+"rank told, disclosed|Philippines",66.27948340957299
+"rank told, disclosed|Timor-Leste",71.13146760815876
+"auc, disclosed",0.6856937279838791
+"auc, disclosed|Afghanistan",0.6607775897734451
+"auc, disclosed|Cambodia",0.683570024856706
+"auc, disclosed|India",0.6965122235912341
+"auc, disclosed|Myanmar",0.7316331161151477
+"auc, disclosed|Nepal",0.6797828537893849
+"auc, disclosed|Pakistan",0.6974291417368534
+"auc, disclosed|Papua New Guinea",0.6605077957419624
+"auc, disclosed|Philippines",0.6716366665621217
+"auc, disclosed|Timor-Leste",0.6893941396880561
+"flagged 10, never told, disclosed",19.504200903681273
+"flagged 10, never told, disclosed|Afghanistan",22.69625250225686
+"flagged 10, never told, disclosed|Cambodia",16.612493895524864
+"flagged 10, never told, disclosed|India",21.435377548983514
+"flagged 10, never told, disclosed|Myanmar",18.04987546470896
+"flagged 10, never told, disclosed|Nepal",21.81989600789967
+"flagged 10, never told, disclosed|Pakistan",14.164238974597728
+"flagged 10, never told, disclosed|Papua New Guinea",16.57804013491675
+"flagged 10, never told, disclosed|Philippines",22.533945788947783
+"flagged 10, never told, disclosed|Timor-Leste",21.647687815295324
+"flagged 10, told, disclosed",26.8540158928104
+"flagged 10, told, disclosed|Afghanistan",27.06357611444535
+"flagged 10, told, disclosed|Cambodia",20.266890606791566
+"flagged 10, told, disclosed|India",28.63459511436856
+"flagged 10, told, disclosed|Myanmar",27.231196084754096
+"flagged 10, told, disclosed|Nepal",19.189201080387484
+"flagged 10, told, disclosed|Pakistan",40.11273011687633
+"flagged 10, told, disclosed|Papua New Guinea",18.397962357095388
+"flagged 10, told, disclosed|Philippines",28.30819013723045
+"flagged 10, told, disclosed|Timor-Leste",32.4818014233444
+"flagged 20, never told, disclosed",35.49876160470922
+"flagged 20, never told, disclosed|Afghanistan",35.351447231853456
+"flagged 20, never told, disclosed|Cambodia",32.020304808180235
+"flagged 20, never told, disclosed|India",38.56672845017028
+"flagged 20, never told, disclosed|Myanmar",36.28950886683254
+"flagged 20, never told, disclosed|Nepal",36.702668520762955
+"flagged 20, never told, disclosed|Pakistan",29.701435564398498
+"flagged 20, never told, disclosed|Papua New Guinea",31.09998606280728
+"flagged 20, never told, disclosed|Philippines",39.86770181578092
+"flagged 20, never told, disclosed|Timor-Leste",39.88907312159681
+"flagged 20, told, disclosed",43.17680014182554
+"flagged 20, told, disclosed|Afghanistan",43.19958364541766
+"flagged 20, told, disclosed|Cambodia",39.61843549527417
+"flagged 20, told, disclosed|India",44.75915938333033
+"flagged 20, told, disclosed|Myanmar",51.03592953165217
+"flagged 20, told, disclosed|Nepal",35.062195909781046
+"flagged 20, told, disclosed|Pakistan",52.3216420759727
+"flagged 20, told, disclosed|Papua New Guinea",31.312848337703407
+"flagged 20, told, disclosed|Philippines",42.85440742836607
+"flagged 20, told, disclosed|Timor-Leste",48.42699946893232
+"rank never told, all",66.3984350754052
+"rank never told, all|Afghanistan",62.54478630550853
+"rank never told, all|Cambodia",68.28942072809761
+"rank never told, all|India",68.04292985872324
+"rank never told, all|Myanmar",69.14010252303038
+"rank never told, all|Nepal",69.74736008346555
+"rank never told, all|Pakistan",65.57059847356172
+"rank never told, all|Papua New Guinea",59.859623025453985
+"rank never told, all|Philippines",66.78145834051058
+"rank never told, all|Timor-Leste",67.6096363402953
+"rank told, all",68.67137875568591
+"rank told, all|Afghanistan",68.19861436222517
+"rank told, all|Cambodia",68.23783329442306
+"rank told, all|India",70.66043474084856
+"rank told, all|Myanmar",73.54698244522366
+"rank told, all|Nepal",65.53202890402596
+"rank told, all|Pakistan",70.2783964612802
+"rank told, all|Papua New Guinea",63.82287543248242
+"rank told, all|Philippines",66.69867152358209
+"rank told, all|Timor-Leste",71.06657163708199
+"auc, all",0.6894930162905034
+"auc, all|Afghanistan",0.6605387540352463
+"auc, all|Cambodia",0.6912368797332811
+"auc, all|India",0.7041382689095861
+"auc, all|Myanmar",0.7205706264352895
+"auc, all|Nepal",0.6961761603307639
+"auc, all|Pakistan",0.6920540884231235
+"auc, all|Papua New Guinea",0.6652956321125494
+"auc, all|Philippines",0.676106433808071
+"auc, all|Timor-Leste",0.6993203028266199
+"flagged 10, never told, all",22.204685517279355
+"flagged 10, never told, all|Afghanistan",20.58540596639658
+"flagged 10, never told, all|Cambodia",20.61804893008501
+"flagged 10, never told, all|India",21.79346546351151
+"flagged 10, never told, all|Myanmar",20.095926421088752
+"flagged 10, never told, all|Nepal",24.714885026229293
+"flagged 10, never told, all|Pakistan",22.8378077802432
+"flagged 10, never told, all|Papua New Guinea",17.10359472340051
+"flagged 10, never told, all|Philippines",24.30400054353369
+"flagged 10, never told, all|Timor-Leste",27.78903480102569
+"flagged 10, told, all",26.806122989175183
+"flagged 10, told, all|Afghanistan",26.706378475047497
+"flagged 10, told, all|Cambodia",23.352839398222635
+"flagged 10, told, all|India",28.66892944193072
+"flagged 10, told, all|Myanmar",28.176767799764413
+"flagged 10, told, all|Nepal",20.88187604240109
+"flagged 10, told, all|Pakistan",40.429310146703955
+"flagged 10, told, all|Papua New Guinea",18.16130143966323
+"flagged 10, told, all|Philippines",28.4822264345712
+"flagged 10, told, all|Timor-Leste",26.3954777242719
+"flagged 20, never told, all",37.56489210304856
+"flagged 20, never told, all|Afghanistan",33.002174631181894
+"flagged 20, never told, all|Cambodia",36.16739546136262
+"flagged 20, never told, all|India",38.41856866557937
+"flagged 20, never told, all|Myanmar",37.26491709004831
+"flagged 20, never told, all|Nepal",42.32899183250034
+"flagged 20, never told, all|Pakistan",35.92791851826508
+"flagged 20, never told, all|Papua New Guinea",32.49263593558462
+"flagged 20, never told, all|Philippines",39.97667392750227
+"flagged 20, never told, all|Timor-Leste",42.50475286541252
+"flagged 20, told, all",45.86574447804114
+"flagged 20, told, all|Afghanistan",46.5054536603075
+"flagged 20, told, all|Cambodia",44.48693385104137
+"flagged 20, told, all|India",45.81892087647815
+"flagged 20, told, all|Myanmar",57.900204625917674
+"flagged 20, told, all|Nepal",35.87454087559209
+"flagged 20, told, all|Pakistan",52.12376757191557
+"flagged 20, told, all|Papua New Guinea",33.490812251212134
+"flagged 20, told, all|Philippines",44.13469752179952
+"flagged 20, told, all|Timor-Leste",52.45636906810628
+"rank never told, random",65.62090713481543
+"rank never told, random|Afghanistan",61.493396010584135
+"rank never told, random|Cambodia",67.60155058919752
+"rank never told, random|India",67.2950720696671
+"rank never told, random|Myanmar",69.14409326316537
+"rank never told, random|Nepal",67.90790508354172
+"rank never told, random|Pakistan",65.34134946260905
+"rank never told, random|Papua New Guinea",59.767216615137485
+"rank never told, random|Philippines",66.0443996072298
+"rank never told, random|Timor-Leste",65.99318151220669
+"rank told, random",67.90163932098163
+"rank told, random|Afghanistan",66.191325069285
+"rank told, random|Cambodia",67.63967302652394
+"rank told, random|India",69.90156390000554
+"rank told, random|Myanmar",73.64886132224858
+"rank told, random|Nepal",64.71027816932302
+"rank told, random|Pakistan",69.74974701083542
+"rank told, random|Papua New Guinea",63.22201951526034
+"rank told, random|Philippines",66.32058125291003
+"rank told, random|Timor-Leste",69.73070462244272
+"auc, random",0.6811654926907799
+"auc, random|Afghanistan",0.6449456794735334
+"auc, random|Cambodia",0.684607650578876
+"auc, random|India",0.6960614176329004
+"auc, random|Myanmar",0.721142388687437
+"auc, random|Nepal",0.6809607879210207
+"auc, random|Pakistan",0.6879064603259841
+"auc, random|Papua New Guinea",0.660187044742795
+"auc, random|Philippines",0.6708125274287481
+"auc, random|Timor-Leste",0.6838654774257248
+"flagged 10, never told, random",20.04951871567131
+"flagged 10, never told, random|Afghanistan",19.7545910708002
+"flagged 10, never told, random|Cambodia",18.14599460824882
+"flagged 10, never told, random|India",20.990652324513498
+"flagged 10, never told, random|Myanmar",19.211414250685507
+"flagged 10, never told, random|Nepal",22.29180998091752
+"flagged 10, never told, random|Pakistan",19.7098297570806
+"flagged 10, never told, random|Papua New Guinea",17.073443324722454
+"flagged 10, never told, random|Philippines",22.7502040450792
+"flagged 10, never told, random|Timor-Leste",20.517729078993987
+"flagged 10, told, random",25.881003348200615
+"flagged 10, told, random|Afghanistan",23.68269961564459
+"flagged 10, told, random|Cambodia",23.005848724046217
+"flagged 10, told, random|India",27.944664394611877
+"flagged 10, told, random|Myanmar",29.024925215616506
+"flagged 10, told, random|Nepal",20.72079526817233
+"flagged 10, told, random|Pakistan",34.100965945358865
+"flagged 10, told, random|Papua New Guinea",17.38839962485628
+"flagged 10, told, random|Philippines",28.22441348830463
+"flagged 10, told, random|Timor-Leste",28.836317857194228
+"flagged 20, never told, random",36.30203094836233
+"flagged 20, never told, random|Afghanistan",33.36409835531704
+"flagged 20, never told, random|Cambodia",33.955587068860915
+"flagged 20, never told, random|India",37.67251872365702
+"flagged 20, never told, random|Myanmar",36.70678792714402
+"flagged 20, never told, random|Nepal",38.54284771365314
+"flagged 20, never told, random|Pakistan",38.08088695415177
+"flagged 20, never told, random|Papua New Guinea",30.27466618823558
+"flagged 20, never told, random|Philippines",38.96987984211289
+"flagged 20, never told, random|Timor-Leste",39.15100576212851
+"flagged 20, told, random",42.72798189067876
+"flagged 20, told, random|Afghanistan",40.29879557433814
+"flagged 20, told, random|Cambodia",41.793653567561904
+"flagged 20, told, random|India",44.43252812862831
+"flagged 20, told, random|Myanmar",50.387298649733545
+"flagged 20, told, random|Nepal",34.78215884911092
+"flagged 20, told, random|Pakistan",51.32837075212804
+"flagged 20, told, random|Papua New Guinea",31.773724982603056
+"flagged 20, told, random|Philippines",42.92929907225886
+"flagged 20, told, random|Timor-Leste",46.82600743974611
+"rank never told, corrected approved 10",64.96510067395701
+"rank never told, corrected approved 10|Afghanistan",61.299071551334656
+"rank never told, corrected approved 10|Cambodia",67.62121110981371
+"rank never told, corrected approved 10|India",67.24673950889239
+"rank never told, corrected approved 10|Myanmar",68.33027723520074
+"rank never told, corrected approved 10|Nepal",67.98372699686111
+"rank never told, corrected approved 10|Pakistan",61.8722788535218
+"rank never told, corrected approved 10|Papua New Guinea",59.40891119910937
+"rank never told, corrected approved 10|Philippines",65.75602190545607
+"rank never told, corrected approved 10|Timor-Leste",65.16766770542333
+"rank told, corrected approved 10",67.72427437102283
+"rank told, corrected approved 10|Afghanistan",66.99784845373107
+"rank told, corrected approved 10|Cambodia",67.51953769962087
+"rank told, corrected approved 10|India",69.76756306461289
+"rank told, corrected approved 10|Myanmar",72.81401174319633
+"rank told, corrected approved 10|Nepal",64.75380574448995
+"rank told, corrected approved 10|Pakistan",69.30460826421668
+"rank told, corrected approved 10|Papua New Guinea",62.61878314204116
+"rank told, corrected approved 10|Philippines",65.97901875628568
+"rank told, corrected approved 10|Timor-Leste",69.76329247101086
+"auc, corrected approved 10",0.6765989368198011
+"auc, corrected approved 10|Afghanistan",0.6472867073559467
+"auc, corrected approved 10|Cambodia",0.6839164706598133
+"auc, corrected approved 10|India",0.6952043789451913
+"auc, corrected approved 10|Myanmar",0.7126658854349381
+"auc, corrected approved 10|Nepal",0.6816352043313886
+"auc, corrected approved 10|Pakistan",0.6684827373277996
+"auc, corrected approved 10|Papua New Guinea",0.6534180415595036
+"auc, corrected approved 10|Philippines",0.6674111485655159
+"auc, corrected approved 10|Timor-Leste",0.6793698571981126
+"flagged 10, never told, corrected approved 10",19.266938076190737
+"flagged 10, never told, corrected approved 10|Afghanistan",19.051635589493007
+"flagged 10, never told, corrected approved 10|Cambodia",17.56525777513291
+"flagged 10, never told, corrected approved 10|India",21.155137122319076
+"flagged 10, never told, corrected approved 10|Myanmar",18.50706368074767
+"flagged 10, never told, corrected approved 10|Nepal",22.32016421064261
+"flagged 10, never told, corrected approved 10|Pakistan",16.475563332193104
+"flagged 10, never told, corrected approved 10|Papua New Guinea",16.236268768432474
+"flagged 10, never told, corrected approved 10|Philippines",22.073799562303737
+"flagged 10, never told, corrected approved 10|Timor-Leste",20.01755264445205
+"flagged 10, told, corrected approved 10",25.427880139271306
+"flagged 10, told, corrected approved 10|Afghanistan",25.14782505963263
+"flagged 10, told, corrected approved 10|Cambodia",23.7602717105819
+"flagged 10, told, corrected approved 10|India",27.722170266732668
+"flagged 10, told, corrected approved 10|Myanmar",29.42957606079732
+"flagged 10, told, corrected approved 10|Nepal",20.642358183574487
+"flagged 10, told, corrected approved 10|Pakistan",28.97438279438095
+"flagged 10, told, corrected approved 10|Papua New Guinea",17.33532124304866
+"flagged 10, told, corrected approved 10|Philippines",27.527870156631035
+"flagged 10, told, corrected approved 10|Timor-Leste",28.31114577806208
+"flagged 20, never told, corrected approved 10",35.15831283255578
+"flagged 20, never told, corrected approved 10|Afghanistan",33.406468742610436
+"flagged 20, never told, corrected approved 10|Cambodia",34.860340313388356
+"flagged 20, never told, corrected approved 10|India",37.89760519498574
+"flagged 20, never told, corrected approved 10|Myanmar",34.699281649836834
+"flagged 20, never told, corrected approved 10|Nepal",39.25234864278194
+"flagged 20, never told, corrected approved 10|Pakistan",32.51610082789332
+"flagged 20, never told, corrected approved 10|Papua New Guinea",29.315877654223694
+"flagged 20, never told, corrected approved 10|Philippines",38.62631278731525
+"flagged 20, never told, corrected approved 10|Timor-Leste",35.85047967996651
+"flagged 20, told, corrected approved 10",42.13659509902837
+"flagged 20, told, corrected approved 10|Afghanistan",41.08789342275674
+"flagged 20, told, corrected approved 10|Cambodia",41.21810663186502
+"flagged 20, told, corrected approved 10|India",43.9803916963934
+"flagged 20, told, corrected approved 10|Myanmar",49.20497321435018
+"flagged 20, told, corrected approved 10|Nepal",35.25493101280215
+"flagged 20, told, corrected approved 10|Pakistan",47.194308385960014
+"flagged 20, told, corrected approved 10|Papua New Guinea",31.050206187587683
+"flagged 20, told, corrected approved 10|Philippines",41.76521820813641
+"flagged 20, told, corrected approved 10|Timor-Leste",48.473327131403735
+"rank never told, corrected approved 20",65.49875436434223
+"rank never told, corrected approved 20|Afghanistan",61.75707170813346
+"rank never told, corrected approved 20|Cambodia",67.52719980678246
+"rank never told, corrected approved 20|India",67.49313061130421
+"rank never told, corrected approved 20|Myanmar",69.05113703115519
+"rank never told, corrected approved 20|Nepal",68.37147189684
+"rank never told, corrected approved 20|Pakistan",63.329431464705486
+"rank never told, corrected approved 20|Papua New Guinea",59.664345005352104
+"rank never told, corrected approved 20|Philippines",66.17690043254919
+"rank never told, corrected approved 20|Timor-Leste",66.11810132225796
+"rank told, corrected approved 20",68.28832237046653
+"rank told, corrected approved 20|Afghanistan",67.61720275835052
+"rank told, corrected approved 20|Cambodia",67.95420590554353
+"rank told, corrected approved 20|India",70.1439154139532
+"rank told, corrected approved 20|Myanmar",73.27500722307482
+"rank told, corrected approved 20|Nepal",64.88885769187314
+"rank told, corrected approved 20|Pakistan",70.9000285217335
+"rank told, corrected approved 20|Papua New Guinea",63.36854075167646
+"rank told, corrected approved 20|Philippines",66.1727669784719
+"rank told, corrected approved 20|Timor-Leste",70.27437608952164
+"auc, corrected approved 20",0.6826411789918122
+"auc, corrected approved 20|Afghanistan",0.6529479690990974
+"auc, corrected approved 20|Cambodia",0.6863244573614743
+"auc, corrected approved 20|India",0.6983636246864621
+"auc, corrected approved 20|Myanmar",0.7186641625206944
+"auc, corrected approved 20|Nepal",0.6846557520060446
+"auc, corrected approved 20|Pakistan",0.6847215641122273
+"auc, corrected approved 20|Papua New Guinea",0.6606581761386361
+"auc, corrected approved 20|Philippines",0.6702819406202911
+"auc, corrected approved 20|Timor-Leste",0.6871529643813821
+"flagged 10, never told, corrected approved 20",19.970914004511783
+"flagged 10, never told, corrected approved 20|Afghanistan",20.06567604127226
+"flagged 10, never told, corrected approved 20|Cambodia",17.316256574752977
+"flagged 10, never told, corrected approved 20|India",21.302028114268936
+"flagged 10, never told, corrected approved 20|Myanmar",18.46380686023796
+"flagged 10, never told, corrected approved 20|Nepal",22.93419655584292
+"flagged 10, never told, corrected approved 20|Pakistan",19.103367381544057
+"flagged 10, never told, corrected approved 20|Papua New Guinea",16.320188998480177
+"flagged 10, never told, corrected approved 20|Philippines",22.70245429820215
+"flagged 10, never told, corrected approved 20|Timor-Leste",21.530251216004604
+"flagged 10, told, corrected approved 20",26.06211527991782
+"flagged 10, told, corrected approved 20|Afghanistan",25.836216008243717
+"flagged 10, told, corrected approved 20|Cambodia",24.22989211832428
+"flagged 10, told, corrected approved 20|India",28.37037046294794
+"flagged 10, told, corrected approved 20|Myanmar",31.490521825030218
+"flagged 10, told, corrected approved 20|Nepal",20.122023230808683
+"flagged 10, told, corrected approved 20|Pakistan",29.65867307865768
+"flagged 10, told, corrected approved 20|Papua New Guinea",17.851713927684987
+"flagged 10, told, corrected approved 20|Philippines",28.099198752480977
+"flagged 10, told, corrected approved 20|Timor-Leste",28.900428115081933
+"flagged 20, never told, corrected approved 20",36.300815611513826
+"flagged 20, never told, corrected approved 20|Afghanistan",34.10321590947542
+"flagged 20, never told, corrected approved 20|Cambodia",33.6870274338841
+"flagged 20, never told, corrected approved 20|India",38.35621733792835
+"flagged 20, never told, corrected approved 20|Myanmar",37.06336215483088
+"flagged 20, never told, corrected approved 20|Nepal",39.63790024297111
+"flagged 20, never told, corrected approved 20|Pakistan",35.52327168813463
+"flagged 20, never told, corrected approved 20|Papua New Guinea",30.112589211022343
+"flagged 20, never told, corrected approved 20|Philippines",39.25269557050653
+"flagged 20, never told, corrected approved 20|Timor-Leste",38.97106095487105
+"flagged 20, told, corrected approved 20",43.130985514259976
+"flagged 20, told, corrected approved 20|Afghanistan",43.30410176091056
+"flagged 20, told, corrected approved 20|Cambodia",42.4024207579304
+"flagged 20, told, corrected approved 20|India",44.61877267189474
+"flagged 20, told, corrected approved 20|Myanmar",49.8949541920543
+"flagged 20, told, corrected approved 20|Nepal",35.45194950456503
+"flagged 20, told, corrected approved 20|Pakistan",50.09041490540789
+"flagged 20, told, corrected approved 20|Papua New Guinea",31.775161235348747
+"flagged 20, told, corrected approved 20|Philippines",42.314339594325176
+"flagged 20, told, corrected approved 20|Timor-Leste",48.32675500590296
+"rank never told, corrected approved 40",65.99655802856694
+"rank never told, corrected approved 40|Afghanistan",62.274701205506105
+"rank never told, corrected approved 40|Cambodia",67.906318939654
+"rank never told, corrected approved 40|India",67.82592933903155
+"rank never told, corrected approved 40|Myanmar",69.54390074179956
+"rank never told, corrected approved 40|Nepal",69.04404207213426
+"rank never told, corrected approved 40|Pakistan",64.0879797137456
+"rank never told, corrected approved 40|Papua New Guinea",59.73407434209241
+"rank never told, corrected approved 40|Philippines",66.46675976577332
+"rank never told, corrected approved 40|Timor-Leste",67.08531613736557
+"rank told, corrected approved 40",68.52413268077261
+"rank told, corrected approved 40|Afghanistan",67.85338738279101
+"rank told, corrected approved 40|Cambodia",68.37182935207896
+"rank told, corrected approved 40|India",70.53990628292584
+"rank told, corrected approved 40|Myanmar",73.44318428351443
+"rank told, corrected approved 40|Nepal",65.04224444081517
+"rank told, corrected approved 40|Pakistan",70.7783181136336
+"rank told, corrected approved 40|Papua New Guinea",63.44337851816956
+"rank told, corrected approved 40|Philippines",66.55353112886385
+"rank told, corrected approved 40|Timor-Leste",70.69141462416107
+"auc, corrected approved 40",0.6865993665089573
+"auc, corrected approved 40|Afghanistan",0.6572890326679636
+"auc, corrected approved 40|Cambodia",0.6905425381877566
+"auc, corrected approved 40|India",0.702187731952081
+"auc, corrected approved 40|Myanmar",0.7219676845021213
+"auc, corrected approved 40|Nepal",0.6894994072883625
+"auc, corrected approved 40|Pakistan",0.6877121313231573
+"auc, corrected approved 40|Papua New Guinea",0.6616540807439335
+"auc, corrected approved 40|Philippines",0.6739580264094649
+"auc, corrected approved 40|Timor-Leste",0.6945836655057749
+"flagged 10, never told, corrected approved 40",20.28633274594644
+"flagged 10, never told, corrected approved 40|Afghanistan",20.62846612553431
+"flagged 10, never told, corrected approved 40|Cambodia",17.577892778693226
+"flagged 10, never told, corrected approved 40|India",21.656353894871906
+"flagged 10, never told, corrected approved 40|Myanmar",17.817207708064394
+"flagged 10, never told, corrected approved 40|Nepal",23.594703440075357
+"flagged 10, never told, corrected approved 40|Pakistan",16.976526397759297
+"flagged 10, never told, corrected approved 40|Papua New Guinea",16.88099531831869
+"flagged 10, never told, corrected approved 40|Philippines",23.10472097166978
+"flagged 10, never told, corrected approved 40|Timor-Leste",24.340128078530956
+"flagged 10, told, corrected approved 40",26.941140047261133
+"flagged 10, told, corrected approved 40|Afghanistan",26.19988437522833
+"flagged 10, told, corrected approved 40|Cambodia",24.261311667292013
+"flagged 10, told, corrected approved 40|India",28.774303688026777
+"flagged 10, told, corrected approved 40|Myanmar",31.299473410542145
+"flagged 10, told, corrected approved 40|Nepal",19.886562595366033
+"flagged 10, told, corrected approved 40|Pakistan",36.301842071771624
+"flagged 10, told, corrected approved 40|Papua New Guinea",17.87886666762858
+"flagged 10, told, corrected approved 40|Philippines",28.763545727941512
+"flagged 10, told, corrected approved 40|Timor-Leste",29.104470221553175
+"flagged 20, never told, corrected approved 40",36.873281304917974
+"flagged 20, never told, corrected approved 40|Afghanistan",34.323324760940565
+"flagged 20, never told, corrected approved 40|Cambodia",33.87797536835986
+"flagged 20, never told, corrected approved 40|India",38.41406285872846
+"flagged 20, never told, corrected approved 40|Myanmar",36.98416377484409
+"flagged 20, never told, corrected approved 40|Nepal",40.667323287864086
+"flagged 20, never told, corrected approved 40|Pakistan",35.82779897438596
+"flagged 20, never told, corrected approved 40|Papua New Guinea",30.56412475728805
+"flagged 20, never told, corrected approved 40|Philippines",39.61088616553867
+"flagged 20, never told, corrected approved 40|Timor-Leste",41.58987179631198
+"flagged 20, told, corrected approved 40",44.06029993866756
+"flagged 20, told, corrected approved 40|Afghanistan",44.1154640641905
+"flagged 20, told, corrected approved 40|Cambodia",42.44594925479224
+"flagged 20, told, corrected approved 40|India",45.46150416178977
+"flagged 20, told, corrected approved 40|Myanmar",53.38874925795195
+"flagged 20, told, corrected approved 40|Nepal",35.28126189766648
+"flagged 20, told, corrected approved 40|Pakistan",51.099735505370575
+"flagged 20, told, corrected approved 40|Papua New Guinea",31.797114573787532
+"flagged 20, told, corrected approved 40|Philippines",43.13322066944794
+"flagged 20, told, corrected approved 40|Timor-Leste",49.81970006301108
+"rank never told, corrected survey 10",63.217189533132874
+"rank never told, corrected survey 10|Afghanistan",58.158235916935915
+"rank never told, corrected survey 10|Cambodia",65.49061162024854
+"rank never told, corrected survey 10|India",64.98451251304928
+"rank never told, corrected survey 10|Myanmar",66.00549929718836
+"rank never told, corrected survey 10|Nepal",66.53370811333754
+"rank never told, corrected survey 10|Pakistan",61.86859515186167
+"rank never told, corrected survey 10|Papua New Guinea",57.90862105123388
+"rank never told, corrected survey 10|Philippines",64.26951833489063
+"rank never told, corrected survey 10|Timor-Leste",63.73540379945007
+"rank told, corrected survey 10",65.63713149621171
+"rank told, corrected survey 10|Afghanistan",62.8938507732348
+"rank told, corrected survey 10|Cambodia",65.95660306769238
+"rank told, corrected survey 10|India",67.43924545762465
+"rank told, corrected survey 10|Myanmar",70.92252284241543
+"rank told, corrected survey 10|Nepal",63.20066392944684
+"rank told, corrected survey 10|Pakistan",66.33024105456067
+"rank told, corrected survey 10|Papua New Guinea",61.29699793935665
+"rank told, corrected survey 10|Philippines",64.70245127293705
+"rank told, corrected survey 10|Timor-Leste",67.99160712863693
+"auc, corrected survey 10",0.6558864104783452
+"auc, corrected survey 10|Afghanistan",0.6090992597976503
+"auc, corrected survey 10|Cambodia",0.6652429072674344
+"auc, corrected survey 10|India",0.6706431026771476
+"auc, corrected survey 10|Myanmar",0.6911266855523999
+"auc, corrected survey 10|Nepal",0.6652112234592994
+"auc, corrected survey 10|Pakistan",0.6514012557620921
+"auc, corrected survey 10|Papua New Guinea",0.6341684414798875
+"auc, corrected survey 10|Philippines",0.6532033494838161
+"auc, corrected survey 10|Timor-Leste",0.6628814688253789
+"flagged 10, never told, corrected survey 10",18.511478377500666
+"flagged 10, never told, corrected survey 10|Afghanistan",16.023455326098492
+"flagged 10, never told, corrected survey 10|Cambodia",17.75565152355807
+"flagged 10, never told, corrected survey 10|India",19.460563593875985
+"flagged 10, never told, corrected survey 10|Myanmar",19.13962540244567
+"flagged 10, never told, corrected survey 10|Nepal",21.80720608057226
+"flagged 10, never told, corrected survey 10|Pakistan",16.91792466209794
+"flagged 10, never told, corrected survey 10|Papua New Guinea",14.398483233633591
+"flagged 10, never told, corrected survey 10|Philippines",20.472132046383244
+"flagged 10, never told, corrected survey 10|Timor-Leste",20.628263528840712
+"flagged 10, told, corrected survey 10",23.94534327189104
+"flagged 10, told, corrected survey 10|Afghanistan",20.062222204109936
+"flagged 10, told, corrected survey 10|Cambodia",23.28730589649444
+"flagged 10, told, corrected survey 10|India",24.98436029256422
+"flagged 10, told, corrected survey 10|Myanmar",28.32611471872395
+"flagged 10, told, corrected survey 10|Nepal",19.58758271461296
+"flagged 10, told, corrected survey 10|Pakistan",30.043295667828552
+"flagged 10, told, corrected survey 10|Papua New Guinea",17.093518544533463
+"flagged 10, told, corrected survey 10|Philippines",25.07960100649806
+"flagged 10, told, corrected survey 10|Timor-Leste",27.0440884016538
+"flagged 20, never told, corrected survey 10",34.26992040279755
+"flagged 20, never told, corrected survey 10|Afghanistan",29.285494579046706
+"flagged 20, never told, corrected survey 10|Cambodia",33.56676639060251
+"flagged 20, never told, corrected survey 10|India",35.134636951596825
+"flagged 20, never told, corrected survey 10|Myanmar",35.29731822561915
+"flagged 20, never told, corrected survey 10|Nepal",38.62540741429458
+"flagged 20, never told, corrected survey 10|Pakistan",35.136944875268405
+"flagged 20, never told, corrected survey 10|Papua New Guinea",27.11993213105646
+"flagged 20, never told, corrected survey 10|Philippines",36.301564732292306
+"flagged 20, never told, corrected survey 10|Timor-Leste",37.96121832540095
+"flagged 20, told, corrected survey 10",39.12548208648476
+"flagged 20, told, corrected survey 10|Afghanistan",35.25519252191482
+"flagged 20, told, corrected survey 10|Cambodia",38.95485785017659
+"flagged 20, told, corrected survey 10|India",40.93448833507105
+"flagged 20, told, corrected survey 10|Myanmar",46.32390438251361
+"flagged 20, told, corrected survey 10|Nepal",34.28759591302079
+"flagged 20, told, corrected survey 10|Pakistan",42.54758103437837
+"flagged 20, told, corrected survey 10|Papua New Guinea",30.3164961878718
+"flagged 20, told, corrected survey 10|Philippines",40.090005669729344
+"flagged 20, told, corrected survey 10|Timor-Leste",43.4192168836864
+"rank never told, corrected survey 20",64.67536770686417
+"rank never told, corrected survey 20|Afghanistan",59.70077593077285
+"rank never told, corrected survey 20|Cambodia",67.00279648509768
+"rank never told, corrected survey 20|India",66.71835172791457
+"rank never told, corrected survey 20|Myanmar",67.22809101267111
+"rank never told, corrected survey 20|Nepal",68.09588890131579
+"rank never told, corrected survey 20|Pakistan",63.74787976561171
+"rank never told, corrected survey 20|Papua New Guinea",58.70905095345589
+"rank never told, corrected survey 20|Philippines",65.53183584812511
+"rank never told, corrected survey 20|Timor-Leste",65.34363873681268
+"rank told, corrected survey 20",67.13581500747144
+"rank told, corrected survey 20|Afghanistan",65.23163428007928
+"rank told, corrected survey 20|Cambodia",67.31614011493673
+"rank told, corrected survey 20|India",69.20724826087607
+"rank told, corrected survey 20|Myanmar",72.17544833019024
+"rank told, corrected survey 20|Nepal",64.06886644155618
+"rank told, corrected survey 20|Pakistan",68.85307230786019
+"rank told, corrected survey 20|Papua New Guinea",62.796911457398906
+"rank told, corrected survey 20|Philippines",65.662822569786
+"rank told, corrected survey 20|Timor-Leste",68.9101913045595
+"auc, corrected survey 20",0.6719764485944828
+"auc, corrected survey 20|Afghanistan",0.6292832400400911
+"auc, corrected survey 20|Cambodia",0.6801023229698966
+"auc, corrected survey 20|India",0.6894025743704986
+"auc, corrected survey 20|Myanmar",0.7038540356950402
+"auc, corrected survey 20|Nepal",0.6789664391651826
+"auc, corrected survey 20|Pakistan",0.6750133410895469
+"auc, corrected survey 20|Papua New Guinea",0.6504403230692206
+"auc, corrected survey 20|Philippines",0.664418878060944
+"auc, corrected survey 20|Timor-Leste",0.6763068828899247
+"flagged 10, never told, corrected survey 20",19.743957805321003
+"flagged 10, never told, corrected survey 20|Afghanistan",17.29791054148594
+"flagged 10, never told, corrected survey 20|Cambodia",18.30907545234589
+"flagged 10, never told, corrected survey 20|India",20.70207708704872
+"flagged 10, never told, corrected survey 20|Myanmar",19.205436086146253
+"flagged 10, never told, corrected survey 20|Nepal",22.843441578904127
+"flagged 10, never told, corrected survey 20|Pakistan",20.179803607717055
+"flagged 10, never told, corrected survey 20|Papua New Guinea",16.264795541237657
+"flagged 10, never told, corrected survey 20|Philippines",21.75067474772583
+"flagged 10, never told, corrected survey 20|Timor-Leste",21.142405605277553
+"flagged 10, told, corrected survey 20",24.31593110108267
+"flagged 10, told, corrected survey 20|Afghanistan",22.72621212928029
+"flagged 10, told, corrected survey 20|Cambodia",23.173897633886053
+"flagged 10, told, corrected survey 20|India",26.97779104927333
+"flagged 10, told, corrected survey 20|Myanmar",26.482579994262203
+"flagged 10, told, corrected survey 20|Nepal",19.834903619043367
+"flagged 10, told, corrected survey 20|Pakistan",30.912058735946488
+"flagged 10, told, corrected survey 20|Papua New Guinea",17.202614383466884
+"flagged 10, told, corrected survey 20|Philippines",26.822187488129337
+"flagged 10, told, corrected survey 20|Timor-Leste",24.71113487645606
+"flagged 20, never told, corrected survey 20",35.63191099601589
+"flagged 20, never told, corrected survey 20|Afghanistan",31.083015667170883
+"flagged 20, never told, corrected survey 20|Cambodia",34.29866111424076
+"flagged 20, never told, corrected survey 20|India",36.85976121180857
+"flagged 20, never told, corrected survey 20|Myanmar",35.25366107264353
+"flagged 20, never told, corrected survey 20|Nepal",40.43060689918811
+"flagged 20, never told, corrected survey 20|Pakistan",36.964810715116904
+"flagged 20, never told, corrected survey 20|Papua New Guinea",28.45021514565123
+"flagged 20, never told, corrected survey 20|Philippines",38.254660847779455
+"flagged 20, never told, corrected survey 20|Timor-Leste",39.09180629054356
+"flagged 20, told, corrected survey 20",41.04873209883949
+"flagged 20, told, corrected survey 20|Afghanistan",38.62001005224032
+"flagged 20, told, corrected survey 20|Cambodia",40.82703446033098
+"flagged 20, told, corrected survey 20|India",43.535424230258414
+"flagged 20, told, corrected survey 20|Myanmar",45.7265627299947
+"flagged 20, told, corrected survey 20|Nepal",34.09138372212025
+"flagged 20, told, corrected survey 20|Pakistan",49.019049989064854
+"flagged 20, told, corrected survey 20|Papua New Guinea",31.110993309985968
+"flagged 20, told, corrected survey 20|Philippines",41.60541254528112
+"flagged 20, told, corrected survey 20|Timor-Leste",44.902717850278805
+"rank never told, corrected survey 40",65.55095518837379
+"rank never told, corrected survey 40|Afghanistan",61.45835615727009
+"rank never told, corrected survey 40|Cambodia",67.73647045045834
+"rank never told, corrected survey 40|India",67.39929170291
+"rank never told, corrected survey 40|Myanmar",67.88458005100021
+"rank never told, corrected survey 40|Nepal",69.3632189724771
+"rank never told, corrected survey 40|Pakistan",64.052530569718
+"rank never told, corrected survey 40|Papua New Guinea",59.402992880844224
+"rank never told, corrected survey 40|Philippines",66.15719528885424
+"rank never told, corrected survey 40|Timor-Leste",66.50396062183196
+"rank told, corrected survey 40",67.97197603759898
+"rank told, corrected survey 40|Afghanistan",66.93507376188298
+"rank told, corrected survey 40|Cambodia",67.72066254612938
+"rank told, corrected survey 40|India",69.91542390521774
+"rank told, corrected survey 40|Myanmar",72.99390978630262
+"rank told, corrected survey 40|Nepal",65.05950241561797
+"rank told, corrected survey 40|Pakistan",69.14995809886709
+"rank told, corrected survey 40|Papua New Guinea",63.356916828960664
+"rank told, corrected survey 40|Philippines",66.20615082883438
+"rank told, corrected survey 40|Timor-Leste",70.41018616657797
+"auc, corrected survey 40",0.6812323109384474
+"auc, corrected survey 40|Afghanistan",0.6480217182818304
+"auc, corrected survey 40|Cambodia",0.6856747485819523
+"auc, corrected survey 40|India",0.6968245787999144
+"auc, corrected survey 40|Myanmar",0.7114780861814419
+"auc, corrected survey 40|Nepal",0.6915263040142531
+"auc, corrected survey 40|Pakistan",0.6781980477951967
+"auc, corrected survey 40|Papua New Guinea",0.6589560373128991
+"auc, corrected survey 40|Philippines",0.670439166604538
+"auc, corrected survey 40|Timor-Leste",0.6899721108740005
+"flagged 10, never told, corrected survey 40",20.547999098855872
+"flagged 10, never told, corrected survey 40|Afghanistan",18.427591944413543
+"flagged 10, never told, corrected survey 40|Cambodia",18.780958010478912
+"flagged 10, never told, corrected survey 40|India",21.002073710331334
+"flagged 10, never told, corrected survey 40|Myanmar",18.23687046325455
+"flagged 10, never told, corrected survey 40|Nepal",24.58339639761143
+"flagged 10, never told, corrected survey 40|Pakistan",18.953397268096904
+"flagged 10, never told, corrected survey 40|Papua New Guinea",16.790813692534794
+"flagged 10, never told, corrected survey 40|Philippines",22.87262255936235
+"flagged 10, never told, corrected survey 40|Timor-Leste",25.28426784361904
+"flagged 10, told, corrected survey 40",26.111562348629313
+"flagged 10, told, corrected survey 40|Afghanistan",24.938189194047556
+"flagged 10, told, corrected survey 40|Cambodia",24.03868268270082
+"flagged 10, told, corrected survey 40|India",28.12755257647247
+"flagged 10, told, corrected survey 40|Myanmar",30.456348824059717
+"flagged 10, told, corrected survey 40|Nepal",19.985782597967553
+"flagged 10, told, corrected survey 40|Pakistan",35.93037724402181
+"flagged 10, told, corrected survey 40|Papua New Guinea",17.010246880028124
+"flagged 10, told, corrected survey 40|Philippines",28.24159608229682
+"flagged 10, told, corrected survey 40|Timor-Leste",26.275285056068952
+"flagged 20, never told, corrected survey 40",36.673867723521056
+"flagged 20, never told, corrected survey 40|Afghanistan",33.598022257280526
+"flagged 20, never told, corrected survey 40|Cambodia",34.797144280815345
+"flagged 20, never told, corrected survey 40|India",37.800426075794846
+"flagged 20, never told, corrected survey 40|Myanmar",34.821108553189404
+"flagged 20, never told, corrected survey 40|Nepal",42.233719323521015
+"flagged 20, never told, corrected survey 40|Pakistan",36.79055831681696
+"flagged 20, never told, corrected survey 40|Papua New Guinea",29.740192218294965
+"flagged 20, never told, corrected survey 40|Philippines",38.80811838005671
+"flagged 20, never told, corrected survey 40|Timor-Leste",41.47552010591964
+"flagged 20, told, corrected survey 40",43.095579692206954
+"flagged 20, told, corrected survey 40|Afghanistan",41.81609288315885
+"flagged 20, told, corrected survey 40|Cambodia",42.50733990337462
+"flagged 20, told, corrected survey 40|India",45.01814296523108
+"flagged 20, told, corrected survey 40|Myanmar",49.05802231619263
+"flagged 20, told, corrected survey 40|Nepal",35.55193258991257
+"flagged 20, told, corrected survey 40|Pakistan",50.57661272406239
+"flagged 20, told, corrected survey 40|Papua New Guinea",31.646911218910525
+"flagged 20, told, corrected survey 40|Philippines",43.089642462621256
+"flagged 20, told, corrected survey 40|Timor-Leste",48.59552016639867
+H1,0.1145288926820377
+H1|Afghanistan,1.3481250476074451
+H1|Cambodia,0.0343789244212226
+H1|India,-0.0497754776217344
+H1|Myanmar,0.7428047197654452
+H1|Nepal,-0.3236162317186699
+H1|Pakistan,-1.1999891990328138
+H1|Papua New Guinea,0.3767154902351179
+H1|Philippines,0.3024128189602178
+H1|Timor-Leste,-0.2002960584778908
+change told,0.7616645217129051
+change told|Afghanistan,1.6354904452305492
+change told|Cambodia,-0.1834286369366211
+change told|India,0.2001107429444922
+change told|Myanmar,1.2699055347631505
+change told|Nepal,0.161772145030679
+change told|Pakistan,2.6771060685969013
+change told|Papua New Guinea,-0.2656431096272768
+change told|Philippines,-0.0410977474712816
+change told|Timor-Leste,1.4007652528855532
+H2,-0.6471356290308674
+H2|Afghanistan,-0.2873653976231041
+H2|Cambodia,0.2178075613578437
+H2|India,-0.2498862205662266
+H2|Myanmar,-0.5271008149977053
+H2|Nepal,-0.4853883767493488
+H2|Pakistan,-3.877095267629715
+H2|Papua New Guinea,0.6423585998623947
+H2|Philippines,0.3435105664314994
+H2|Timor-Leste,-1.601061311363444
+H3 union,-1.433511654611669
+"H3 told, union",-1.321392688869973
+"H3 alone, union",-2.1004327634314715
+H3 nocash,-4.067670486201738
+"H3 told, nocash",-3.7028123542247577
+"H3 alone, nocash",-4.245528400072729
+H3 nosay,0.4410550482536773
+"H3 told, nosay",-0.6149035305180731
+"H3 alone, nosay",-0.3582325315611792
+H3 schooling,0.2872997621148417
+"H3 told, schooling",0.4035662342400836
+"H3 alone, schooling",0.2701134685437466
+H3 wealth,-0.0017591160232632
+"H3 told, wealth",-0.4476818264286514
+"H3 alone, wealth",0.4859209001608816
+H3 widowed,1.323639952736809
+"H3 told, widowed",-3.2638568464697135
+"H3 alone, widowed",0.9911130262333208
+H3 never,-3.3716882349882855
+"H3 told, never",-4.305874771376849
+"H3 alone, never",-3.24031987215129
+tell union,-21.896079678210008
+"tell alone, union",-22.19670129809257
+tell nocash,-5.217565777337688
+"tell alone, nocash",-5.624801490252794
+tell nosay,1.834886906269646
+"tell alone, nosay",1.0096621095811429
+tell schooling,0.1226888101368483
+"tell alone, schooling",0.2805627339786793
+tell wealth,-0.2391333558553388
+"tell alone, wealth",0.4434218940431852
+tell widowed,-26.75679431515643
+"tell alone, widowed",-26.3644172967563
+tell never,-18.28036768919567
+"tell alone, never",-18.498969022879212
+"change, In a union",-0.0118458909776151
+"change, In a union|Afghanistan",1.4140208430495194
+"change, In a union|Cambodia",-0.5849239528277703
+"change, In a union|India",-0.2930909683874926
+"change, In a union|Myanmar",0.4789083653910932
+"change, In a union|Nepal",-0.3207254441606173
+"change, In a union|Pakistan",-1.1767106165034915
+"change, In a union|Papua New Guinea",0.4716163882004721
+"change, In a union|Philippines",0.1383622922053777
+"change, In a union|Timor-Leste",-0.234069925765627
+"rank random, In a union",67.89449463419669
+"rank random, In a union|Afghanistan",61.415535901537595
+"rank random, In a union|Cambodia",67.45189887125781
+"rank random, In a union|India",68.45994027718157
+"rank random, In a union|Myanmar",70.56703755645012
+"rank random, In a union|Nepal",69.4472559713846
+"rank random, In a union|Pakistan",65.37964338578267
+"rank random, In a union|Papua New Guinea",62.6848352990607
+"rank random, In a union|Philippines",71.88652948061332
+"rank random, In a union|Timor-Leste",73.75777496450172
+"change, Separated or divorced",2.0690443290107603
+"change, Separated or divorced|Afghanistan",2.5186426250381024
+"change, Separated or divorced|Cambodia",4.922938105870977
+"change, Separated or divorced|India",1.93888121856494
+"change, Separated or divorced|Myanmar",-0.0873639023028911
+"change, Separated or divorced|Nepal",1.4918765793078863
+"change, Separated or divorced|Pakistan",
+"change, Separated or divorced|Papua New Guinea",2.5431123505171342
+"change, Separated or divorced|Philippines",1.415391858166285
+"change, Separated or divorced|Timor-Leste",1.8088757969236464
+"rank random, Separated or divorced",96.24681811092384
+"rank random, Separated or divorced|Afghanistan",97.37955718431564
+"rank random, Separated or divorced|Cambodia",91.0673155715221
+"rank random, Separated or divorced|India",97.15740264129666
+"rank random, Separated or divorced|Myanmar",98.04675544687096
+"rank random, Separated or divorced|Nepal",97.49509532500056
+"rank random, Separated or divorced|Pakistan",
+"rank random, Separated or divorced|Papua New Guinea",94.77443802097724
+"rank random, Separated or divorced|Philippines",96.86842807974855
+"rank random, Separated or divorced|Timor-Leste",97.18555261765876
+"change, Widowed",-1.5951915063406077
+"change, Widowed|Afghanistan",-2.667698109923726
+"change, Widowed|Cambodia",3.230794361979476
+"change, Widowed|India",4.002331307792421
+"change, Widowed|Myanmar",5.962332765736343
+"change, Widowed|Nepal",-4.065090794663953
+"change, Widowed|Pakistan",-19.932178497314453
+"change, Widowed|Papua New Guinea",-8.201005174249229
+"change, Widowed|Philippines",0.1091473340659365
+"change, Widowed|Timor-Leste",7.204643249511719
+"rank random, Widowed",59.94506342773991
+"rank random, Widowed|Afghanistan",58.99087832350259
+"rank random, Widowed|Cambodia",57.266478595976
+"rank random, Widowed|India",66.98167506166376
+"rank random, Widowed|Myanmar",61.88951608963756
+"rank random, Widowed|Nepal",61.4182913426216
+"rank random, Widowed|Pakistan",34.52699279785156
+"rank random, Widowed|Papua New Guinea",57.905230121776725
+"rank random, Widowed|Philippines",67.50214785989111
+"rank random, Widowed|Timor-Leste",73.02436065673828
+"change, Never married",-1.5693484422908668
+"change, Never married|Afghanistan",
+"change, Never married|Cambodia",-3.367898025693186
+"change, Never married|India",0.1784206412982857
+"change, Never married|Myanmar",-6.766628676655157
+"change, Never married|Nepal",0.1235826752694568
+"change, Never married|Pakistan",
+"change, Never married|Papua New Guinea",-1.1181506317135372
+"change, Never married|Philippines",0.6911260396643278
+"change, Never married|Timor-Leste",-0.7258911182062581
+"rank random, Never married",17.89697959440417
+"rank random, Never married|Afghanistan",
+"rank random, Never married|Cambodia",24.128130075085043
+"rank random, Never married|India",11.669461700173096
+"rank random, Never married|Myanmar",22.496971608297056
+"rank random, Never married|Nepal",13.779788891993087
+"rank random, Never married|Pakistan",
+"rank random, Never married|Papua New Guinea",14.295593406224915
+"rank random, Never married|Philippines",22.266730165948974
+"rank random, Never married|Timor-Leste",16.642181313106992
+"change, Paid work for cash",2.714849225105341
+"change, Paid work for cash|Afghanistan",3.96848789617128
+"change, Paid work for cash|Cambodia",0.0716110970533145
+"change, Paid work for cash|India",2.3857671967990335
+"change, Paid work for cash|Myanmar",4.012245065855669
+"change, Paid work for cash|Nepal",1.7229388301705202
+"change, Paid work for cash|Pakistan",4.235337156930488
+"change, Paid work for cash|Papua New Guinea",2.4292374928064686
+"change, Paid work for cash|Philippines",1.7191093888788327
+"change, Paid work for cash|Timor-Leste",3.888908901282463
+"rank random, Paid work for cash",69.39630737537462
+"rank random, Paid work for cash|Afghanistan",76.19536409258761
+"rank random, Paid work for cash|Cambodia",69.29794988976973
+"rank random, Paid work for cash|India",74.82275217270966
+"rank random, Paid work for cash|Myanmar",71.92846987478302
+"rank random, Paid work for cash|Nepal",66.05995883649948
+"rank random, Paid work for cash|Pakistan",59.951890076394925
+"rank random, Paid work for cash|Papua New Guinea",62.96315062071824
+"rank random, Paid work for cash|Philippines",68.62484569097981
+"rank random, Paid work for cash|Timor-Leste",74.72238512392913
+"change, No paid work for cash",-1.3528988084638336
+"change, No paid work for cash|Afghanistan",1.0621032083417508
+"change, No paid work for cash|Cambodia",-0.0863495526282043
+"change, No paid work for cash|India",-1.1894416307984996
+"change, No paid work for cash|Myanmar",-5.2600397403448005
+"change, No paid work for cash|Nepal",-1.4125186834187935
+"change, No paid work for cash|Pakistan",-2.9121107308915146
+"change, No paid work for cash|Papua New Guinea",-0.0561398369685682
+"change, No paid work for cash|Philippines",-1.266468677450992
+"change, No paid work for cash|Timor-Leste",-1.0551236320148814
+"rank random, No paid work for cash",63.602517159204154
+"rank random, No paid work for cash|Afghanistan",59.88862485479652
+"rank random, No paid work for cash|Cambodia",62.10083419939826
+"rank random, No paid work for cash|India",63.76876599833192
+"rank random, No paid work for cash|Myanmar",64.03184464742169
+"rank random, No paid work for cash|Nepal",68.89113445547697
+"rank random, No paid work for cash|Pakistan",67.03902396666322
+"rank random, No paid work for cash|Papua New Guinea",59.347284915173965
+"rank random, No paid work for cash|Philippines",63.18675552832716
+"rank random, No paid work for cash|Timor-Leste",64.16838586724768
+"change, No say in decisions",1.2505679060423498
+"change, No say in decisions|Afghanistan",2.673193053422716
+"change, No say in decisions|Cambodia",13.056894066266873
+"change, No say in decisions|India",0.6285485869674676
+"change, No say in decisions|Myanmar",-5.793493889680289
+"change, No say in decisions|Nepal",0.7698308476090026
+"change, No say in decisions|Pakistan",-3.4395415678841905
+"change, No say in decisions|Papua New Guinea",-0.9195431960893676
+"change, No say in decisions|Philippines",1.3972378768793705
+"change, No say in decisions|Timor-Leste",2.8819853768895674
+"rank random, No say in decisions",73.33548147309176
+"rank random, No say in decisions|Afghanistan",60.945334474164305
+"rank random, No say in decisions|Cambodia",64.17225970056859
+"rank random, No say in decisions|India",73.23607423929307
+"rank random, No say in decisions|Myanmar",82.82411183921614
+"rank random, No say in decisions|Nepal",71.16091455545298
+"rank random, No say in decisions|Pakistan",76.51490292593112
+"rank random, No say in decisions|Papua New Guinea",69.10834200788909
+"rank random, No say in decisions|Philippines",83.29342507150253
+"rank random, No say in decisions|Timor-Leste",78.76396844380807
+"change, Say in at least one decision",0.0881458381851017
+"change, Say in at least one decision|Afghanistan",0.714214751864002
+"change, Say in at least one decision|Cambodia",-0.6733209340669557
+"change, Say in at least one decision|India",-0.5889106094756671
+"change, Say in at least one decision|Myanmar",1.3720218541517843
+"change, Say in at least one decision|Nepal",-0.6776461961236344
+"change, Say in at least one decision|Pakistan",0.5324159776830895
+"change, Say in at least one decision|Papua New Guinea",0.3708776094164028
+"change, Say in at least one decision|Philippines",0.1141353895655196
+"change, Say in at least one decision|Timor-Leste",-0.3704752993486249
+"rank random, Say in at least one decision",66.44949086977992
+"rank random, Say in at least one decision|Afghanistan",61.67685823715557
+"rank random, Say in at least one decision|Cambodia",67.47315045237676
+"rank random, Say in at least one decision|India",66.94356316292759
+"rank random, Say in at least one decision|Myanmar",68.82177984983075
+"rank random, Say in at least one decision|Nepal",68.8864043078349
+"rank random, Say in at least one decision|Pakistan",56.96913079242028
+"rank random, Say in at least one decision|Papua New Guinea",62.0688970586933
+"rank random, Say in at least one decision|Philippines",71.6670052065167
+"rank random, Say in at least one decision|Timor-Leste",73.5386287602634
+"change, No schooling",-0.9297847940169276
+"change, No schooling|Afghanistan",0.7227578529235461
+"change, No schooling|Cambodia",-1.1232276314015008
+"change, No schooling|India",-1.5925287302590634
+"change, No schooling|Myanmar",3.6788394338021337
+"change, No schooling|Nepal",-2.07226144291749
+"change, No schooling|Pakistan",-4.2814339747037815
+"change, No schooling|Papua New Guinea",-0.2211709545957803
+"change, No schooling|Philippines",-1.0807419662485858
+"change, No schooling|Timor-Leste",-2.3982957327518273
+"rank random, No schooling",73.64973524149656
+"rank random, No schooling|Afghanistan",62.16467076835486
+"rank random, No schooling|Cambodia",72.65354419134515
+"rank random, No schooling|India",72.79780730291816
+"rank random, No schooling|Myanmar",75.04036571762123
+"rank random, No schooling|Nepal",72.6212617994164
+"rank random, No schooling|Pakistan",74.17621410481217
+"rank random, No schooling|Papua New Guinea",71.07347918648362
+"rank random, No schooling|Philippines",90.43880859802442
+"rank random, No schooling|Timor-Leste",71.88146550449315
+"change, Primary schooling",1.9226609642756796
+"change, Primary schooling|Afghanistan",7.152864493721289
+"change, Primary schooling|Cambodia",2.277915934217622
+"change, Primary schooling|India",2.271964027646613
+"change, Primary schooling|Myanmar",-0.604086456796194
+"change, Primary schooling|Nepal",3.539774182754174
+"change, Primary schooling|Pakistan",2.619079700829367
+"change, Primary schooling|Papua New Guinea",0.4117043617939094
+"change, Primary schooling|Philippines",-0.1780127125628433
+"change, Primary schooling|Timor-Leste",-0.1872548531228205
+"rank random, Primary schooling",65.94290213393427
+"rank random, Primary schooling|Afghanistan",58.460863937075125
+"rank random, Primary schooling|Cambodia",65.482189387558
+"rank random, Primary schooling|India",70.2498780825487
+"rank random, Primary schooling|Myanmar",69.72383188370195
+"rank random, Primary schooling|Nepal",70.65316906846219
+"rank random, Primary schooling|Pakistan",56.80052623870739
+"rank random, Primary schooling|Papua New Guinea",60.80931434959161
+"rank random, Primary schooling|Philippines",73.37555704175072
+"rank random, Primary schooling|Timor-Leste",67.93078921601276
+"change, Secondary schooling",-0.000148500758368
+"change, Secondary schooling|Afghanistan",5.283541033134167
+"change, Secondary schooling|Cambodia",-2.5894410412620954
+"change, Secondary schooling|India",0.1075882083063032
+"change, Secondary schooling|Myanmar",-1.87584190712723
+"change, Secondary schooling|Nepal",-1.9490854808974327
+"change, Secondary schooling|Pakistan",1.4354163366195478
+"change, Secondary schooling|Papua New Guinea",0.2260700584777623
+"change, Secondary schooling|Philippines",-1.28386786882046
+"change, Secondary schooling|Timor-Leste",0.6442841547441253
+"rank random, Secondary schooling",61.69129336298751
+"rank random, Secondary schooling|Afghanistan",64.04801205387825
+"rank random, Secondary schooling|Cambodia",70.74424964890076
+"rank random, Secondary schooling|India",61.25139632879893
+"rank random, Secondary schooling|Myanmar",66.59804578454349
+"rank random, Secondary schooling|Nepal",60.280903024202544
+"rank random, Secondary schooling|Pakistan",56.50179283708276
+"rank random, Secondary schooling|Papua New Guinea",46.58872849749819
+"rank random, Secondary schooling|Philippines",66.9046120264377
+"rank random, Secondary schooling|Timor-Leste",62.303900065544944
+"change, Higher education",8.124560685300715
+"change, Higher education|Afghanistan",12.36439497048975
+"change, Higher education|Cambodia",2.491820896448117
+"change, Higher education|India",7.140737166373594
+"change, Higher education|Myanmar",10.100028651712078
+"change, Higher education|Nepal",5.778487762535139
+"change, Higher education|Pakistan",6.994249035203726
+"change, Higher education|Papua New Guinea",12.293244024653388
+"change, Higher education|Philippines",3.8920829148971
+"change, Higher education|Timor-Leste",12.066000745393543
+"rank random, Higher education",41.769662387121485
+"rank random, Higher education|Afghanistan",11.686482000698115
+"rank random, Higher education|Cambodia",35.69859395584763
+"rank random, Higher education|India",38.37629455978577
+"rank random, Higher education|Myanmar",46.75850668295468
+"rank random, Higher education|Nepal",42.237234393007455
+"rank random, Higher education|Pakistan",38.877457293299216
+"rank random, Higher education|Papua New Guinea",54.95141522705296
+"rank random, Higher education|Philippines",55.74685598232245
+"rank random, Higher education|Timor-Leste",51.5941213891251
+"change, Poorest fifth",1.6789698294522055
+"change, Poorest fifth|Afghanistan",4.535075422944955
+"change, Poorest fifth|Cambodia",1.9810785060165217
+"change, Poorest fifth|India",1.4295169877463303
+"change, Poorest fifth|Myanmar",2.483448489105982
+"change, Poorest fifth|Nepal",1.6019287194366083
+"change, Poorest fifth|Pakistan",-0.5579082796390137
+"change, Poorest fifth|Papua New Guinea",2.9394329998478
+"change, Poorest fifth|Philippines",0.6949650482503283
+"change, Poorest fifth|Timor-Leste",0.0031905713603385
+"rank random, Poorest fifth",70.21780789753822
+"rank random, Poorest fifth|Afghanistan",66.03883000828978
+"rank random, Poorest fifth|Cambodia",67.60977677391787
+"rank random, Poorest fifth|India",71.92654044564036
+"rank random, Poorest fifth|Myanmar",73.74233742416723
+"rank random, Poorest fifth|Nepal",76.56632194714736
+"rank random, Poorest fifth|Pakistan",60.42366863585093
+"rank random, Poorest fifth|Papua New Guinea",70.78949514526303
+"rank random, Poorest fifth|Philippines",74.7548300055999
+"rank random, Poorest fifth|Timor-Leste",70.10847069196757
+"change, Richest fifth",4.447760467449734
+"change, Richest fifth|Afghanistan",5.6113786573407
+"change, Richest fifth|Cambodia",1.372556844369324
+"change, Richest fifth|India",3.0360001965807744
+"change, Richest fifth|Myanmar",10.612285821454464
+"change, Richest fifth|Nepal",1.5707489237280214
+"change, Richest fifth|Pakistan",8.856705098855668
+"change, Richest fifth|Papua New Guinea",3.2878065107544314
+"change, Richest fifth|Philippines",1.782262670729618
+"change, Richest fifth|Timor-Leste",3.9000994832346016
+"rank random, Richest fifth",55.1410260192387
+"rank random, Richest fifth|Afghanistan",49.629316629839614
+"rank random, Richest fifth|Cambodia",73.30885900287998
+"rank random, Richest fifth|India",51.22602743003946
+"rank random, Richest fifth|Myanmar",58.87606342288056
+"rank random, Richest fifth|Nepal",52.2477188649824
+"rank random, Richest fifth|Pakistan",33.28943254863628
+"rank random, Richest fifth|Papua New Guinea",49.83984140022102
+"rank random, Richest fifth|Philippines",52.95832949257539
+"rank random, Richest fifth|Timor-Leste",74.89364538109359
+"change, Urban",3.521064546052474
+"change, Urban|Afghanistan",5.274119723593338
+"change, Urban|Cambodia",2.416592590343579
+"change, Urban|India",3.2565837799491697
+"change, Urban|Myanmar",5.8869826933566625
+"change, Urban|Nepal",2.328327294123405
+"change, Urban|Pakistan",3.5378117284987547
+"change, Urban|Papua New Guinea",4.055427943740575
+"change, Urban|Philippines",2.181075644792178
+"change, Urban|Timor-Leste",2.7526595160746035
+"rank random, Urban",62.82913290572802
+"rank random, Urban|Afghanistan",52.59628196693683
+"rank random, Urban|Cambodia",60.29961228625262
+"rank random, Urban|India",65.4617655490161
+"rank random, Urban|Myanmar",72.84206176163792
+"rank random, Urban|Nepal",65.40102753387619
+"rank random, Urban|Pakistan",51.70319419130895
+"rank random, Urban|Papua New Guinea",58.721009380220686
+"rank random, Urban|Philippines",64.73873311802309
+"rank random, Urban|Timor-Leste",73.69851036427973
+"change, Rural",-1.187451464139198
+"change, Rural|Afghanistan",0.0852797503420208
+"change, Rural|Cambodia",-0.6132806426373548
+"change, Rural|India",-1.0465492226704394
+"change, Rural|Myanmar",-0.9054990190203236
+"change, Rural|Nepal",-2.2277421441386385
+"change, Rural|Pakistan",-3.156740353704385
+"change, Rural|Papua New Guinea",-0.0880580331873081
+"change, Rural|Philippines",-1.3687836335393018
+"change, Rural|Timor-Leste",-1.3656898786970508
+"rank random, Rural",66.72093071970073
+"rank random, Rural|Afghanistan",64.35526459692842
+"rank random, Rural|Cambodia",69.58675109268623
+"rank random, Rural|India",67.84776196934506
+"rank random, Rural|Myanmar",67.95918398411787
+"rank random, Rural|Nepal",69.70787187613125
+"rank random, Rural|Pakistan",70.97402201447984
+"rank random, Rural|Papua New Guinea",59.89939600787952
+"rank random, Rural|Philippines",67.20587714234338
+"rank random, Rural|Timor-Leste",62.952247793395
+"log odds, never told",-0.0030637060031735
+"log odds, never told|Afghanistan",-0.024531895154308
+"log odds, never told|Cambodia",0.0222559374493829
+"log odds, never told|India",-0.0311256125984235
+"log odds, never told|Myanmar",0.0566418729878618
+"log odds, never told|Nepal",0.0146288258186041
+"log odds, never told|Pakistan",-0.055758120029115
+"log odds, never told|Papua New Guinea",-0.0255419998020473
+"log odds, never told|Philippines",0.0198845855343827
+"log odds, never told|Timor-Leste",-0.0040269482348996
+"log odds, told",0.0281151253359138
+"log odds, told|Afghanistan",-0.0174011803112413
+"log odds, told|Cambodia",0.0136608686693022
+"log odds, told|India",0.0037648181709173
+"log odds, told|Myanmar",0.1433850433745637
+"log odds, told|Nepal",0.0370308782838906
+"log odds, told|Pakistan",0.0274938515974784
+"log odds, told|Papua New Guinea",-0.0359627093758599
+"log odds, told|Philippines",0.033961295595279
+"log odds, told|Timor-Leste",0.0471032620188941
+"H3 log odds, union",-0.3508888409609007
+"H3 log odds, nocash",-0.105744017706113
+"H3 log odds, nosay",0.0076144418403245
+"H3 log odds, schooling",0.0064625861215408
+"H3 log odds, wealth",-0.0032217573360557
+"H3 log odds, widowed",-0.2876261650163932
+"H3 log odds, never",-0.4247599144349518
+"change flagged 10, never told",-0.5453178119900326
+"change flagged 10, never told|Afghanistan",2.9416614314566742
+"change flagged 10, never told|Cambodia",-1.5335007127239524
+"change flagged 10, never told|India",0.444725224470026
+"change flagged 10, never told|Myanmar",-1.1615387859765467
+"change flagged 10, never told|Nepal",-0.4719139730178469
+"change flagged 10, never told|Pakistan",-5.545590782482871
+"change flagged 10, never told|Papua New Guinea",-0.4954031898057001
+"change flagged 10, never told|Philippines",-0.2162582561314166
+"change flagged 10, never told|Timor-Leste",1.12995873630134
+"change flagged 10, told",0.9730125446097824
+"change flagged 10, told|Afghanistan",3.380876498800754
+"change flagged 10, told|Cambodia",-2.73895811725466
+"change flagged 10, told|India",0.6899307197566494
+"change flagged 10, told|Myanmar",-1.7937291308624084
+"change flagged 10, told|Nepal",-1.531594187784839
+"change flagged 10, told|Pakistan",6.0117641715174654
+"change flagged 10, told|Papua New Guinea",1.0095627322391036
+"change flagged 10, told|Philippines",0.0837766489258008
+"change flagged 10, told|Timor-Leste",3.645483566150179
+"change flagged 10, difference",-1.5183303565998156
+"change flagged 10, difference|Afghanistan",-0.4392150673440791
+"change flagged 10, difference|Cambodia",1.2054574045307076
+"change flagged 10, difference|India",-0.2452054952866234
+"change flagged 10, difference|Myanmar",0.6321903448858617
+"change flagged 10, difference|Nepal",1.059680214766992
+"change flagged 10, difference|Pakistan",-11.557354954000337
+"change flagged 10, difference|Papua New Guinea",-1.5049659220448035
+"change flagged 10, difference|Philippines",-0.3000349050572174
+"change flagged 10, difference|Timor-Leste",-2.515524829848838
+"change flagged 20, never told",-0.8032693436531013
+"change flagged 20, never told|Afghanistan",1.9873488765364091
+"change flagged 20, never told|Cambodia",-1.935282260680678
+"change flagged 20, never told|India",0.8942097265132839
+"change flagged 20, never told|Myanmar",-0.417279060311472
+"change flagged 20, never told|Nepal",-1.840179192890197
+"change flagged 20, never told|Pakistan",-8.379451389753278
+"change flagged 20, never told|Papua New Guinea",0.8253198745717069
+"change flagged 20, never told|Philippines",0.8978219736680363
+"change flagged 20, never told|Timor-Leste",0.7380673594682771
+"change flagged 20, told",0.4488182511467795
+"change flagged 20, told|Afghanistan",2.9007880710794987
+"change flagged 20, told|Cambodia",-2.175218072287731
+"change flagged 20, told|India",0.3266312547020614
+"change flagged 20, told|Myanmar",0.6486308819186584
+"change flagged 20, told|Nepal",0.2800370606701255
+"change flagged 20, told|Pakistan",0.993271323844674
+"change flagged 20, told|Papua New Guinea",-0.4608766448996595
+"change flagged 20, told|Philippines",-0.0748916438928
+"change flagged 20, told|Timor-Leste",1.600992029186187
+"change flagged 20, difference",-1.2520875947998806
+"change flagged 20, difference|Afghanistan",-0.9134391945430892
+"change flagged 20, difference|Cambodia",0.2399358116070531
+"change flagged 20, difference|India",0.5675784718112225
+"change flagged 20, difference|Myanmar",-1.0659099422301304
+"change flagged 20, difference|Nepal",-2.1202162535603226
+"change flagged 20, difference|Pakistan",-9.372722713597952
+"change flagged 20, difference|Papua New Guinea",1.2861965194713665
+"change flagged 20, difference|Philippines",0.9727136175608364
+"change flagged 20, difference|Timor-Leste",-0.8629246697179099
+"H4, corrected approved 10",-0.7703353934705688
+"H4, corrected approved 10|Afghanistan",-1.5424499347263747
+"H4, corrected approved 10|Cambodia",-0.0147189214008894
+"H4, corrected approved 10|India",0.0014430180705154
+"H4, corrected approved 10|Myanmar",-1.556619436312071
+"H4, corrected approved 10|Nepal",0.3994381926921281
+"H4, corrected approved 10|Pakistan",-2.2690821888082717
+"H4, corrected approved 10|Papua New Guinea",-0.7350210453909636
+"H4, corrected approved 10|Philippines",-0.590790369455823
+"H4, corrected approved 10|Timor-Leste",-0.6252178559033691
+"gain flagged 10, corrected approved 10",-0.2372628274905414
+"gain flagged 10, corrected approved 10|Afghanistan",-3.644616912763865
+"gain flagged 10, corrected approved 10|Cambodia",0.9527638796080448
+"gain flagged 10, corrected approved 10|India",-0.2802404266644673
+"gain flagged 10, corrected approved 10|Myanmar",0.457188216038709
+"gain flagged 10, corrected approved 10|Nepal",0.5002682027429373
+"gain flagged 10, corrected approved 10|Pakistan",2.311324357595374
+"gain flagged 10, corrected approved 10|Papua New Guinea",-0.3417713664842762
+"gain flagged 10, corrected approved 10|Philippines",-0.4601462266440464
+"gain flagged 10, corrected approved 10|Timor-Leste",-1.630135170843284
+"gain flagged 20, corrected approved 10",-0.3404487721534379
+"gain flagged 20, corrected approved 10|Afghanistan",-1.9449784892430124
+"gain flagged 20, corrected approved 10|Cambodia",2.840035505208127
+"gain flagged 20, corrected approved 10|India",-0.6691232551845921
+"gain flagged 20, corrected approved 10|Myanmar",-1.590227216995708
+"gain flagged 20, corrected approved 10|Nepal",2.549680122018981
+"gain flagged 20, corrected approved 10|Pakistan",2.8146652634948195
+"gain flagged 20, corrected approved 10|Papua New Guinea",-1.7841084085835943
+"gain flagged 20, corrected approved 10|Philippines",-1.2413890284656672
+"gain flagged 20, corrected approved 10|Timor-Leste",-4.038593441630295
+"H4, corrected approved 20",-0.236681702911952
+"H4, corrected approved 20|Afghanistan",-1.084449779804704
+"H4, corrected approved 20|Cambodia",-0.1087302246906371
+"H4, corrected approved 20|India",0.2478341214116732
+"H4, corrected approved 20|Myanmar",-0.8357596406091613
+"H4, corrected approved 20|Nepal",0.7871830933785781
+"H4, corrected approved 20|Pakistan",-0.8119295753884526
+"H4, corrected approved 20|Papua New Guinea",-0.4795872368431867
+"H4, corrected approved 20|Philippines",-0.1699118430506604
+"H4, corrected approved 20|Timor-Leste",0.3252157593889828
+"gain flagged 10, corrected approved 20",0.4667131008305053
+"gain flagged 10, corrected approved 20|Afghanistan",-2.6305764609846145
+"gain flagged 10, corrected approved 20|Cambodia",0.7037626792281158
+"gain flagged 10, corrected approved 20|India",-0.1333494347145981
+"gain flagged 10, corrected approved 20|Myanmar",0.4139313955289989
+"gain flagged 10, corrected approved 20|Nepal",1.114300547943246
+"gain flagged 10, corrected approved 20|Pakistan",4.939128406946332
+"gain flagged 10, corrected approved 20|Papua New Guinea",-0.2578511364365761
+"gain flagged 10, corrected approved 20|Philippines",0.1685085092543662
+"gain flagged 10, corrected approved 20|Timor-Leste",-0.1174365992907224
+"gain flagged 20, corrected approved 20",0.8020540068045998
+"gain flagged 20, corrected approved 20|Afghanistan",-1.2482313223780217
+"gain flagged 20, corrected approved 20|Cambodia",1.666722625703861
+"gain flagged 20, corrected approved 20|India",-0.2105111122419741
+"gain flagged 20, corrected approved 20|Myanmar",0.7738532879983395
+"gain flagged 20, corrected approved 20|Nepal",2.935231722208152
+"gain flagged 20, corrected approved 20|Pakistan",5.821836123736138
+"gain flagged 20, corrected approved 20|Papua New Guinea",-0.9873968517849384
+"gain flagged 20, corrected approved 20|Philippines",-0.6150062452743943
+"gain flagged 20, corrected approved 20|Timor-Leste",-0.9180121667257632
+"H4, corrected approved 40",0.2611219617442016
+"H4, corrected approved 40|Afghanistan",-0.56682027908623
+"H4, corrected approved 40|Cambodia",0.2703889081808713
+"H4, corrected approved 40|India",0.5806328492967846
+"H4, corrected approved 40|Myanmar",-0.3429959293795304
+"H4, corrected approved 40|Nepal",1.4597532682572267
+"H4, corrected approved 40|Pakistan",-0.0533813238386684
+"H4, corrected approved 40|Papua New Guinea",-0.4098579022805991
+"H4, corrected approved 40|Philippines",0.1199474904763266
+"H4, corrected approved 40|Timor-Leste",1.292430574071634
+"gain flagged 10, corrected approved 40",0.7821318422651555
+"gain flagged 10, corrected approved 40|Afghanistan",-2.067786376722564
+"gain flagged 10, corrected approved 40|Cambodia",0.965398883168358
+"gain flagged 10, corrected approved 40|India",0.2209763458883707
+"gain flagged 10, corrected approved 40|Myanmar",-0.2326677566445692
+"gain flagged 10, corrected approved 40|Nepal",1.7748074321756824
+"gain flagged 10, corrected approved 40|Pakistan",2.8122874231615667
+"gain flagged 10, corrected approved 40|Papua New Guinea",0.302955183401931
+"gain flagged 10, corrected approved 40|Philippines",0.5707751827219985
+"gain flagged 10, corrected approved 40|Timor-Leste",2.6924402632356257
+"gain flagged 20, corrected approved 40",1.3745197002087433
+"gain flagged 20, corrected approved 40|Afghanistan",-1.028122470912889
+"gain flagged 20, corrected approved 40|Cambodia",1.8576705601796344
+"gain flagged 20, corrected approved 40|India",-0.1526655914418667
+"gain flagged 20, corrected approved 40|Myanmar",0.6946549080115471
+"gain flagged 20, corrected approved 40|Nepal",3.964654767101132
+"gain flagged 20, corrected approved 40|Pakistan",6.126363409987463
+"gain flagged 20, corrected approved 40|Papua New Guinea",-0.5358613055192482
+"gain flagged 20, corrected approved 40|Philippines",-0.2568156502422462
+"gain flagged 20, corrected approved 40|Timor-Leste",1.7007986747151649
+"H4, corrected survey 10",-2.5182465349451415
+"H4, corrected survey 10|Afghanistan",-4.683285572591169
+"H4, corrected survey 10|Cambodia",-2.145318414762101
+"H4, corrected survey 10|India",-2.260783976761132
+"H4, corrected survey 10|Myanmar",-3.881397353050048
+"H4, corrected survey 10|Nepal",-1.050580693203598
+"H4, corrected survey 10|Pakistan",-2.272765899066948
+"H4, corrected survey 10|Papua New Guinea",-2.235311200065398
+"H4, corrected survey 10|Philippines",-2.077293937724675
+"H4, corrected survey 10|Timor-Leste",-2.0574817672812062
+"gain flagged 10, corrected survey 10",-0.9927225261806172
+"gain flagged 10, corrected survey 10|Afghanistan",-6.672797176158381
+"gain flagged 10, corrected survey 10|Cambodia",1.143157628033204
+"gain flagged 10, corrected survey 10|India",-1.9748139551075712
+"gain flagged 10, corrected survey 10|Myanmar",1.089749937736712
+"gain flagged 10, corrected survey 10|Nepal",-0.0126899273274154
+"gain flagged 10, corrected survey 10|Pakistan",2.7536856875002145
+"gain flagged 10, corrected survey 10|Papua New Guinea",-2.179556901283164
+"gain flagged 10, corrected survey 10|Philippines",-2.061813742564533
+"gain flagged 10, corrected survey 10|Timor-Leste",-1.0194242864546197
+"gain flagged 20, corrected survey 10",-1.2288412019116766
+"gain flagged 20, corrected survey 10|Afghanistan",-6.065952652806734
+"gain flagged 20, corrected survey 10|Cambodia",1.5464615824222787
+"gain flagged 20, corrected survey 10|India",-3.4320914985734667
+"gain flagged 20, corrected survey 10|Myanmar",-0.9921906412133992
+"gain flagged 20, corrected survey 10|Nepal",1.9227388935316243
+"gain flagged 20, corrected survey 10|Pakistan",5.4355093108698975
+"gain flagged 20, corrected survey 10|Papua New Guinea",-3.980053931750826
+"gain flagged 20, corrected survey 10|Philippines",-3.5661370834885986
+"gain flagged 20, corrected survey 10|Timor-Leste",-1.927854796195863
+"H4, corrected survey 20",-1.060068360150155
+"H4, corrected survey 20|Afghanistan",-3.1407455591113393
+"H4, corrected survey 20|Cambodia",-0.6331335493792954
+"H4, corrected survey 20|India",-0.5269447614332018
+"H4, corrected survey 20|Myanmar",-2.6588056453255455
+"H4, corrected survey 20|Nepal",0.5116001020136471
+"H4, corrected survey 20|Pakistan",-0.3934812890043457
+"H4, corrected survey 20|Papua New Guinea",-1.434881290319744
+"H4, corrected survey 20|Philippines",-0.8149764222144575
+"H4, corrected survey 20|Timor-Leste",-0.4492468265771105
+"gain flagged 10, corrected survey 20",0.2397569016397254
+"gain flagged 10, corrected survey 20|Afghanistan",-5.398341960770933
+"gain flagged 10, corrected survey 20|Cambodia",1.696581556821021
+"gain flagged 10, corrected survey 20|India",-0.7333004619348025
+"gain flagged 10, corrected survey 20|Myanmar",1.1555606214372898
+"gain flagged 10, corrected survey 20|Nepal",1.023545571004448
+"gain flagged 10, corrected survey 20|Pakistan",6.01556463311933
+"gain flagged 10, corrected survey 20|Papua New Guinea",-0.3132445936791007
+"gain flagged 10, corrected survey 20|Philippines",-0.7832710412219491
+"gain flagged 10, corrected survey 20|Timor-Leste",-0.5052822100177743
+"gain flagged 20, corrected survey 20",0.1331493913066671
+"gain flagged 20, corrected survey 20|Afghanistan",-4.26843156468256
+"gain flagged 20, corrected survey 20|Cambodia",2.278356306060517
+"gain flagged 20, corrected survey 20|India",-1.7069672383617387
+"gain flagged 20, corrected survey 20|Myanmar",-1.035847794189027
+"gain flagged 20, corrected survey 20|Nepal",3.72793837842516
+"gain flagged 20, corrected survey 20|Pakistan",7.263375150718415
+"gain flagged 20, corrected survey 20|Papua New Guinea",-2.649770917156059
+"gain flagged 20, corrected survey 20|Philippines",-1.613040968001456
+"gain flagged 20, corrected survey 20|Timor-Leste",-0.7972668310532477
+"H4, corrected survey 40",-0.1844808784302121
+"H4, corrected survey 40|Afghanistan",-1.3831653274255566
+"H4, corrected survey 40|Cambodia",0.1005404182081211
+"H4, corrected survey 40|India",0.153995212256662
+"H4, corrected survey 40|Myanmar",-2.002316619499365
+"H4, corrected survey 40|Nepal",1.7789301674043336
+"H4, corrected survey 40|Pakistan",-0.0888304698884518
+"H4, corrected survey 40|Papua New Guinea",-0.7409393609663931
+"H4, corrected survey 40|Philippines",-0.1896169839180007
+"H4, corrected survey 40|Timor-Leste",0.7110750579567415
+"gain flagged 10, corrected survey 40",1.043798195174594
+"gain flagged 10, corrected survey 40|Afghanistan",-4.268660557843329
+"gain flagged 10, corrected survey 40|Cambodia",2.168464114954043
+"gain flagged 10, corrected survey 40|India",-0.433303838652194
+"gain flagged 10, corrected survey 40|Myanmar",0.1869949985455923
+"gain flagged 10, corrected survey 40|Nepal",2.7635003897117505
+"gain flagged 10, corrected survey 40|Pakistan",4.789158293499172
+"gain flagged 10, corrected survey 40|Papua New Guinea",0.2127735576180379
+"gain flagged 10, corrected survey 40|Philippines",0.338676770414569
+"gain flagged 10, corrected survey 40|Timor-Leste",3.636580028323704
+"gain flagged 20, corrected survey 40",1.1751061188118264
+"gain flagged 20, corrected survey 40|Afghanistan",-1.753424974572925
+"gain flagged 20, corrected survey 40|Cambodia",2.7768394726351167
+"gain flagged 20, corrected survey 40|India",-0.7663023743754538
+"gain flagged 20, corrected survey 40|Myanmar",-1.4684003136431465
+"gain flagged 20, corrected survey 40|Nepal",5.531050802758088
+"gain flagged 20, corrected survey 40|Pakistan",7.089122752418464
+"gain flagged 20, corrected survey 40|Papua New Guinea",-1.3597938445123272
+"gain flagged 20, corrected survey 40|Philippines",-1.0595834357242064
+"gain flagged 20, corrected survey 40|Timor-Leste",1.586446984322825
+"gain random telling, corrected approved 40",0.22500605242792848
+"H4 above random telling, corrected approved 40",0.03611590931627312
+"gain random telling, corrected approved 40|Afghanistan",0.3469291181302947
+"H4 above random telling, corrected approved 40|Afghanistan",-0.9137493972165247
+"gain random telling, corrected approved 40|Cambodia",0.5182333438093997
+"H4 above random telling, corrected approved 40|Cambodia",-0.24784443562852837
+"gain random telling, corrected approved 40|India",0.36692463367760864
+"H4 above random telling, corrected approved 40|India",0.21370821561917597
+"gain random telling, corrected approved 40|Myanmar",-0.547984678712704
+"H4 above random telling, corrected approved 40|Myanmar",0.20498874933317357
+"gain random telling, corrected approved 40|Nepal",1.1065207668213055
+"H4 above random telling, corrected approved 40|Nepal",0.3532325014359212
+"gain random telling, corrected approved 40|Pakistan",-0.9940325923126503
+"H4 above random telling, corrected approved 40|Pakistan",0.9406512684739818
+"gain random telling, corrected approved 40|Papua New Guinea",-0.07073973146038563
+"H4 above random telling, corrected approved 40|Papua New Guinea",-0.33911817082021345
+"gain random telling, corrected approved 40|Philippines",0.39311717338820445
+"H4 above random telling, corrected approved 40|Philippines",-0.2731696829118779
+"gain random telling, corrected approved 40|Timor-Leste",0.9060864385102835
+"H4 above random telling, corrected approved 40|Timor-Leste",0.3863441355613505
+"gain random telling, corrected approved 20",-0.16042451094813642
+"H4 above random telling, corrected approved 20",-0.07625719196381558
+"gain random telling, corrected approved 20|Afghanistan",-0.34553660792059226
+"H4 above random telling, corrected approved 20|Afghanistan",-0.7389131718841117
+"gain random telling, corrected approved 20|Cambodia",0.2021336733764462
+"H4 above random telling, corrected approved 20|Cambodia",-0.3108638980670833
+"gain random telling, corrected approved 20|India",0.0026528714750307957
+"H4 above random telling, corrected approved 20|India",0.24518124993664242
+"gain random telling, corrected approved 20|Myanmar",-0.8271265318926356
+"H4 above random telling, corrected approved 20|Myanmar",-0.008633108716525673
+"gain random telling, corrected approved 20|Nepal",0.5677350554862756
+"H4 above random telling, corrected approved 20|Nepal",0.2194480378923025
+"gain random telling, corrected approved 20|Pakistan",-1.3527986614600676
+"H4 above random telling, corrected approved 20|Pakistan",0.540869086071615
+"gain random telling, corrected approved 20|Papua New Guinea",-0.15493171458940766
+"H4 above random telling, corrected approved 20|Papua New Guinea",-0.324655522253779
+"gain random telling, corrected approved 20|Philippines",0.07824645592924902
+"H4 above random telling, corrected approved 20|Philippines",-0.24815829897990943
+"gain random telling, corrected approved 20|Timor-Leste",0.3858048610624734
+"H4 above random telling, corrected approved 20|Timor-Leste",-0.06058910167349063
+"gain random telling, corrected approved 10",-0.7422662733303027
+"H4 above random telling, corrected approved 10",-0.02806912014026608
+"gain random telling, corrected approved 10|Afghanistan",-1.193480749330164
+"H4 above random telling, corrected approved 10|Afghanistan",-0.3489691853962107
+"gain random telling, corrected approved 10|Cambodia",-0.18285695250211562
+"H4 above random telling, corrected approved 10|Cambodia",0.16813803110122622
+"gain random telling, corrected approved 10|India",-0.596443169569994
+"H4 above random telling, corrected approved 10|India",0.5978861876405094
+"gain random telling, corrected approved 10|Myanmar",-1.3133083575257682
+"H4 above random telling, corrected approved 10|Myanmar",-0.24331107878630265
+"gain random telling, corrected approved 10|Nepal",-0.16201533727414202
+"H4 above random telling, corrected approved 10|Nepal",0.5614535299662702
+"gain random telling, corrected approved 10|Pakistan",-2.0193423154041756
+"H4 above random telling, corrected approved 10|Pakistan",-0.2497398734040961
+"gain random telling, corrected approved 10|Papua New Guinea",-0.4076785085172382
+"H4 above random telling, corrected approved 10|Papua New Guinea",-0.3273425368737254
+"gain random telling, corrected approved 10|Philippines",-0.3936071327344907
+"H4 above random telling, corrected approved 10|Philippines",-0.19718323672133226
+"gain random telling, corrected approved 10|Timor-Leste",-0.41166393711463556
+"H4 above random telling, corrected approved 10|Timor-Leste",-0.21355391878873353
+"gain random telling, corrected weights 40",0.2689545167166716
+"gain random telling, corrected weights 40|Afghanistan",0.5129689443231552
+"gain random telling, corrected weights 40|Cambodia",0.4274732206901114
+"gain random telling, corrected weights 40|India",0.4277103366741485
+"gain random telling, corrected weights 40|Myanmar",-0.22314250530477542
+"gain random telling, corrected weights 40|Nepal",0.9646117405934572
+"gain random telling, corrected weights 40|Pakistan",-0.7384199245438549
+"gain random telling, corrected weights 40|Papua New Guinea",-0.034784303644990196
+"gain random telling, corrected weights 40|Philippines",0.35435976285349446
+"gain random telling, corrected weights 40|Timor-Leste",0.7298133788092984
+"gain random telling, corrected answers 40",0.3878594470952821
+"gain random telling, corrected answers 40|Afghanistan",0.5876580816165418
+"gain random telling, corrected answers 40|Cambodia",0.4224259077671195
+"gain random telling, corrected answers 40|India",0.40413259776467714
+"gain random telling, corrected answers 40|Myanmar",-0.21993880985472483
+"gain random telling, corrected answers 40|Nepal",1.1546635739713584
+"gain random telling, corrected answers 40|Pakistan",-0.37456907971581016
+"gain random telling, corrected answers 40|Papua New Guinea",0.042584598286119775
+"gain random telling, corrected answers 40|Philippines",0.47290479174173217
+"gain random telling, corrected answers 40|Timor-Leste",1.0008733622805253
+"gain random telling, corrected survey 40",-0.11840046772815317
+"H4 above random telling, corrected survey 40",-0.06608041070205893
+"gain random telling, corrected survey 40|Afghanistan",-0.12173105397384344
+"H4 above random telling, corrected survey 40|Afghanistan",-1.2614342734517132
+"gain random telling, corrected survey 40|Cambodia",0.11279664297263674
+"H4 above random telling, corrected survey 40|Cambodia",-0.012256224764515641
+"gain random telling, corrected survey 40|India",0.07094365325068033
+"H4 above random telling, corrected survey 40|India",0.08305155900598166
+"gain random telling, corrected survey 40|Myanmar",-1.1263428944318077
+"H4 above random telling, corrected survey 40|Myanmar",-0.8759737250675574
+"gain random telling, corrected survey 40|Nepal",0.8959672122118694
+"H4 above random telling, corrected survey 40|Nepal",0.8829629551924643
+"gain random telling, corrected survey 40|Pakistan",-1.450516379070372
+"H4 above random telling, corrected survey 40|Pakistan",1.36168590918192
+"gain random telling, corrected survey 40|Papua New Guinea",-0.2309286904879024
+"H4 above random telling, corrected survey 40|Papua New Guinea",-0.5100106704784907
+"gain random telling, corrected survey 40|Philippines",0.15164364594309984
+"H4 above random telling, corrected survey 40|Philippines",-0.3412606298611005
+"gain random telling, corrected survey 40|Timor-Leste",0.6325636540322612
+"H4 above random telling, corrected survey 40|Timor-Leste",0.0785114039244803
+"gain random telling, corrected survey 20",-1.042289360216543
+"H4 above random telling, corrected survey 20",-0.017778999933611983
+"gain random telling, corrected survey 20|Afghanistan",-1.5438189149552946
+"H4 above random telling, corrected survey 20|Afghanistan",-1.5969266441560448
+"gain random telling, corrected survey 20|Cambodia",-0.6685260762481436
+"H4 above random telling, corrected survey 20|Cambodia",0.035392526868848195
+"gain random telling, corrected survey 20|India",-0.8926821462405541
+"H4 above random telling, corrected survey 20|India",0.3657373848073523
+"gain random telling, corrected survey 20|Myanmar",-2.2363738415923775
+"H4 above random telling, corrected survey 20|Myanmar",-0.422431803733168
+"gain random telling, corrected survey 20|Nepal",-0.08850088736577816
+"H4 above random telling, corrected survey 20|Nepal",0.6001009893794254
+"gain random telling, corrected survey 20|Pakistan",-2.0994188967984075
+"H4 above random telling, corrected survey 20|Pakistan",1.7059376077940618
+"gain random telling, corrected survey 20|Papua New Guinea",-0.7755304277708328
+"H4 above random telling, corrected survey 20|Papua New Guinea",-0.6593508625489113
+"gain random telling, corrected survey 20|Philippines",-0.6422250922854978
+"H4 above random telling, corrected survey 20|Philippines",-0.1727513299289597
+"gain random telling, corrected survey 20|Timor-Leste",-0.43352795869200395
+"H4 above random telling, corrected survey 20|Timor-Leste",-0.01571886788510657
+"gain random telling, corrected survey 10",-2.295245094649011
+"H4 above random telling, corrected survey 10",-0.22300144029613067
+"gain random telling, corrected survey 10|Afghanistan",-3.0861764238674856
+"H4 above random telling, corrected survey 10|Afghanistan",-1.5971091487236833
+"gain random telling, corrected survey 10|Cambodia",-1.8929357319963076
+"H4 above random telling, corrected survey 10|Cambodia",-0.25238268276579356
+"gain random telling, corrected survey 10|India",-2.1133743190797
+"H4 above random telling, corrected survey 10|India",-0.1474096576814321
+"gain random telling, corrected survey 10|Myanmar",-3.6512485296490644
+"H4 above random telling, corrected survey 10|Myanmar",-0.23014882340098364
+"gain random telling, corrected survey 10|Nepal",-1.213122954497298
+"H4 above random telling, corrected survey 10|Nepal",0.16254226129369997
+"gain random telling, corrected survey 10|Pakistan",-3.4719713590766004
+"H4 above random telling, corrected survey 10|Pakistan",1.1992054600096522
+"gain random telling, corrected survey 10|Papua New Guinea",-1.6812330157968134
+"H4 above random telling, corrected survey 10|Papua New Guinea",-0.5540781842685845
+"gain random telling, corrected survey 10|Philippines",-1.486810314602713
+"H4 above random telling, corrected survey 10|Philippines",-0.5904836231219619
+"gain random telling, corrected survey 10|Timor-Leste",-2.0603332032751136
+"H4 above random telling, corrected survey 10|Timor-Leste",0.0028514359939073586

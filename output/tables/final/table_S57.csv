@@ -1,0 +1,8 @@
+Characteristic,Risk rank,SE,p,Log odds,"SE, log odds","p, log odds"
+In a union,−1.43,1.44,.318,−0.351,0.084,< .001
+No paid work for cash,−4.07,1.88,.031,−0.106,0.047,.026
+No say in household decisions,0.44,3.28,.893,0.008,0.070,.914
+Years of schooling,0.29,0.24,.238,0.006,0.006,.254
+Wealth quintile,0.00,0.70,.998,−0.003,0.016,.842
+Widowed,1.32,5.11,.795,−0.288,0.135,.034
+Never married,−3.37,2.16,.118,−0.425,0.128,.001

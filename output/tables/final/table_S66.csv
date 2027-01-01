@@ -1,0 +1,7 @@
+Hypothesis,"Estimate, rank within country","SE, rank within country","p, rank within country","Estimate, rank within group","SE, rank within group","95% CI, rank within group","p, rank within group","Average, telling at random"
+"H1. Women who never told anyone, disclosed cases minus random cases",0.11,0.63,.856,−0.24,0.61,"[−1.43, 0.95]",.690,0.04 (0.04)
+H2. Change for women who never told anyone minus change for women who told someone,−0.65,0.74,.383,−1.02,0.71,"[−2.42, 0.38]",.154,0.07 (0.04)
+H3a. In a union compared with separated or divorced,−1.43,1.44,.318,−1.66,1.48,"[−4.57, 1.24]",.261,−0.15 (0.16)
+H3b. No paid work for cash compared with paid work,−4.07,1.88,.031,−3.99,2.00,"[−7.92, −0.07]",.046,−0.05 (0.18)
+H3c. No say in household decisions compared with say,0.44,3.28,.893,0.47,3.25,"[−5.89, 6.83]",.885,0.02 (0.31)
+H4. Gain after the correction minus gain when telling is random,0.04,0.63,.955,0.25,0.67,"[−1.06, 1.57]",.707,

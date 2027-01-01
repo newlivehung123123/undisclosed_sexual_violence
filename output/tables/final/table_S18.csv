@@ -1,0 +1,7 @@
+Hypothesis,Expected sign,Estimate,SE,95% CI,p,Holm-adjusted p,"p, telling at random",Bootstrap mean minus estimate,Supported
+"H1. Never-told women, disclosed cases minus random cases",Negative,0.11,0.63,"[−1.12, 1.35]",.856,> .999,.891,0.19,No
+H2. Change for never-told women minus change for women who told,Negative,−0.65,0.74,"[−2.10, 0.81]",.383,> .999,.030,0.47,No
+H3a. In a union compared with separated or divorced,Negative,−1.43,1.44,"[−4.25, 1.38]",.318,> .999,.396,−0.83,No
+H3b. No paid work for cash compared with paid work for cash,Negative,−4.07,1.88,"[−7.76, −0.37]",.031,.185,.020,0.37,No
+H3c. No say in household decisions compared with a say in at least one decision,Negative,0.44,3.28,"[−5.99, 6.87]",.893,> .999,.891,−0.74,No
+"H4. Never-told women, gain from the correction minus the gain when telling is random, 40% of women surveyed",Positive,0.04,0.63,"[−1.21, 1.28]",.955,> .999,.950,−0.06,No

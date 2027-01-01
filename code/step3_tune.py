@@ -10,6 +10,7 @@ from joblib import Parallel, delayed
 import config as C, enet, engine as E
 
 LAM = np.logspace(-2, -5.5, 8)
+LAM_TELLING = np.logspace(0, -3.5, 8)       # the telling model needs a stronger penalty, so its grid starts at 1
 ALPHA = (0.1, 0.5, 1.0)
 
 
@@ -20,19 +21,20 @@ def loss(s, y, w):
 def path(st, label, a):
     """Cross-validated loss for every penalty strength, from strong to weak."""
     if label == "telling":
-        Z, y, fold, w = st.ZV, st.T[st.iv].astype(float), st.foldV, st.w[st.iv]
+        X, y, fold, w = st.XV, st.T[st.iv].astype(float), st.foldV, st.w[st.iv]
     else:
-        Z, fold, w = st.Z, st.fold, st.w
+        X, fold, w = st.X, st.fold, st.w
         y = {"disclosed": st.T, "all": st.V, "random": st.draw(0)}[label].astype(float)
-    s = np.empty((len(LAM), len(y)))
+    grid = LAM_TELLING if label == "telling" else LAM
+    s = np.empty((len(grid), len(y)))
     for j in range(st.K):
         tr, start = fold != j, None
-        sd = enet.spread(Z, w / w[tr].sum(), tr, st.k)
-        for i, lam in enumerate(LAM * (10 if label == "telling" else 1)):
-            b0, b, _ = enet.fit(Z, y, w, tr, st.k, lam, a, sd=sd, start=start)
+        sd = enet.spread(X, w / w[tr].sum(), tr, st.k)
+        for i, lam in enumerate(grid):
+            b0, b, _ = enet.fit(X, y, w, tr, st.k, lam, a, sd=sd, start=start)
             start = (b0, b)
-            s[i, ~tr] = enet.predict(Z[~tr], b0, b)
-    return [dict(label=label, a=a, lam=lam * (10 if label == "telling" else 1), loss=loss(s[i], y, w)) for i, lam in enumerate(LAM)]
+            s[i, ~tr] = enet.predict(X.Z[~tr], b0, b)
+    return [dict(label=label, a=a, lam=lam, loss=loss(s[i], y, w)) for i, lam in enumerate(grid)]
 
 
 if __name__ == "__main__":

@@ -75,7 +75,7 @@ I changed the test of H4 on 23 December 2026, before opening any DHS data file. 
 
 **Changes to the Python code after opening the data files**
 
-I opened the data files of 17 surveys on 31 December 2026. The data file of Papua New Guinea 2016–18 was still pending at the DHS Program. I had tested no hypothesis and fitted no model when I made the changes below. The hypotheses and the tests are unchanged.
+I opened the data files of 17 surveys on 31 December 2026. The data file of Papua New Guinea 2016–18 was still pending at the DHS Program and arrived later on 31 December 2026. I had tested no hypothesis and fitted no model when I made the changes below. The hypotheses and the tests are unchanged.
 
 - In the India 2005–06 file, the variable for the primary sampling unit (V021) is empty. The code reads the cluster number (V001) instead.
 - 26 women with sexual violence, 25 in the Philippines 2017 and one in Afghanistan 2015, answered that they had sought help, but the files do not record from whom. The code now counts the 26 women as women who told someone.

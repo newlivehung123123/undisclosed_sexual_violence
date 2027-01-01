@@ -10,19 +10,20 @@ from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassif
 
 class Trees(E.Study):
     kind = "boosting"
+    jobs = I.JOBS
 
     def learn(self, key, j, y, w, tr, boot):
-        if not hasattr(self, "X"):
-            self.X = (self.Z - self.Z.min(axis=0)).astype(np.float32)
+        if not hasattr(self, "columns"):
+            self.columns = (self.Z - self.Z.min(axis=0)).astype(np.float32)
         i = np.where(tr & (w > 0))[0]
         if self.kind == "forest":
-            m = RandomForestClassifier(200, min_samples_leaf=50, max_features="sqrt", max_samples=0.3, n_jobs=I.JOBS, random_state=C.SEED)
+            m = RandomForestClassifier(200, min_samples_leaf=50, max_features="sqrt", max_samples=0.3, n_jobs=self.jobs, random_state=C.SEED)
         else:
             m = HistGradientBoostingClassifier(learning_rate=0.05, max_iter=150, max_leaf_nodes=15, min_samples_leaf=100,
                                                l2_regularization=1.0,
                                                early_stopping=False, random_state=C.SEED)
-        m.fit(self.X[i], y[i].astype(int), sample_weight=w[i])
-        p = m.predict_proba(self.X[self.cut[j]:self.cut[j + 1]])[:, 1]
+        m.fit(self.columns[i], y[i].astype(int), sample_weight=w[i])
+        p = m.predict_proba(self.columns[self.cut[j]:self.cut[j + 1]])[:, 1]
         # women with equal predictions are put in random order, and the result is in log odds as in the elastic net
         p = np.clip(p, 1e-6, 1 - 1e-6) + np.random.default_rng([C.SEED, j]).random(len(p)) * 1e-9
         return np.log(p / (1 - p))

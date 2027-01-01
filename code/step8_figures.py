@@ -52,7 +52,7 @@ def map_figure(d):
     v = d[(d.sv == 1) & d.file.isin(list(C.LATEST.values()))]
     share = v.groupby("iso").apply(lambda x: 100 * np.average(1 - x.told, weights=x.dweight), include_groups=False)
     shp = outlines()
-    fig, ax = plt.subplots(figsize=(WIDTH, 4.1))
+    fig, ax = plt.subplots(figsize=(WIDTH, 6.2))
     lo, hi = 10 * np.floor(share.min() / 10), 10 * np.ceil(share.max() / 10)
     norm = plt.Normalize(lo, hi)
     for code, polys in shp.items():
@@ -116,14 +116,14 @@ def learning():
     c = pd.read_csv(C.TAB / "learning_curve.csv")
     top = json.loads((C.TAB / "learning_curve_all.json").read_text())["all"]
     g = c.groupby("share")["rank"].agg(["mean", "min", "max"])
-    fig, ax = plt.subplots(figsize=(3.6, 2.9))
+    fig, ax = plt.subplots(figsize=(WIDTH, 3.6))
     x = 100 * g.index
     ax.fill_between(x, g["min"], g["max"], color="#dddddd", lw=0)
     ax.plot(x, g["mean"], color=INK, lw=1.4, marker="o", ms=3.5)
     ax.axhline(c.disclosed.iloc[0], color=HI, lw=1.6); ax.axhline(top, color=MID, lw=1, ls=(0, (4, 1.6)))
-    ax.text(100, c.disclosed.iloc[0], "Disclosed cases\n", color=INK, ha="right", va="center", linespacing=1.5, fontsize=7.5)
-    ax.text(5, top, "All cases", ha="left", va="bottom", fontsize=7.5)
-    ax.annotate("Corrected", (60, g["mean"].loc[.6]), xytext=(0, -12), textcoords="offset points", ha="center", va="top", fontsize=7.5)
+    ax.annotate("Disclosed cases", (101, c.disclosed.iloc[0]), xytext=(0, -4), textcoords="offset points", ha="right", va="top", fontsize=7.5)
+    ax.annotate("All cases", (1, top), xytext=(0, 3), textcoords="offset points", ha="left", va="bottom", fontsize=7.5)
+    ax.annotate("Corrected", (60, g["mean"].loc[.6]), xytext=(0, -5), textcoords="offset points", ha="center", va="top", fontsize=7.5)
     ax.set(xlim=(0, 102), xlabel="Women with survey answers, %", ylabel="Average risk rank,\nwomen who never told anyone")
     save(fig, "figure_4")
 
@@ -174,8 +174,9 @@ def supplementary(d, est):
     k = k[(k.index != "intercept") & ~k.index.str.startswith("file=")]                     # answers of the women only
     k["gap"] = k.disclosed - k.random
     fig, ax = plt.subplots(figsize=(WIDTH, 3.2))
-    ax.axhline(0, color=LIGHT, lw=.8); ax.plot(k.random, k.gap, "o", ms=4.2, color=INK, mec="white", mew=.4)
+    ax.plot(k.random, k.gap, "o", ms=4.2, color=INK, mec="white", mew=.4)
     lo, hi = k.random.min(), k.random.max(); right = hi + .12 * (hi - lo); top = k.gap.abs().nlargest(8).index
+    ax.plot([lo - .05 * (hi - lo), hi + .06 * (hi - lo)], [0, 0], color=LIGHT, lw=.8, zorder=0)
     ys = k.gap[top].sort_values(ascending=False); step = .075 * (k.gap.max() - k.gap.min()); at = ys.to_numpy().copy()
     for _ in range(200):                                                                  # names in one column, moved apart until none overlap
         for i in range(len(at) - 1):

@@ -1,0 +1,759 @@
+file,variable,label,used_as
+AFIR71,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+AFIR71,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+AFIR71,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+AFIR71,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+AFIR71,D105L,NA - Ever CS physical violence by husband/partner,physical act
+AFIR71,D105M,NA - Ever CS physical violence by husband/partner,physical act
+AFIR71,D105N,NA - Ever CS physical violence by husband/partner,physical act
+AFIR71,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+AFIR71,D119B,NA - Mother: Person respondent went to seek help,source of help
+AFIR71,D119C,NA - Father: Person respondent went to seek help,source of help
+AFIR71,D119D,NA - Daughter: Person respondent went to seek help,source of help
+AFIR71,D119E,NA - Son: Person respondent went to seek help,source of help
+AFIR71,D119F,NA - Sister: Person respondent went to seek help,source of help
+AFIR71,D119G,NA - Brother: Person respondent went to seek help,source of help
+AFIR71,D119H,Own family: Person respondent went to seek help,source of help
+AFIR71,D119I,Husband/partner family: Person respondent went to seek help,source of help
+AFIR71,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+AFIR71,D119K,NA - Current/former boyfriend: Person respondent went to seek help,source of help
+AFIR71,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+AFIR71,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+AFIR71,D119N,NA - Step-father: Person respondent went to seek help,source of help
+AFIR71,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+AFIR71,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+AFIR71,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+AFIR71,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+AFIR71,D119S,NA - Female friend: Person respondent went to seek help,source of help
+AFIR71,D119T,NA - Male friend: Person respondent went to seek help,source of help
+AFIR71,D119U,Neighbor: Person respondent went to seek help,source of help
+AFIR71,D119V,NA - Teacher: Person respondent went to seek help,source of help
+AFIR71,D119W,NA - Employer: Person respondent went to seek help,source of help
+AFIR71,D119X,Other: Person respondent went to seek help,source of help
+AFIR71,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+AFIR71,D119XB,Social service organization: Person respondent went to seek help,source of help
+AFIR71,D119XC,NA - CS: Person respondent went to seek help,source of help
+AFIR71,D119XD,Friend: Person respondent went to seek help,source of help
+AFIR71,D119XE,Police: Person respondent went to seek help,source of help
+AFIR71,D119XF,Religious leader: Person respondent went to seek help,source of help
+AFIR71,D119XG,Lawyer: Person respondent went to seek help,source of help
+AFIR71,D119XH,Doctor: Person respondent went to seek help,source of help
+AFIR71,D119XI,NA - CS: Person respondent went to seek help,source of help
+AFIR71,D119XJ,NA - CS: Person respondent went to seek help,source of help
+AFIR71,D119XK,NA - CS: Person respondent went to seek help,source of help
+KHIR73,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+KHIR73,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+KHIR73,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+KHIR73,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+KHIR73,D105L,NA - Ever CS physical violence by husband/partner,physical act
+KHIR73,D105M,NA - Ever CS physical violence by husband/partner,physical act
+KHIR73,D105N,NA - Ever CS physical violence by husband/partner,physical act
+KHIR73,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+KHIR73,D119B,NA - Mother: Person respondent went to seek help,source of help
+KHIR73,D119C,NA - Father: Person respondent went to seek help,source of help
+KHIR73,D119D,NA - Daughter: Person respondent went to seek help,source of help
+KHIR73,D119E,NA - Son: Person respondent went to seek help,source of help
+KHIR73,D119F,NA - Sister: Person respondent went to seek help,source of help
+KHIR73,D119G,NA - Brother: Person respondent went to seek help,source of help
+KHIR73,D119H,Own family: Person respondent went to seek help,source of help
+KHIR73,D119I,Husband/partner family: Person respondent went to seek help,source of help
+KHIR73,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+KHIR73,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+KHIR73,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+KHIR73,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+KHIR73,D119N,NA - Step-father: Person respondent went to seek help,source of help
+KHIR73,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+KHIR73,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+KHIR73,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+KHIR73,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+KHIR73,D119S,NA - Female friend: Person respondent went to seek help,source of help
+KHIR73,D119T,NA - Male friend: Person respondent went to seek help,source of help
+KHIR73,D119U,Neighbor: Person respondent went to seek help,source of help
+KHIR73,D119V,NA - Teacher: Person respondent went to seek help,source of help
+KHIR73,D119W,NA - Employer: Person respondent went to seek help,source of help
+KHIR73,D119X,Other: Person respondent went to seek help,source of help
+KHIR73,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+KHIR73,D119XB,Social service organization: Person respondent went to seek help,source of help
+KHIR73,D119XC,NA - CS: Person respondent went to seek help,source of help
+KHIR73,D119XD,Friend: Person respondent went to seek help,source of help
+KHIR73,D119XE,Police: Person respondent went to seek help,source of help
+KHIR73,D119XF,Religious leader: Person respondent went to seek help,source of help
+KHIR73,D119XG,Lawyer: Person respondent went to seek help,source of help
+KHIR73,D119XH,Doctor: Person respondent went to seek help,source of help
+KHIR73,D119XI,NA - CS: Person respondent went to seek help,source of help
+KHIR73,D119XJ,NA - CS: Person respondent went to seek help,source of help
+KHIR73,D119XK,NA - CS: Person respondent went to seek help,source of help
+KHIR82,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+KHIR82,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+KHIR82,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+KHIR82,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+KHIR82,D105L,NA - Ever CS physical violence by husband/partner,physical act
+KHIR82,D105M,NA - Ever CS physical violence by husband/partner,physical act
+KHIR82,D105N,NA - Ever CS physical violence by husband/partner,physical act
+KHIR82,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+KHIR82,D119B,NA - Mother: Person respondent went to seek help,source of help
+KHIR82,D119C,NA - Father: Person respondent went to seek help,source of help
+KHIR82,D119D,NA - Daughter: Person respondent went to seek help,source of help
+KHIR82,D119E,NA - Son: Person respondent went to seek help,source of help
+KHIR82,D119F,NA - Sister: Person respondent went to seek help,source of help
+KHIR82,D119G,NA - Brother: Person respondent went to seek help,source of help
+KHIR82,D119H,Own family: Person respondent went to seek help,source of help
+KHIR82,D119I,Husband/partner family: Person respondent went to seek help,source of help
+KHIR82,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+KHIR82,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+KHIR82,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+KHIR82,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+KHIR82,D119N,NA - Step-father: Person respondent went to seek help,source of help
+KHIR82,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+KHIR82,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+KHIR82,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+KHIR82,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+KHIR82,D119S,NA - Female friend: Person respondent went to seek help,source of help
+KHIR82,D119T,NA - Male friend: Person respondent went to seek help,source of help
+KHIR82,D119U,Neighbor: Person respondent went to seek help,source of help
+KHIR82,D119V,NA - Teacher: Person respondent went to seek help,source of help
+KHIR82,D119W,NA - Employer: Person respondent went to seek help,source of help
+KHIR82,D119X,Other: Person respondent went to seek help,source of help
+KHIR82,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+KHIR82,D119XB,Social service organization: Person respondent went to seek help,source of help
+KHIR82,D119XC,NA - CS: Person respondent went to seek help,source of help
+KHIR82,D119XD,Friend: Person respondent went to seek help,source of help
+KHIR82,D119XE,Police: Person respondent went to seek help,source of help
+KHIR82,D119XF,Religious leader: Person respondent went to seek help,source of help
+KHIR82,D119XG,Lawyer: Person respondent went to seek help,source of help
+KHIR82,D119XH,Doctor: Person respondent went to seek help,source of help
+KHIR82,D119XI,Village/commune/chief: Person respondent went to seek help,source of help
+KHIR82,D119XJ,NA - CS: Person respondent went to seek help,source of help
+KHIR82,D119XK,NA - CS: Person respondent went to seek help,source of help
+IAIR52,D105H,Spouse ever physically forced sex when not wanted,forced sexual act
+IAIR52,D105I,Spouse ever forced other sexual acts when not wanted,forced sexual act
+IAIR52,D105J,Spouse ever twisted her arm or pull her hair,physical act
+IAIR52,D105K,CS: physical violence      -NA,physical act
+IAIR52,D105L,CS: physical violence      -NA,physical act
+IAIR52,D105M,CS: physical violence      -NA,physical act
+IAIR52,D105N,CS: physical violence      -NA,physical act
+IAIR52,D119A,Sought help from: husband  -NA,source of help
+IAIR52,D119B,Sought help from: mother   -NA,source of help
+IAIR52,D119C,Sought help from: father   -NA,source of help
+IAIR52,D119D,Sought help from: daughter -NA,source of help
+IAIR52,D119E,Sought help from: son      -NA,source of help
+IAIR52,D119F,Sought help from: sister   -NA,source of help
+IAIR52,D119G,Sought help from: brother  -NA,source of help
+IAIR52,D119H,Sought help from: own family,source of help
+IAIR52,D119I,Sought help from: husband/partner family,source of help
+IAIR52,D119J,Sought help from: current/former husband/partner,source of help
+IAIR52,D119K,Sought help from: current/former boyfriend,source of help
+IAIR52,D119L,Sought help from: current/f-NA,source of help
+IAIR52,D119M,Sought help from: step-moth-NA,source of help
+IAIR52,D119N,Sought help from: step-fath-NA,source of help
+IAIR52,D119O,Sought help from: mother-in-NA,source of help
+IAIR52,D119P,Sought help from: father-in-NA,source of help
+IAIR52,D119Q,Sought help from: other fem-NA,source of help
+IAIR52,D119R,Sought help from: other mal-NA,source of help
+IAIR52,D119S,Sought help from: female fr-NA,source of help
+IAIR52,D119T,Sought help from: male frie-NA,source of help
+IAIR52,D119U,Sought help from: neighbor,source of help
+IAIR52,D119V,Sought help from: teacher  -NA,source of help
+IAIR52,D119W,Sought help from: employer -NA,source of help
+IAIR52,D119X,Sought help from: other person,source of help
+IAIR52,D119XA,Sought help from: stranger -NA,source of help
+IAIR52,D119XB,Sought help from: social service organization,source of help
+IAIR52,D119XC,Sought help from: CS       -NA,source of help
+IAIR52,D119XD,Sought help from: friend,source of help
+IAIR52,D119XE,Sought help from: police,source of help
+IAIR52,D119XF,Sought help from: religious leader,source of help
+IAIR52,D119XG,Sought help from: lawyer,source of help
+IAIR52,D119XH,Sought help from: doctor/medical personnel,source of help
+IAIR52,D119XI,Sought help from: CS       -NA,source of help
+IAIR52,D119XJ,Sought help from: CS       -NA,source of help
+IAIR52,D119XK,Sought help from: CS       -NA,source of help
+IAIR74,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+IAIR74,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+IAIR74,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+IAIR74,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+IAIR74,D105L,NA - Ever CS physical violence by husband/partner,physical act
+IAIR74,D105M,NA - Ever CS physical violence by husband/partner,physical act
+IAIR74,D105N,NA - Ever CS physical violence by husband/partner,physical act
+IAIR74,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+IAIR74,D119B,NA - Mother: Person respondent went to seek help,source of help
+IAIR74,D119C,NA - Father: Person respondent went to seek help,source of help
+IAIR74,D119D,NA - Daughter: Person respondent went to seek help,source of help
+IAIR74,D119E,NA - Son: Person respondent went to seek help,source of help
+IAIR74,D119F,NA - Sister: Person respondent went to seek help,source of help
+IAIR74,D119G,NA - Brother: Person respondent went to seek help,source of help
+IAIR74,D119H,Own family: Person respondent went to seek help,source of help
+IAIR74,D119I,Husband/partner family: Person respondent went to seek help,source of help
+IAIR74,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+IAIR74,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+IAIR74,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+IAIR74,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+IAIR74,D119N,NA - Step-father: Person respondent went to seek help,source of help
+IAIR74,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+IAIR74,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+IAIR74,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+IAIR74,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+IAIR74,D119S,NA - Female friend: Person respondent went to seek help,source of help
+IAIR74,D119T,NA - Male friend: Person respondent went to seek help,source of help
+IAIR74,D119U,Neighbor: Person respondent went to seek help,source of help
+IAIR74,D119V,NA - Teacher: Person respondent went to seek help,source of help
+IAIR74,D119W,NA - Employer: Person respondent went to seek help,source of help
+IAIR74,D119X,Other: Person respondent went to seek help,source of help
+IAIR74,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+IAIR74,D119XB,Social service organization: Person respondent went to seek help,source of help
+IAIR74,D119XC,NA - CS: Person respondent went to seek help,source of help
+IAIR74,D119XD,Friend: Person respondent went to seek help,source of help
+IAIR74,D119XE,Police: Person respondent went to seek help,source of help
+IAIR74,D119XF,Religious leader: Person respondent went to seek help,source of help
+IAIR74,D119XG,Lawyer: Person respondent went to seek help,source of help
+IAIR74,D119XH,Doctor: Person respondent went to seek help,source of help
+IAIR74,D119XI,NA - CS: Person respondent went to seek help,source of help
+IAIR74,D119XJ,NA - CS: Person respondent went to seek help,source of help
+IAIR74,D119XK,NA - CS: Person respondent went to seek help,source of help
+IAIR7E,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+IAIR7E,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+IAIR7E,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+IAIR7E,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+IAIR7E,D105L,NA - Ever CS physical violence by husband/partner,physical act
+IAIR7E,D105M,NA - Ever CS physical violence by husband/partner,physical act
+IAIR7E,D105N,NA - Ever CS physical violence by husband/partner,physical act
+IAIR7E,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+IAIR7E,D119B,NA - Mother: Person respondent went to seek help,source of help
+IAIR7E,D119C,NA - Father: Person respondent went to seek help,source of help
+IAIR7E,D119D,NA - Daughter: Person respondent went to seek help,source of help
+IAIR7E,D119E,NA - Son: Person respondent went to seek help,source of help
+IAIR7E,D119F,NA - Sister: Person respondent went to seek help,source of help
+IAIR7E,D119G,NA - Brother: Person respondent went to seek help,source of help
+IAIR7E,D119H,Own family: Person respondent went to seek help,source of help
+IAIR7E,D119I,Husband/partner family: Person respondent went to seek help,source of help
+IAIR7E,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+IAIR7E,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+IAIR7E,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+IAIR7E,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+IAIR7E,D119N,NA - Step-father: Person respondent went to seek help,source of help
+IAIR7E,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+IAIR7E,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+IAIR7E,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+IAIR7E,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+IAIR7E,D119S,NA - Female friend: Person respondent went to seek help,source of help
+IAIR7E,D119T,NA - Male friend: Person respondent went to seek help,source of help
+IAIR7E,D119U,Neighbor: Person respondent went to seek help,source of help
+IAIR7E,D119V,NA - Teacher: Person respondent went to seek help,source of help
+IAIR7E,D119W,NA - Employer: Person respondent went to seek help,source of help
+IAIR7E,D119X,Other: Person respondent went to seek help,source of help
+IAIR7E,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+IAIR7E,D119XB,Social service organization: Person respondent went to seek help,source of help
+IAIR7E,D119XC,NA - CS: Person respondent went to seek help,source of help
+IAIR7E,D119XD,Friend: Person respondent went to seek help,source of help
+IAIR7E,D119XE,Police: Person respondent went to seek help,source of help
+IAIR7E,D119XF,Religious leader: Person respondent went to seek help,source of help
+IAIR7E,D119XG,Lawyer: Person respondent went to seek help,source of help
+IAIR7E,D119XH,Doctor: Person respondent went to seek help,source of help
+IAIR7E,D119XI,NA - CS: Person respondent went to seek help,source of help
+IAIR7E,D119XJ,NA - CS: Person respondent went to seek help,source of help
+IAIR7E,D119XK,NA - CS: Person respondent went to seek help,source of help
+MMIR71,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+MMIR71,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+MMIR71,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+MMIR71,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+MMIR71,D105L,NA - Ever CS physical violence by husband/partner,physical act
+MMIR71,D105M,NA - Ever CS physical violence by husband/partner,physical act
+MMIR71,D105N,NA - Ever CS physical violence by husband/partner,physical act
+MMIR71,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+MMIR71,D119B,NA - Mother: Person respondent went to seek help,source of help
+MMIR71,D119C,NA - Father: Person respondent went to seek help,source of help
+MMIR71,D119D,NA - Daughter: Person respondent went to seek help,source of help
+MMIR71,D119E,NA - Son: Person respondent went to seek help,source of help
+MMIR71,D119F,NA - Sister: Person respondent went to seek help,source of help
+MMIR71,D119G,NA - Brother: Person respondent went to seek help,source of help
+MMIR71,D119H,Own family: Person respondent went to seek help,source of help
+MMIR71,D119I,Husband/partner family: Person respondent went to seek help,source of help
+MMIR71,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+MMIR71,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+MMIR71,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+MMIR71,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+MMIR71,D119N,NA - Step-father: Person respondent went to seek help,source of help
+MMIR71,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+MMIR71,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+MMIR71,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+MMIR71,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+MMIR71,D119S,NA - Female friend: Person respondent went to seek help,source of help
+MMIR71,D119T,NA - Male friend: Person respondent went to seek help,source of help
+MMIR71,D119U,Neighbor: Person respondent went to seek help,source of help
+MMIR71,D119V,NA - Teacher: Person respondent went to seek help,source of help
+MMIR71,D119W,NA - Employer: Person respondent went to seek help,source of help
+MMIR71,D119X,Other: Person respondent went to seek help,source of help
+MMIR71,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+MMIR71,D119XB,Social service organization: Person respondent went to seek help,source of help
+MMIR71,D119XC,NA - CS: Person respondent went to seek help,source of help
+MMIR71,D119XD,Friend: Person respondent went to seek help,source of help
+MMIR71,D119XE,Police: Person respondent went to seek help,source of help
+MMIR71,D119XF,Religious leader: Person respondent went to seek help,source of help
+MMIR71,D119XG,Lawyer: Person respondent went to seek help,source of help
+MMIR71,D119XH,Doctor: Person respondent went to seek help,source of help
+MMIR71,D119XI,NA - CS: Person respondent went to seek help,source of help
+MMIR71,D119XJ,NA - CS: Person respondent went to seek help,source of help
+MMIR71,D119XK,NA - CS: Person respondent went to seek help,source of help
+NPIR61,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+NPIR61,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+NPIR61,D105K,NA - Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+NPIR61,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+NPIR61,D105L,NA - Ever CS physical violence by husband/partner,physical act
+NPIR61,D105M,NA - Ever CS physical violence by husband/partner,physical act
+NPIR61,D105N,NA - Ever CS physical violence by husband/partner,physical act
+NPIR61,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+NPIR61,D119B,NA - Mother: Person respondent went to seek help,source of help
+NPIR61,D119C,NA - Father: Person respondent went to seek help,source of help
+NPIR61,D119D,NA - Daughter: Person respondent went to seek help,source of help
+NPIR61,D119E,NA - Son: Person respondent went to seek help,source of help
+NPIR61,D119F,NA - Sister: Person respondent went to seek help,source of help
+NPIR61,D119G,NA - Brother: Person respondent went to seek help,source of help
+NPIR61,D119H,Own family: Person respondent went to seek help,source of help
+NPIR61,D119I,Husband/partner family: Person respondent went to seek help,source of help
+NPIR61,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+NPIR61,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+NPIR61,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+NPIR61,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+NPIR61,D119N,NA - Step-father: Person respondent went to seek help,source of help
+NPIR61,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+NPIR61,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+NPIR61,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+NPIR61,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+NPIR61,D119S,NA - Female friend: Person respondent went to seek help,source of help
+NPIR61,D119T,NA - Male friend: Person respondent went to seek help,source of help
+NPIR61,D119U,Neighbor: Person respondent went to seek help,source of help
+NPIR61,D119V,NA - Teacher: Person respondent went to seek help,source of help
+NPIR61,D119W,NA - Employer: Person respondent went to seek help,source of help
+NPIR61,D119X,Other: Person respondent went to seek help,source of help
+NPIR61,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+NPIR61,D119XB,Social service organization: Person respondent went to seek help,source of help
+NPIR61,D119XC,NA - CS: Person respondent went to seek help,source of help
+NPIR61,D119XD,Friend: Person respondent went to seek help,source of help
+NPIR61,D119XE,Police: Person respondent went to seek help,source of help
+NPIR61,D119XF,Religious leader: Person respondent went to seek help,source of help
+NPIR61,D119XG,Lawyer: Person respondent went to seek help,source of help
+NPIR61,D119XH,Doctor: Person respondent went to seek help,source of help
+NPIR61,D119XI,NA - CS: Person respondent went to seek help,source of help
+NPIR61,D119XJ,NA - CS: Person respondent went to seek help,source of help
+NPIR61,D119XK,NA - CS: Person respondent went to seek help,source of help
+NPIR7H,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+NPIR7H,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+NPIR7H,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+NPIR7H,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+NPIR7H,D105L,Ever CS physical violence by husband/partner,physical act
+NPIR7H,D105M,Ever CS physical violence by husband/partner,physical act
+NPIR7H,D105N,Ever CS physical violence by husband/partner,physical act
+NPIR7H,D119A,Husband/partner: Person respondent went to seek help,source of help
+NPIR7H,D119B,Mother: Person respondent went to seek help,source of help
+NPIR7H,D119C,Father: Person respondent went to seek help,source of help
+NPIR7H,D119D,Daughter: Person respondent went to seek help,source of help
+NPIR7H,D119E,Son: Person respondent went to seek help,source of help
+NPIR7H,D119F,Sister: Person respondent went to seek help,source of help
+NPIR7H,D119G,Brother: Person respondent went to seek help,source of help
+NPIR7H,D119H,Own family: Person respondent went to seek help,source of help
+NPIR7H,D119I,Husband/partner family: Person respondent went to seek help,source of help
+NPIR7H,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+NPIR7H,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+NPIR7H,D119L,Former boyfriend alone: Person respondent went to seek help,source of help
+NPIR7H,D119M,Step-mother: Person respondent went to seek help,source of help
+NPIR7H,D119N,Step-father: Person respondent went to seek help,source of help
+NPIR7H,D119O,Mother-in-law: Person respondent went to seek help,source of help
+NPIR7H,D119P,Father-in-law: Person respondent went to seek help,source of help
+NPIR7H,D119Q,Other female in-law: Person respondent went to seek help,source of help
+NPIR7H,D119R,Other male in-law: Person respondent went to seek help,source of help
+NPIR7H,D119S,Female friend: Person respondent went to seek help,source of help
+NPIR7H,D119T,Male friend: Person respondent went to seek help,source of help
+NPIR7H,D119U,Neighbor: Person respondent went to seek help,source of help
+NPIR7H,D119V,Teacher: Person respondent went to seek help,source of help
+NPIR7H,D119W,Employer: Person respondent went to seek help,source of help
+NPIR7H,D119X,Other: Person respondent went to seek help,source of help
+NPIR7H,D119XA,Stranger: Person respondent went to seek help,source of help
+NPIR7H,D119XB,Social service organization: Person respondent went to seek help,source of help
+NPIR7H,D119XC,CS: Person respondent went to seek help,source of help
+NPIR7H,D119XD,Friend: Person respondent went to seek help,source of help
+NPIR7H,D119XE,Police: Person respondent went to seek help,source of help
+NPIR7H,D119XF,Religious leader: Person respondent went to seek help,source of help
+NPIR7H,D119XG,Lawyer: Person respondent went to seek help,source of help
+NPIR7H,D119XH,Doctor: Person respondent went to seek help,source of help
+NPIR7H,D119XI,GBV watch group: Person respondent went to seek help,source of help
+NPIR7H,D119XJ,Mother's group: Person respondent went to seek help,source of help
+NPIR7H,D119XK,One stop crisis management center: Person respondent went to seek help,source of help
+NPIR82,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+NPIR82,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+NPIR82,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+NPIR82,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+NPIR82,D105L,NA - Ever CS physical violence by husband/partner,physical act
+NPIR82,D105M,NA - Ever CS physical violence by husband/partner,physical act
+NPIR82,D105N,NA - Ever CS physical violence by husband/partner,physical act
+NPIR82,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+NPIR82,D119B,NA - Mother: Person respondent went to seek help,source of help
+NPIR82,D119C,NA - Father: Person respondent went to seek help,source of help
+NPIR82,D119D,NA - Daughter: Person respondent went to seek help,source of help
+NPIR82,D119E,NA - Son: Person respondent went to seek help,source of help
+NPIR82,D119F,NA - Sister: Person respondent went to seek help,source of help
+NPIR82,D119G,NA - Brother: Person respondent went to seek help,source of help
+NPIR82,D119H,Own family: Person respondent went to seek help,source of help
+NPIR82,D119I,Husband/partner family: Person respondent went to seek help,source of help
+NPIR82,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+NPIR82,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+NPIR82,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+NPIR82,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+NPIR82,D119N,NA - Step-father: Person respondent went to seek help,source of help
+NPIR82,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+NPIR82,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+NPIR82,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+NPIR82,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+NPIR82,D119S,NA - Female friend: Person respondent went to seek help,source of help
+NPIR82,D119T,NA - Male friend: Person respondent went to seek help,source of help
+NPIR82,D119U,Neighbor: Person respondent went to seek help,source of help
+NPIR82,D119V,NA - Teacher: Person respondent went to seek help,source of help
+NPIR82,D119W,NA - Employer: Person respondent went to seek help,source of help
+NPIR82,D119X,Other: Person respondent went to seek help,source of help
+NPIR82,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+NPIR82,D119XB,Social service organization: Person respondent went to seek help,source of help
+NPIR82,D119XC,NA - CS: Person respondent went to seek help,source of help
+NPIR82,D119XD,Friend: Person respondent went to seek help,source of help
+NPIR82,D119XE,Police: Person respondent went to seek help,source of help
+NPIR82,D119XF,Religious leader: Person respondent went to seek help,source of help
+NPIR82,D119XG,Lawyer: Person respondent went to seek help,source of help
+NPIR82,D119XH,Doctor: Person respondent went to seek help,source of help
+NPIR82,D119XI,FCHV: Person respondent went to seek help - CS,source of help
+NPIR82,D119XJ,Safe home: Person respondent went to seek help - CS,source of help
+NPIR82,D119XK,Local judicial committee: Person respondent went to seek help - CS,source of help
+PKIR71,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+PKIR71,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+PKIR71,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+PKIR71,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+PKIR71,D105L,NA - Ever CS physical violence by husband/partner,physical act
+PKIR71,D105M,NA - Ever CS physical violence by husband/partner,physical act
+PKIR71,D105N,NA - Ever CS physical violence by husband/partner,physical act
+PKIR71,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+PKIR71,D119B,NA - Mother: Person respondent went to seek help,source of help
+PKIR71,D119C,NA - Father: Person respondent went to seek help,source of help
+PKIR71,D119D,NA - Daughter: Person respondent went to seek help,source of help
+PKIR71,D119E,NA - Son: Person respondent went to seek help,source of help
+PKIR71,D119F,NA - Sister: Person respondent went to seek help,source of help
+PKIR71,D119G,NA - Brother: Person respondent went to seek help,source of help
+PKIR71,D119H,Own family: Person respondent went to seek help,source of help
+PKIR71,D119I,Husband/partner family: Person respondent went to seek help,source of help
+PKIR71,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+PKIR71,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+PKIR71,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+PKIR71,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+PKIR71,D119N,NA - Step-father: Person respondent went to seek help,source of help
+PKIR71,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+PKIR71,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+PKIR71,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+PKIR71,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+PKIR71,D119S,NA - Female friend: Person respondent went to seek help,source of help
+PKIR71,D119T,NA - Male friend: Person respondent went to seek help,source of help
+PKIR71,D119U,Neighbor: Person respondent went to seek help,source of help
+PKIR71,D119V,NA - Teacher: Person respondent went to seek help,source of help
+PKIR71,D119W,NA - Employer: Person respondent went to seek help,source of help
+PKIR71,D119X,Other: Person respondent went to seek help,source of help
+PKIR71,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+PKIR71,D119XB,Social service organization: Person respondent went to seek help,source of help
+PKIR71,D119XC,Women's crisis centers: Person respondent went to seek help,source of help
+PKIR71,D119XD,Friend: Person respondent went to seek help,source of help
+PKIR71,D119XE,Police: Person respondent went to seek help,source of help
+PKIR71,D119XF,Religious leader: Person respondent went to seek help,source of help
+PKIR71,D119XG,Lawyer: Person respondent went to seek help,source of help
+PKIR71,D119XH,Doctor: Person respondent went to seek help,source of help
+PKIR71,D119XI,Shelter homes: Person respondent went to seek help,source of help
+PKIR71,D119XJ,Public health facility: Person respondent went to seek help,source of help
+PKIR71,D119XK,Private health facility: Person respondent went to seek help,source of help
+PGIR71,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+PGIR71,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+PGIR71,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+PGIR71,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+PGIR71,D105L,NA - Ever CS physical violence by husband/partner,physical act
+PGIR71,D105M,NA - Ever CS physical violence by husband/partner,physical act
+PGIR71,D105N,NA - Ever CS physical violence by husband/partner,physical act
+PGIR71,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+PGIR71,D119B,NA - Mother: Person respondent went to seek help,source of help
+PGIR71,D119C,NA - Father: Person respondent went to seek help,source of help
+PGIR71,D119D,NA - Daughter: Person respondent went to seek help,source of help
+PGIR71,D119E,NA - Son: Person respondent went to seek help,source of help
+PGIR71,D119F,NA - Sister: Person respondent went to seek help,source of help
+PGIR71,D119G,NA - Brother: Person respondent went to seek help,source of help
+PGIR71,D119H,Own family: Person respondent went to seek help,source of help
+PGIR71,D119I,Husband/partner family: Person respondent went to seek help,source of help
+PGIR71,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+PGIR71,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+PGIR71,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+PGIR71,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+PGIR71,D119N,NA - Step-father: Person respondent went to seek help,source of help
+PGIR71,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+PGIR71,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+PGIR71,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+PGIR71,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+PGIR71,D119S,NA - Female friend: Person respondent went to seek help,source of help
+PGIR71,D119T,NA - Male friend: Person respondent went to seek help,source of help
+PGIR71,D119U,Neighbor: Person respondent went to seek help,source of help
+PGIR71,D119V,NA - Teacher: Person respondent went to seek help,source of help
+PGIR71,D119W,NA - Employer: Person respondent went to seek help,source of help
+PGIR71,D119X,Other: Person respondent went to seek help,source of help
+PGIR71,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+PGIR71,D119XB,Social service organization: Person respondent went to seek help,source of help
+PGIR71,D119XC,NA - CS: Person respondent went to seek help,source of help
+PGIR71,D119XD,Friend: Person respondent went to seek help,source of help
+PGIR71,D119XE,Police: Person respondent went to seek help,source of help
+PGIR71,D119XF,Religious leader: Person respondent went to seek help,source of help
+PGIR71,D119XG,Lawyer: Person respondent went to seek help,source of help
+PGIR71,D119XH,Doctor: Person respondent went to seek help,source of help
+PGIR71,D119XI,NA - CS: Person respondent went to seek help,source of help
+PGIR71,D119XJ,NA - CS: Person respondent went to seek help,source of help
+PGIR71,D119XK,NA - CS: Person respondent went to seek help,source of help
+PHIR52,D105H,Spouse ever physically forced sex when not wanted,forced sexual act
+PHIR52,D105I,Spouse ever forced other sexual acts when not wanted,forced sexual act
+PHIR52,D105J,Spouse ever twisted her arm or pull her hair,physical act
+PHIR52,D105M,NA - CS: physical violence,physical act
+PHIR52,D105N,NA - CS: physical violence,physical act
+PHIR52,D105K,Spouse ever attempted sexual intercourse/ sex acts against your will,"attempt, not counted"
+PHIR52,D105L,Spouse ever persuade/ force intercourse/ sex acts against your will,"attempt, not counted"
+PHIR52,D119A,NA - Sought help from: husband,source of help
+PHIR52,D119B,NA - Sought help from: mother,source of help
+PHIR52,D119C,NA - Sought help from: father,source of help
+PHIR52,D119D,NA - Sought help from: daughter,source of help
+PHIR52,D119E,NA - Sought help from: son,source of help
+PHIR52,D119F,NA - Sought help from: sister,source of help
+PHIR52,D119G,NA - Sought help from: brother,source of help
+PHIR52,D119H,Sought help from: Own family,source of help
+PHIR52,D119I,Sought help from: husband/partner family,source of help
+PHIR52,D119J,Sought help from: current/former husband/partner,source of help
+PHIR52,D119K,Sought help from: current/former boyfriend,source of help
+PHIR52,D119L,NA - Sought help from: current/former boyfriend alone,source of help
+PHIR52,D119M,NA - Sought help from: step-mother,source of help
+PHIR52,D119N,NA - Sought help from: step-father,source of help
+PHIR52,D119O,NA - Sought help from: mother-in-law,source of help
+PHIR52,D119P,NA - Sought help from: father-in-law,source of help
+PHIR52,D119Q,NA - Sought help from: other female in-law,source of help
+PHIR52,D119R,NA - Sought help from: other male in-law,source of help
+PHIR52,D119S,NA - Sought help from: female friend,source of help
+PHIR52,D119T,NA - Sought help from: male friend,source of help
+PHIR52,D119U,Sought help from: friend/neighbor,source of help
+PHIR52,D119V,NA - Sought help from: teacher,source of help
+PHIR52,D119W,NA - Sought help from: employer,source of help
+PHIR52,D119X,Sought help from: other person,source of help
+PHIR52,D119XA,NA - Sought help from: stranger,source of help
+PHIR52,D119XB,Sought help from: social service organization,source of help
+PHIR52,D119XC,NA - Sought help from: CS,source of help
+PHIR52,D119XD,NA - Sought help from: friend,source of help
+PHIR52,D119XE,Sought help from: police,source of help
+PHIR52,D119XF,Sought help from: religious leader,source of help
+PHIR52,D119XG,Sought help from: lawyer,source of help
+PHIR52,D119XH,Sought help from: doctor,source of help
+PHIR52,D119XI,Sought help from: relative,source of help
+PHIR52,D119XJ,Sought help from: CS (Government official),source of help
+PHIR52,D119XK,NA - Sought help from: CS,source of help
+PHIR52,S1133A,Fought back physically,"fought back, not counted"
+PHIR52,S1133B,Fought back verbally,"fought back, not counted"
+PHIR61,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+PHIR61,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+PHIR61,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+PHIR61,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+PHIR61,D105M,NA - Ever CS physical violence by husband/partner,physical act
+PHIR61,D105N,NA - Ever CS physical violence by husband/partner,physical act
+PHIR61,D105L,"Ever tried or attempted to force, persuade or threaten respondent to have sexual intercourse by husband/partner","attempt, not counted"
+PHIR61,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+PHIR61,D119B,NA - Mother: Person respondent went to seek help,source of help
+PHIR61,D119C,NA - Father: Person respondent went to seek help,source of help
+PHIR61,D119D,NA - Daughter: Person respondent went to seek help,source of help
+PHIR61,D119E,NA - Son: Person respondent went to seek help,source of help
+PHIR61,D119F,NA - Sister: Person respondent went to seek help,source of help
+PHIR61,D119G,NA - Brother: Person respondent went to seek help,source of help
+PHIR61,D119H,Own family: Person respondent went to seek help,source of help
+PHIR61,D119I,Husband/partner family: Person respondent went to seek help,source of help
+PHIR61,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+PHIR61,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+PHIR61,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+PHIR61,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+PHIR61,D119N,NA - Step-father: Person respondent went to seek help,source of help
+PHIR61,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+PHIR61,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+PHIR61,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+PHIR61,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+PHIR61,D119S,NA - Female friend: Person respondent went to seek help,source of help
+PHIR61,D119T,NA - Male friend: Person respondent went to seek help,source of help
+PHIR61,D119U,Neighbor: Person respondent went to seek help,source of help
+PHIR61,D119V,NA - Teacher: Person respondent went to seek help,source of help
+PHIR61,D119W,NA - Employer: Person respondent went to seek help,source of help
+PHIR61,D119X,Other: Person respondent went to seek help,source of help
+PHIR61,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+PHIR61,D119XB,Social service organization: Person respondent went to seek help,source of help
+PHIR61,D119XC,NA - CS: Person respondent went to seek help,source of help
+PHIR61,D119XD,Friend: Person respondent went to seek help,source of help
+PHIR61,D119XE,Police: Person respondent went to seek help,source of help
+PHIR61,D119XF,Religious leader: Person respondent went to seek help,source of help
+PHIR61,D119XG,Lawyer: Person respondent went to seek help,source of help
+PHIR61,D119XH,Doctor: Person respondent went to seek help,source of help
+PHIR61,D119XI,NA - CS: Person respondent went to seek help,source of help
+PHIR61,D119XJ,NA - CS: Person respondent went to seek help,source of help
+PHIR61,D119XK,NA - CS: Person respondent went to seek help,source of help
+PHIR71,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+PHIR71,D105I,Physically force you to perform other sexual acts,forced sexual act
+PHIR71,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+PHIR71,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+PHIR71,D105L,NA - Ever CS physical violence by husband/partner,physical act
+PHIR71,D105M,NA - Ever CS physical violence by husband/partner,physical act
+PHIR71,D105N,NA - Ever CS physical violence by husband/partner,physical act
+PHIR71,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+PHIR71,D119B,NA - Mother: Person respondent went to seek help,source of help
+PHIR71,D119C,NA - Father: Person respondent went to seek help,source of help
+PHIR71,D119D,NA - Daughter: Person respondent went to seek help,source of help
+PHIR71,D119E,NA - Son: Person respondent went to seek help,source of help
+PHIR71,D119F,NA - Sister: Person respondent went to seek help,source of help
+PHIR71,D119G,NA - Brother: Person respondent went to seek help,source of help
+PHIR71,D119H,Own family: Person respondent went to seek help,source of help
+PHIR71,D119I,Husband/partner family: Person respondent went to seek help,source of help
+PHIR71,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+PHIR71,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+PHIR71,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+PHIR71,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+PHIR71,D119N,NA - Step-father: Person respondent went to seek help,source of help
+PHIR71,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+PHIR71,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+PHIR71,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+PHIR71,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+PHIR71,D119S,NA - Female friend: Person respondent went to seek help,source of help
+PHIR71,D119T,NA - Male friend: Person respondent went to seek help,source of help
+PHIR71,D119U,Neighbor: Person respondent went to seek help,source of help
+PHIR71,D119V,NA - Teacher: Person respondent went to seek help,source of help
+PHIR71,D119W,NA - Employer: Person respondent went to seek help,source of help
+PHIR71,D119X,Other: Person respondent went to seek help,source of help
+PHIR71,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+PHIR71,D119XB,Social service organization: Person respondent went to seek help,source of help
+PHIR71,D119XC,NA - CS: Person respondent went to seek help,source of help
+PHIR71,D119XD,Friend: Person respondent went to seek help,source of help
+PHIR71,D119XE,Police: Person respondent went to seek help,source of help
+PHIR71,D119XF,Religious leader: Person respondent went to seek help,source of help
+PHIR71,D119XG,Lawyer: Person respondent went to seek help,source of help
+PHIR71,D119XH,Doctor: Person respondent went to seek help,source of help
+PHIR71,D119XI,NA - CS: Person respondent went to seek help,source of help
+PHIR71,D119XJ,NA - CS: Person respondent went to seek help,source of help
+PHIR71,D119XK,NA - CS: Person respondent went to seek help,source of help
+PHIR82,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+PHIR82,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+PHIR82,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+PHIR82,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+PHIR82,D105L,NA - Ever CS physical violence by husband/partner,physical act
+PHIR82,D105M,NA - Ever CS physical violence by husband/partner,physical act
+PHIR82,D105N,NA - Ever CS physical violence by husband/partner,physical act
+PHIR82,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+PHIR82,D119B,NA - Mother: Person respondent went to seek help,source of help
+PHIR82,D119C,NA - Father: Person respondent went to seek help,source of help
+PHIR82,D119D,NA - Daughter: Person respondent went to seek help,source of help
+PHIR82,D119E,NA - Son: Person respondent went to seek help,source of help
+PHIR82,D119F,NA - Sister: Person respondent went to seek help,source of help
+PHIR82,D119G,NA - Brother: Person respondent went to seek help,source of help
+PHIR82,D119H,Own family: Person respondent went to seek help,source of help
+PHIR82,D119I,Husband/partner family: Person respondent went to seek help,source of help
+PHIR82,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+PHIR82,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+PHIR82,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+PHIR82,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+PHIR82,D119N,NA - Step-father: Person respondent went to seek help,source of help
+PHIR82,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+PHIR82,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+PHIR82,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+PHIR82,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+PHIR82,D119S,NA - Female friend: Person respondent went to seek help,source of help
+PHIR82,D119T,NA - Male friend: Person respondent went to seek help,source of help
+PHIR82,D119U,Neighbor: Person respondent went to seek help,source of help
+PHIR82,D119V,NA - Teacher: Person respondent went to seek help,source of help
+PHIR82,D119W,NA - Employer: Person respondent went to seek help,source of help
+PHIR82,D119X,Other: Person respondent went to seek help,source of help
+PHIR82,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+PHIR82,D119XB,Social service organization: Person respondent went to seek help,source of help
+PHIR82,D119XC,Barangay center: Person respondent went to seek help,source of help
+PHIR82,D119XD,Friend: Person respondent went to seek help,source of help
+PHIR82,D119XE,Police: Person respondent went to seek help,source of help
+PHIR82,D119XF,Religious leader: Person respondent went to seek help,source of help
+PHIR82,D119XG,Lawyer: Person respondent went to seek help,source of help
+PHIR82,D119XH,Doctor: Person respondent went to seek help,source of help
+PHIR82,D119XI,NA - CS: Person respondent went to seek help,source of help
+PHIR82,D119XJ,NA - CS: Person respondent went to seek help,source of help
+PHIR82,D119XK,NA - CS: Person respondent went to seek help,source of help
+TLIR61,D105H,Spouse ever physically forced sex when not wanted,forced sexual act
+TLIR61,D105I,Spouse ever forced other sexual acts when not wanted,forced sexual act
+TLIR61,D105J,Spouse ever twisted her arm or pull her hair,physical act
+TLIR61,D105K,NA - CS: physical violence,physical act
+TLIR61,D105L,NA - CS: physical violence,physical act
+TLIR61,D105M,NA - CS: physical violence,physical act
+TLIR61,D105N,NA - CS: physical violence,physical act
+TLIR61,D119A,NA - Sought help from: husband,source of help
+TLIR61,D119B,NA - Sought help from: mother,source of help
+TLIR61,D119C,NA - Sought help from: father,source of help
+TLIR61,D119D,NA - Sought help from: daughter,source of help
+TLIR61,D119E,NA - Sought help from: son,source of help
+TLIR61,D119F,NA - Sought help from: sister,source of help
+TLIR61,D119G,NA - Sought help from: brother,source of help
+TLIR61,D119H,Sought help from: Own family,source of help
+TLIR61,D119I,Sought help from: husband/partner family,source of help
+TLIR61,D119J,Sought help from: current/former husband/partner,source of help
+TLIR61,D119K,Sought help from: current/former boyfriend,source of help
+TLIR61,D119L,NA - Sought help from: current/former boyfriend alone,source of help
+TLIR61,D119M,NA - Sought help from: step-mother,source of help
+TLIR61,D119N,NA - Sought help from: step-father,source of help
+TLIR61,D119O,NA - Sought help from: mother-in-law,source of help
+TLIR61,D119P,NA - Sought help from: father-in-law,source of help
+TLIR61,D119Q,NA - Sought help from: other female in-law,source of help
+TLIR61,D119R,NA - Sought help from: other male in-law,source of help
+TLIR61,D119S,NA - Sought help from: female friend,source of help
+TLIR61,D119T,NA - Sought help from: male friend,source of help
+TLIR61,D119U,Sought help from: neighbor,source of help
+TLIR61,D119V,NA - Sought help from: teacher,source of help
+TLIR61,D119W,NA - Sought help from: employer,source of help
+TLIR61,D119X,Sought help from: other person,source of help
+TLIR61,D119XA,NA - Sought help from: stranger,source of help
+TLIR61,D119XB,Sought help from: social service organization,source of help
+TLIR61,D119XC,NA - Sought help from: CS,source of help
+TLIR61,D119XD,Sought help from: friend,source of help
+TLIR61,D119XE,Sought help from: police,source of help
+TLIR61,D119XF,Sought help from: religious leader,source of help
+TLIR61,D119XG,Sought help from: lawyer,source of help
+TLIR61,D119XH,Sought help from: doctor,source of help
+TLIR61,D119XI,NA - Sought help from: CS,source of help
+TLIR61,D119XJ,NA - Sought help from: CS,source of help
+TLIR61,D119XK,NA - Sought help from: CS,source of help
+TLIR71,D105H,Ever been physically forced into unwanted sex by husband/partner,forced sexual act
+TLIR71,D105I,Ever been forced into other unwanted sexual acts by husband/partner,forced sexual act
+TLIR71,D105K,Ever been physically forced to perform sexual acts respondent didn't want to,forced sexual act
+TLIR71,D105J,Ever had arm twisted or hair pulled by husband/partner,physical act
+TLIR71,D105L,NA - Ever CS physical violence by husband/partner,physical act
+TLIR71,D105M,NA - Ever CS physical violence by husband/partner,physical act
+TLIR71,D105N,NA - Ever CS physical violence by husband/partner,physical act
+TLIR71,D119A,NA - Husband/partner: Person respondent went to seek help,source of help
+TLIR71,D119B,NA - Mother: Person respondent went to seek help,source of help
+TLIR71,D119C,NA - Father: Person respondent went to seek help,source of help
+TLIR71,D119D,NA - Daughter: Person respondent went to seek help,source of help
+TLIR71,D119E,NA - Son: Person respondent went to seek help,source of help
+TLIR71,D119F,NA - Sister: Person respondent went to seek help,source of help
+TLIR71,D119G,NA - Brother: Person respondent went to seek help,source of help
+TLIR71,D119H,Own family: Person respondent went to seek help,source of help
+TLIR71,D119I,Husband/partner family: Person respondent went to seek help,source of help
+TLIR71,D119J,Current/former husband/partner: Person respondent went to seek help,source of help
+TLIR71,D119K,Current/former boyfriend: Person respondent went to seek help,source of help
+TLIR71,D119L,NA - Former boyfriend alone: Person respondent went to seek help,source of help
+TLIR71,D119M,NA - Step-mother: Person respondent went to seek help,source of help
+TLIR71,D119N,NA - Step-father: Person respondent went to seek help,source of help
+TLIR71,D119O,NA - Mother-in-law: Person respondent went to seek help,source of help
+TLIR71,D119P,NA - Father-in-law: Person respondent went to seek help,source of help
+TLIR71,D119Q,NA - Other female in-law: Person respondent went to seek help,source of help
+TLIR71,D119R,NA - Other male in-law: Person respondent went to seek help,source of help
+TLIR71,D119S,NA - Female friend: Person respondent went to seek help,source of help
+TLIR71,D119T,NA - Male friend: Person respondent went to seek help,source of help
+TLIR71,D119U,Neighbor: Person respondent went to seek help,source of help
+TLIR71,D119V,NA - Teacher: Person respondent went to seek help,source of help
+TLIR71,D119W,NA - Employer: Person respondent went to seek help,source of help
+TLIR71,D119X,Other: Person respondent went to seek help,source of help
+TLIR71,D119XA,NA - Stranger: Person respondent went to seek help,source of help
+TLIR71,D119XB,NA - Social service organization: Person respondent went to seek help,source of help
+TLIR71,D119XC,NA - CS: Person respondent went to seek help,source of help
+TLIR71,D119XD,Friend: Person respondent went to seek help,source of help
+TLIR71,D119XE,Police: Person respondent went to seek help,source of help
+TLIR71,D119XF,NA - Religious leader: Person respondent went to seek help,source of help
+TLIR71,D119XG,Lawyer: Person respondent went to seek help,source of help
+TLIR71,D119XH,Doctor: Person respondent went to seek help,source of help
+TLIR71,D119XI,Local leader: Person respondent went to seek help,source of help
+TLIR71,D119XJ,NGO/women's organization: Person respondent went to seek help,source of help
+TLIR71,D119XK,NA - CS: Person respondent went to seek help,source of help

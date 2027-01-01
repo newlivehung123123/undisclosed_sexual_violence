@@ -42,9 +42,9 @@ def estimates():
     use, coef = np.ones(len(st.V), bool), {}
     for name, y, key in (("all", st.V, "all"), ("disclosed", st.T, "disclosed"), ("random", st.draw(0), ("random", 0))):
         o[f"p_{name}"] = 1 / (1 + np.exp(-st.scores(key, y.astype(float), st.w)))
-        b0, b, _ = enet.fit(st.Z, y, st.w, use, st.k, st.lam, st.a)
+        b0, b, _ = enet.fit(st.X, y, st.w, use, st.k, st.lam, st.a)
         coef[name] = np.append(b, b0)
-    b0, b, _ = enet.fit(st.ZV, st.T[st.iv].astype(float), st.w[st.iv], np.ones(len(st.iv), bool), st.k, st.lam_e, st.a_e)
+    b0, b, _ = enet.fit(st.XV, st.T[st.iv].astype(float), st.w[st.iv], np.ones(len(st.iv), bool), st.k, st.lam_e, st.a_e)
     coef["telling"] = np.append(b, b0)
     pd.DataFrame(coef, index=st.names + ["intercept"]).rename_axis("term").to_csv(C.TAB / "coefficients.csv")
     o.to_parquet(C.DATA / "scores.parquet")

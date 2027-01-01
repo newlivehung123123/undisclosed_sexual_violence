@@ -1,0 +1,113 @@
+Predictor,Category,All cases,Disclosed cases,Random cases,Telling among women with sexual violence
+Age,15–19,−0.074,0.000,−0.279,0.000
+Age,20–24,0.000,−0.060,0.000,0.000
+Age,25–29,0.134,0.000,0.068,−0.086
+Age,30–34,0.072,0.107,0.068,0.072
+Age,35–39,0.069,0.000,0.000,0.000
+Age,40–44,0.000,0.010,0.000,0.019
+Age,45–49,−0.019,−0.007,−0.071,0.000
+Schooling,Higher,−0.105,0.000,−0.093,0.154
+Schooling,Missing,0.000,0.000,0.000,0.000
+Schooling,None,−0.091,−0.088,−0.068,−0.043
+Schooling,Primary,0.000,0.021,0.000,0.069
+Schooling,Secondary,0.075,0.000,0.045,0.000
+Reading ability,Cannot read,0.109,0.000,0.000,−0.083
+Reading ability,Missing,−0.010,0.000,0.011,0.000
+Reading ability,Other,0.143,0.322,0.112,0.000
+Reading ability,Reads,−0.020,0.000,−0.004,0.000
+Reading ability,Reads part,0.000,0.000,0.000,0.000
+Wealth quintile,Middle,0.005,0.048,0.000,0.000
+Wealth quintile,Poorer,0.000,0.000,0.000,0.000
+Wealth quintile,Poorest,0.062,0.152,0.048,0.023
+Wealth quintile,Richer,0.000,0.000,0.000,−0.032
+Wealth quintile,Richest,−0.122,−0.054,−0.187,0.000
+Place of residence,Rural,−0.099,−0.132,−0.094,−0.038
+Place of residence,Urban,0.099,0.132,0.094,0.038
+Marital status,In a union,0.000,0.000,0.000,0.000
+Marital status,Never married,−0.302,−0.319,−0.237,0.000
+Marital status,Separated,1.215,1.411,1.002,0.416
+Marital status,Widowed,−0.081,−0.071,−0.133,0.000
+Age at first union,15–17,0.093,0.017,0.014,−0.031
+Age at first union,18–20,0.000,0.000,0.000,0.000
+Age at first union,21+,−0.148,−0.039,−0.095,0.127
+Age at first union,"Implausible, 0",0.000,0.000,0.000,0.000
+Age at first union,Missing,0.091,0.000,0.000,0.000
+Age at first union,Not married,−0.302,−0.319,−0.237,0.000
+Age at first union,Under 15,0.196,0.140,0.000,0.000
+Children ever born,0,−0.053,0.000,−0.114,0.000
+Children ever born,1,0.024,0.039,0.000,0.000
+Children ever born,2,−0.106,−0.076,−0.030,0.000
+Children ever born,3,0.000,0.065,0.028,0.029
+Children ever born,4+,0.050,0.000,0.192,−0.059
+Pregnant at the interview,No,−0.064,−0.099,−0.051,−0.010
+Pregnant at the interview,Yes,0.063,0.098,0.050,0.010
+Work,Missing,−0.424,−0.167,−0.201,0.000
+Work,Not working,−0.279,−0.246,−0.321,0.000
+Work,Works for cash,0.002,0.103,0.001,0.108
+Work,"Works, no cash",0.000,0.000,0.000,0.000
+Say in household decisions,Missing,0.000,0.199,0.000,0.000
+Say in household decisions,None,0.106,0.061,0.017,0.000
+Say in household decisions,Not in a union,0.000,0.000,0.000,0.000
+Say in household decisions,One,0.235,0.258,0.304,0.014
+Say in household decisions,Three,−0.137,−0.204,−0.152,−0.024
+Say in household decisions,Two,0.095,0.034,0.055,0.000
+Agrees that a husband may beat his wife,0,−0.375,−0.356,−0.327,0.000
+Agrees that a husband may beat his wife,1–2,0.000,0.000,0.000,0.000
+Agrees that a husband may beat his wife,3–5,0.154,0.099,0.183,0.000
+Agrees that a husband may beat his wife,Missing,−0.050,−0.286,0.453,0.000
+Reads a newspaper,Missing,−0.267,0.147,−2.303,0.342
+Reads a newspaper,No,0.000,−0.084,0.000,0.000
+Reads a newspaper,Weekly,0.108,0.000,0.000,0.000
+Listens to the radio,Missing,0.463,0.575,0.821,0.000
+Listens to the radio,No,−0.044,0.000,0.000,0.000
+Listens to the radio,Weekly,0.000,0.000,0.000,0.000
+Watches television,Missing,0.459,−0.837,1.029,−0.524
+Watches television,No,0.000,0.000,0.000,0.000
+Watches television,Weekly,−0.016,0.004,0.000,0.009
+Permission to seek health care,Big problem,0.317,0.156,0.194,−0.005
+Permission to seek health care,Missing,0.000,0.000,0.000,0.000
+Permission to seek health care,No,−0.172,−0.147,−0.181,0.000
+Money for health care,Big problem,0.042,0.109,0.057,0.046
+Money for health care,Missing,0.000,0.000,0.000,0.000
+Money for health care,No,−0.022,−0.079,−0.030,−0.046
+Distance to a health facility,Big problem,0.000,0.000,0.000,0.000
+Distance to a health facility,Missing,0.000,0.000,0.000,0.000
+Distance to a health facility,No,0.000,0.000,0.000,0.000
+Going to a health facility alone,Big problem,0.087,0.080,0.056,0.000
+Going to a health facility alone,Missing,−0.053,0.000,0.000,0.000
+Going to a health facility alone,No,0.000,−0.050,−0.031,0.000
+Age difference from the husband or partner,1–4 older,0.017,0.054,0.000,0.000
+Age difference from the husband or partner,10+ older,0.108,0.087,0.043,0.000
+Age difference from the husband or partner,5–9 older,−0.005,0.000,0.000,0.000
+Age difference from the husband or partner,Missing,−0.209,−0.265,0.000,0.000
+Age difference from the husband or partner,Not in a union,0.000,0.000,0.000,0.000
+Age difference from the husband or partner,Same age or younger,0.000,−0.011,0.018,0.000
+Schooling of the husband or partner,Higher,−0.112,−0.217,−0.241,0.000
+Schooling of the husband or partner,Missing,−0.159,−0.108,−0.308,0.036
+Schooling of the husband or partner,None,0.111,0.054,0.041,0.000
+Schooling of the husband or partner,Not married,−0.302,−0.319,−0.237,0.000
+Schooling of the husband or partner,Primary,0.123,0.105,0.060,0.000
+Schooling of the husband or partner,Secondary,0.000,0.000,0.000,0.000
+Work of the husband or partner,Missing,0.148,−0.054,0.177,0.000
+Work of the husband or partner,Not married,−0.302,−0.319,−0.237,0.000
+Work of the husband or partner,Not working,0.000,0.013,0.075,0.000
+Work of the husband or partner,Working,0.000,0.000,0.000,0.000
+Survey,Afghanistan 2015,−0.335,−0.264,−0.306,−0.111
+Survey,India 2005–06,0.319,0.145,0.200,−0.128
+Survey,India 2015–16,0.120,0.000,−0.047,−0.277
+Survey,India 2019–21,0.049,−0.064,−0.114,−0.310
+Survey,Cambodia 2014,0.000,0.152,0.139,0.167
+Survey,Cambodia 2021–22,−0.668,−0.481,−0.453,0.000
+Survey,Myanmar 2015–16,−0.668,−0.600,−0.570,0.000
+Survey,Nepal 2011,0.947,0.648,0.618,−0.228
+Survey,Nepal 2016,0.000,0.000,0.000,−0.034
+Survey,Nepal 2022,0.181,0.268,0.280,0.000
+Survey,Papua New Guinea 2016–18,1.665,1.692,1.660,0.075
+Survey,Philippines 2008,0.000,0.000,0.000,0.000
+Survey,Philippines 2013,0.376,0.563,0.637,0.160
+Survey,Philippines 2017,0.237,0.475,0.494,0.186
+Survey,Philippines 2022,0.094,0.315,0.303,0.152
+Survey,Pakistan 2017–18,−0.203,0.000,−0.071,0.000
+Survey,Timor-Leste 2009–10,−0.844,−0.474,−0.555,0.000
+Survey,Timor-Leste 2016,−0.258,−0.257,−0.393,−0.167
+Intercept,,−2.272,−2.927,−2.941,0.031

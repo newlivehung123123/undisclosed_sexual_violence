@@ -1,6 +1,6 @@
 **Do AI Risk Models Miss Women Who Never Told Anyone About Sexual Violence? Evidence From 18 Surveys in Nine Asia-Pacific Countries**
 
-Hypotheses, tests and Python code for the paper of the same title, now in preparation. The hypotheses and the code were made public before the survey files were downloaded, and the repository holds no results yet.
+Hypotheses, tests and Python code for the paper of the same title, now in preparation. The hypotheses and the code were made public before the survey files were downloaded. The repository now also holds the aggregate results in `output/`, but no survey data.
 
 The study tests whether a risk model trained only on women who told someone about sexual violence gives a lower risk rank to women who never told anyone. The data are answers of women aged 15 to 49 to the violence questions of 18 Demographic and Health Surveys (DHS) in Afghanistan, Cambodia, India, Myanmar, Nepal, Pakistan, Papua New Guinea, the Philippines and Timor-Leste, collected between 2005 and 2022.
 
@@ -17,7 +17,7 @@ The DHS Program does not allow users to pass on the survey files, and the reposi
 - `code/outlines/` holds the country outlines for the map (Natural Earth, version 5.1.1, public domain).
 - `code/tripod_ai_items.csv` holds the items of the TRIPOD+AI reporting checklist (Collins et al., 2024, https://doi.org/10.1136/bmj-2023-078378), and `code/tripod_ai_where.csv` holds the place in the paper where each item is reported.
 - `code/tests/` holds the tests described below.
-- The scripts write the estimates to `output/tables/`, the tables of the paper and the supplementary materials to `output/tables/final/`, and the figures to `output/figures/` as PDF and PNG files. The three folders will be added after the analysis of the survey files.
+- The scripts write the estimates to `output/tables/`, the tables of the paper and the supplementary materials to `output/tables/final/`, and the figures to `output/figures/` as PDF and PNG files. All three folders are in the repository.
 
 **Software**
 
@@ -38,9 +38,15 @@ python3 code/step4_main.py bootstrap 1000
 python3 code/step5_checks.py 200
 python3 code/step6_trees.py forest
 python3 code/step6_trees.py boosting
+python3 code/step9_within_folds.py
+python3 code/step10_trees_bootstrap.py boosting 100 20
+python3 code/step10_trees_bootstrap.py forest 100 20
+python3 code/step11_india_random_telling.py 100
 python3 code/step7_tables.py
 python3 code/step8_figures.py
 ```
+
+Steps 9 to 11 are post hoc analyses. They were added on 1 January 2027, after the estimates were known, and run before the tables and figures of steps 7 and 8.
 
 The bootstrap saves its samples in pieces in `data/boot/`. A stopped run continues from the last saved piece, and a saved piece is used again only when the code, the settings and the data are unchanged.
 

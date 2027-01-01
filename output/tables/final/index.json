@@ -1,0 +1,246 @@
+{
+ "table_1": {
+  "title": "Surveys and women in the sample",
+  "note": "Percentages use the survey weight for the domestic violence questions. Formal sources are the police, lawyers, doctors and social services."
+ },
+ "table_2": {
+  "title": "Characteristics of women who told someone about violence and women who never told anyone",
+  "note": "The sample is women who experienced sexual violence. Each value is the average of the values in the nine countries. Difference is the value for women who never told anyone minus the value for women who told someone. SE is the standard error clustered by sampling unit within strata."
+ },
+ "table_3": {
+  "title": "Change in risk rank when the model learns from disclosed cases",
+  "note": "Risk rank runs from 0 to 100 within a country. Change is the rank in the disclosed-cases model minus the rank in the random-cases model. Holm-adjusted p-values for all nine countries are > .999 for H1 and > .999 for H2. Country p-values are not adjusted."
+ },
+ "table_4": {
+  "title": "Characteristics of women linked to the change in risk rank",
+  "note": "Coefficients from weighted least squares with an indicator for every survey. The outcome is the rank in the disclosed-cases model minus the rank in the random-cases model. SE is the bootstrap standard error. The regressions include 13,562 women who never told anyone and 10,350 women who told someone. Women without an answer on one of the seven characteristics are excluded (14 women who never told anyone and 21 women who told someone)."
+ },
+ "table_5": {
+  "title": "Risk rank of women who never told anyone, by model",
+  "note": "Gain is the average risk rank in the corrected model minus the average risk rank in the disclosed-cases model. SE is the bootstrap standard error. The Holm-adjusted p-value for H4 with 40% of women surveyed is > .999. The gain when telling is random is the average gain over 100 random selections of the women who told someone. The gain when telling is random can differ from zero, because the corrected model also learns from the survey answers of additional women. H4 is the gain minus the gain when telling is random. The correction helps women who never told anyone only if H4 is supported and the gain is also above zero. The model of women surveyed only learns from the answers of the 40% of women who were surveyed and from no disclosed case of any other woman."
+ },
+ "table_S1": {
+  "title": "Questions on violence and telling in the 18 surveys",
+  "note": "Yes marks a question in the data file of a survey."
+ },
+ "table_S2": {
+  "title": "Labels of the questions on violence and telling",
+  "note": "Labels are printed as they appear in the DHS data files. CS marks a question that a country added to the standard questionnaire."
+ },
+ "table_S3": {
+  "title": "Definitions of sexual violence, telling and the measures in the regression",
+  "note": "DHS variables are the names in the Individual Recode files."
+ },
+ "table_S4": {
+  "title": "Predictors in the risk models",
+  "note": "A missing answer has its own category. No predictor asks about violence that a woman experienced herself. The models also hold an indicator for every survey."
+ },
+ "table_S5": {
+  "title": "Number of women at every step",
+  "note": "Numbers are not weighted. In the Philippines 2008 survey, women who fought back and gave no source of help were not asked whether they had told anyone, and such women have no answer on telling. Women who sought help from a source that the data file does not record count as women who told someone."
+ },
+ "table_S6": {
+  "title": "Missing answers by characteristic and survey (%)",
+  "note": "The denominator is all women interviewed about violence in a survey."
+ },
+ "table_S7": {
+  "title": "Coded data compared with the tables of the DHS Program",
+  "note": "Percentages use survey weights. The columns headed DHS table hold values from the DHS Program indicator database, and the columns headed DHS definition were calculated from the data files. The DHS definition counts forced first intercourse as sexual violence and fighting back as seeking help, and the study does neither. Forced first intercourse was asked about in Nepal 2011, the Philippines 2008 and Timor-Leste 2009–10. The DHS table for sexual violence only in Nepal 2011 excludes women whose only answer concerned forced first intercourse. In the columns for the study, women with sexual violence but no answer on telling someone count as women without sexual violence, and Table 1 of the paper excludes the women without an answer. An empty entry means that the DHS Program gives no value."
+ },
+ "table_S8": {
+  "title": "Prediction error in five-fold cross-validation for every penalty",
+  "note": "Values are the average logistic loss for women in the cross-validation group that was not used for training. A smaller value means a more accurate prediction. The penalty is a weighted average of the sum of absolute coefficients and the sum of squared coefficients."
+ },
+ "table_S9": {
+  "title": "Coefficients of the models fitted to all women",
+  "note": "Coefficients are in log odds. The elastic-net penalty moves coefficients towards zero, so every category of a predictor has a coefficient and no category is a reference. In the surveys of India 2015–16 and 2019–21, 14 women had an implausible age at first union of 0. The random-cases column comes from one random draw."
+ },
+ "table_S10": {
+  "title": "Predicted and observed shares of women in tenths of predicted probability",
+  "note": "The observed share is the share of women with sexual violence for the all-cases model and the share of women with disclosed sexual violence for the disclosed-cases model. The first tenth has the lowest predicted probability."
+ },
+ "table_S11": {
+  "title": "Accuracy of the models in ranking women, by country and model",
+  "note": "Values are areas under the receiver operating characteristic curve (AUC). The AUC is the probability that a woman who experienced sexual violence has a higher predicted risk than a woman who did not. A value of 0.5 is no better than chance."
+ },
+ "table_S12": {
+  "title": "Average risk rank of women who never told anyone, by country and model",
+  "note": "The risk rank runs from 0 for the lowest predicted risk in a country to 100 for the highest."
+ },
+ "table_S13": {
+  "title": "Average risk rank of women who told someone, by country and model",
+  "note": "The risk rank runs from 0 for the lowest predicted risk in a country to 100 for the highest."
+ },
+ "table_S14": {
+  "title": "Women who never told anyone found when 10% of women are flagged, %, by country and model",
+  "note": "Flagged women are the 10% of women in a country with the highest predicted risk."
+ },
+ "table_S15": {
+  "title": "Women who never told anyone found when 20% of women are flagged, %, by country and model",
+  "note": "Flagged women are the 20% of women in a country with the highest predicted risk."
+ },
+ "table_S16": {
+  "title": "Women who told someone found when 10% of women are flagged, %, by country and model",
+  "note": "Flagged women are the 10% of women in a country with the highest predicted risk."
+ },
+ "table_S17": {
+  "title": "Women who told someone found when 20% of women are flagged, %, by country and model",
+  "note": "Flagged women are the 20% of women in a country with the highest predicted risk."
+ },
+ "table_S18": {
+  "title": "All six hypothesis tests",
+  "note": "Estimates are differences in risk rank on a scale from 0 to 100. SE is the standard error and CI the confidence interval from bootstrap samples of primary sampling units. The Holm adjustment is for six tests. The p-value for telling at random compares the estimate with 100 estimates obtained when telling is assigned at random. The p-value is two-sided and equals (1 + k)/101, where k is the number of random estimates that are at least as far from the average of the 100 random estimates as the estimate in the table. With 100 selections, the smallest possible p-value is .0099 before and .059 after the Holm adjustment. A hypothesis is supported when the Holm-adjusted p-value is below 0.05 and the estimate has the expected sign."
+ },
+ "table_S19": {
+  "title": "Statistical power calculated before the data were opened",
+  "note": "A simulated data set supports a hypothesis when the Holm-adjusted p-value is below 0.05 and the estimate has the expected sign. When women do not differ in telling someone, 0 of 20 simulated data sets have at least one statistically significant result."
+ },
+ "table_S20": {
+  "title": "Change in the risk rank of women who never told anyone, by characteristic and country",
+  "note": "Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Standard errors are in parentheses. An empty entry means that the survey interviewed no women with the characteristic about violence."
+ },
+ "table_S21": {
+  "title": "Change in the share of women found when 10% of women are flagged",
+  "note": "Change is the share in the disclosed-cases model minus the share in the random-cases model, in percentage points. Standard errors are in parentheses. The p-values are not adjusted for multiple testing."
+ },
+ "table_S22": {
+  "title": "Change in the share of women found when 20% of women are flagged",
+  "note": "Change is the share in the disclosed-cases model minus the share in the random-cases model, in percentage points. Standard errors are in parentheses. The p-values are not adjusted for multiple testing."
+ },
+ "table_S23": {
+  "title": "Gain in the risk rank of women who never told anyone above the gain when telling is random, by country",
+  "note": "Gain is the risk rank in the corrected model minus the risk rank in the disclosed-cases model. Every number is the gain minus the average gain when the women who told someone are selected at random. Standard errors are in parentheses. H4 is the test for all nine countries with 40% of women surveyed."
+ },
+ "table_S24": {
+  "title": "Gain in the share of never-told women found when 10% of women are flagged",
+  "note": "Gain is the share in the corrected model minus the share in the disclosed-cases model, in percentage points. Standard errors are in parentheses."
+ },
+ "table_S25": {
+  "title": "Gain in the share of never-told women found when 20% of women are flagged",
+  "note": "Gain is the share in the corrected model minus the share in the disclosed-cases model, in percentage points. Standard errors are in parentheses."
+ },
+ "table_S26": {
+  "title": "Estimates when telling is assigned at random",
+  "note": "In every random draw, the number of women who told someone in a survey and cross-validation group is the observed number, and the women are selected at random from all women with sexual violence. The mean gain can differ from zero, because the corrected model also learns from the survey answers of additional women. H4 is the gain in the paper minus the mean gain in the last row."
+ },
+ "table_S27": {
+  "title": "Women who never told anyone, by the share of women surveyed for the correction",
+  "note": "Values are averages over random selections of the surveyed women, with standard deviations in parentheses. With 100% of women surveyed, no random selection is made."
+ },
+ "table_S28": {
+  "title": "All six estimates in every sensitivity check",
+  "note": "Bootstrap standard errors are in parentheses, from 1,000 bootstrap samples for the estimates in the paper and for the two rows with random forests and gradient-boosted trees, and from 200 bootstrap samples for the other sensitivity checks. In the two rows with random forests and gradient-boosted trees, the trees are not trained again in the bootstrap samples, and the standard errors exclude the variation between trained models. Table S67 shows standard errors from bootstrap samples in which the trees are trained again. The estimates are differences in risk rank on a scale from 0 to 100. H1, H2, H3a, H3b and H3c are expected to be negative and H4 is expected to be positive."
+ },
+ "table_S29": {
+  "title": "Sensitivity check, women with sexual violence only",
+  "note": "Women who experienced physical violence as well as sexual violence are excluded from the cases, because DHS surveys ask about telling once for all types of violence. The sample has 341,107 women, 4,813 women with sexual violence and 1,215 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S30": {
+  "title": "Sensitivity check, sexual violence by a husband or partner only",
+  "note": "The sample is women who were ever in a union, and sexual violence by any other person is not counted. The sample has 297,598 women, 20,947 women with sexual violence and 8,638 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S31": {
+  "title": "Sensitivity check, sexual violence by a husband or partner, questions asked in all 18 surveys",
+  "note": "Sexual violence is measured only with variables D105H and D105I, which every survey includes. The sample has 295,638 women, 18,987 women with sexual violence and 7,788 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S32": {
+  "title": "Sensitivity check, telling a formal source",
+  "note": "Disclosed cases are women who sought help from the police, a lawyer, a doctor or a social service organisation. Never told anyone means in this table that a woman did not tell a formal source, and most of the women told a relative or a friend or told nobody. The sample has 360,241 women, 23,947 women with sexual violence and 755 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S33": {
+  "title": "Sensitivity check, telling a formal source, India alone",
+  "note": "Disclosed cases are women in the three surveys of India who sought help from the police, a lawyer, a doctor or a social service organisation. Never told anyone means in this table that a woman did not tell a formal source. The sample has 235,633 women, 15,280 women with sexual violence and 336 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S34": {
+  "title": "Sensitivity check, latest survey of every country",
+  "note": "The sample is the most recent survey of every country. The sample has 143,008 women, 9,161 women with sexual violence and 4,058 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S35": {
+  "title": "Sensitivity check, India alone",
+  "note": "The sample is the three surveys of India. The sample has 235,633 women, 15,280 women with sexual violence and 5,696 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S36": {
+  "title": "Sensitivity check, all countries except India",
+  "note": "The three surveys of India are excluded. The sample has 124,608 women, 8,667 women with sexual violence and 4,675 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S37": {
+  "title": "Sensitivity check, countries weighted by population",
+  "note": "The weight of a country is proportional to the number of women aged 15–49 in the World Bank population data. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S38": {
+  "title": "Sensitivity check, women who never told anyone excluded from training",
+  "note": "The disclosed-cases model learns from disclosed cases and women without sexual violence. Women who never told anyone are excluded from training and still receive a risk rank. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S39": {
+  "title": "Sensitivity check with random forests",
+  "note": "A random forest replaces the elastic-net logistic regression in all models. The forests are not fitted again in the bootstrap samples, and the standard errors therefore exclude the variation that comes from training. Table S67 reports standard errors from forests trained again in every bootstrap sample. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S40": {
+  "title": "Sensitivity check with gradient-boosted trees",
+  "note": "Gradient-boosted trees replace the elastic-net logistic regression in all models. The trees are not fitted again in the bootstrap samples, and the standard errors therefore exclude the variation that comes from training. Table S67 reports standard errors from trees trained again in every bootstrap sample. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S41": {
+  "title": "Sensitivity check with three more characteristics",
+  "note": "The models also use alcohol use and controlling behaviour of the husband or partner and whether the father of a woman beat her mother. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S42": {
+  "title": "Sensitivity check, training on eight countries and testing on the ninth",
+  "note": "The models for a country are trained on the other eight countries and hold no survey indicators. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S43": {
+  "title": "Gain in the risk rank of women who never told anyone above the gain when telling is random, for six corrections",
+  "note": "All corrections use a survey of 40% of women. Every number is the gain minus the average gain when the women who told someone are selected at random. Weights only gives disclosed cases a weight equal to the inverse of the estimated probability of telling and does not use the survey answers as training cases. Survey answers and disclosed cases, no weights, adds the answers of surveyed women to the disclosed cases. Survey answers only learns from the surveyed women and from no disclosed case of any other woman. Bootstrap standard errors are in parentheses."
+ },
+ "table_S44": {
+  "title": "TRIPOD+AI checklist",
+  "note": "TRIPOD+AI is a reporting guideline for prediction models that use regression or machine learning (Collins et al., 2024)."
+ },
+ "table_S56": {
+  "title": "Starting risk rank of women who never told anyone, by characteristic",
+  "note": "The starting risk rank is the average risk rank in the random-cases model. Change is the risk rank in the disclosed-cases model minus the starting risk rank. A group with a starting risk rank close to 100 can gain only a few points. Standard errors are in parentheses."
+ },
+ "table_S57": {
+  "title": "Characteristics linked to the change in risk rank and to the change in log odds",
+  "note": "The outcome in the first three columns is the change in risk rank. The outcome in the last three columns is the change in the log odds of the predicted risk, which has no upper limit. Both regressions use women who never told anyone and an indicator for every survey. SE is the bootstrap standard error, and the p-values are not adjusted."
+ },
+ "table_S58": {
+  "title": "Sensitivity check with a penalty ten times smaller",
+  "note": "The penalties of the risk models and of the model of telling are one tenth of the penalties chosen by cross-validation. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S59": {
+  "title": "Sensitivity check with a penalty ten times larger",
+  "note": "The penalties of the risk models and of the model of telling are ten times the penalties chosen by cross-validation. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S61": {
+  "title": "Sensitivity check, random cases selected within type of violence",
+  "note": "The random cases are selected separately among women with sexual violence only and among women with both sexual and physical violence. The two models therefore have the same number of cases of either type in every survey and fold. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S62": {
+  "title": "Sensitivity check, models without marital status",
+  "note": "The models exclude the six predictors that show whether a woman is married, which are marital status, age at first union, the final say in household decisions, and the age, the schooling and the work of the husband or partner. The sample has 360,241 women, 23,947 women with sexual violence and 10,371 disclosed cases. Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. Difference is the change for women who never told anyone minus the change for women who told someone. Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. H4 is the gain minus the average gain when the women who told someone are selected at random. Bootstrap standard errors are in parentheses. The standard errors for surveys of 10% and 20% of women use 200 bootstrap samples."
+ },
+ "table_S60": {
+  "title": "Gain after the correction compared with the gain when telling is random, by country",
+  "note": "Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model, with 40% of women surveyed. The gain when telling is random repeats the correction after the women who told someone are selected at random. Standard errors are in parentheses, and the p-values are not adjusted."
+ },
+ "table_S63": {
+  "title": "Characteristics linked to telling someone, women with sexual violence",
+  "note": "Coefficients from weighted least squares with an indicator for every survey, in percentage points. The outcome is 100 for a woman who told someone and 0 for a woman who never told anyone. The regression includes 23,912 women with sexual violence, and 35 women without an answer on one of the seven characteristics are excluded. One characteristic at a time means that the regression has the characteristic and the survey indicators, and also the indicators of marital status when the characteristic is no say in household decisions. SE is the bootstrap standard error, and the p-values are not adjusted."
+ },
+ "table_S64": {
+  "title": "Strata and primary sampling units in the 18 surveys",
+  "note": "Strata are taken from variable V022, from variable V023 when V022 is empty or has a single value, and from region and urban or rural residence when neither variable gives more than one stratum. Strata with one primary sampling unit are joined to one stratum within the survey before the bootstrap samples are drawn. The columns “data file” count all women in the file, women outside the violence module included, and the columns “report” hold the totals in the final report of the survey (see Table S47). Women are the women interviewed, and primary sampling units are the units with completed fieldwork. An empty entry means that I found no total in the final report. The numbers of women in Afghanistan in 2015 and Timor-Leste in 2016 come from the DHS Program (ICF, 2026) instead of the final reports. The columns “violence module” count only women in the violence module."
+ },
+ "table_S65": {
+  "title": "Gain of women who never told anyone, for every correction and share of women surveyed",
+  "note": "Gain is the risk rank of women who never told anyone in the corrected model minus the rank in the disclosed-cases model. The gain when telling is random repeats the correction after the women who told someone are selected at random. Gain in women found is the share of never-told women who are flagged by the corrected model minus the share who are flagged by the disclosed-cases model, in percentage points. Bootstrap standard errors are in parentheses."
+ },
+ "table_S66": {
+  "title": "Six estimates with risk ranks within a cross-validation group, post hoc analysis",
+  "note": "Rank within country is the risk rank of Table S18. Rank within group compares a woman only with women of her country who belong to the same cross-validation group. SE is the standard error and CI the confidence interval from 1,000 bootstrap samples for ranks within country and from 200 bootstrap samples for ranks within group. The p-values are not adjusted. The last column is the average of 100 estimates with ranks within group when the women who told someone are selected at random, with the standard error of the average in parentheses. The test of H4 already subtracts the average gain when telling is random, and the last column is, therefore, empty for H4."
+ },
+ "table_S67": {
+  "title": "Estimates of the tree models with standard errors, post hoc analysis",
+  "note": "Change is the risk rank in the disclosed-cases model minus the risk rank in the random-cases model. H3a, H3b and H3c are the coefficients of Equation 2 in the manuscript. H3a, therefore, controls for the other characteristics and differs from the change for women in a union minus the change for separated or divorced women. SE is the standard error and CI is the confidence interval, from 1,000 bootstrap samples for the elastic net and 100 bootstrap samples for the tree models. The trees are trained again in every bootstrap sample. The p-values are not adjusted. The average when telling is random treats every random selection of cases as if the selected women had told someone, with 100 selections for the elastic net and 20 selections for the tree models, and the standard error of the average is in parentheses. The estimates of the tree models average over 20 random selections of cases, and the estimates in Tables S39 and S40 average over 10 random selections."
+ }
+}

@@ -75,7 +75,8 @@ class Study:
         self.dw = d["dweight"].to_numpy(float) if weights != "population" else d["popweight"].to_numpy(float)
         self.w = self.balance(self.dw)
         self.iv = np.where(self.V)[0]
-        self.ZV, self.foldV = self.Z[self.iv], self.fold[self.iv]
+        self.foldV = self.fold[self.iv]
+        self.X, self.XV = enet.Groups(self.Z), enet.Groups(self.Z[self.iv])
         u = self.f[self.iv] * self.K + self.foldV
         self.within = within
         if within is not None:                           # random cases also selected separately within this 0/1 column
@@ -124,17 +125,17 @@ class Study:
         if boot and old is not None:
             # start from the full-sample solution plus the movement of the related model in this bootstrap sample
             b0, b, H, _ = old
-            sd = enet.spread(self.Z, w / w[tr].sum(), tr, self.k)      # as in a complete refit
+            sd = enet.spread(self.X, w / w[tr].sum(), tr, self.k)      # as in a complete refit
             m = self.moved.get((family, j), (0.0, 0.0))
-            b0, b, _ = enet.fit(self.Z, y, w, tr, self.k, self.lam, self.a, start=(b0 + m[0], b + m[1]), H=H, sd=sd,
+            b0, b, _ = enet.fit(self.X, y, w, tr, self.k, self.lam, self.a, start=(b0 + m[0], b + m[1]), H=H, sd=sd,
                                 tol=1e-6, step_tol=3e-3)
             self.moved[(key, j)] = (b0 - old[0], b - old[1])
         elif near is not None:
-            sd, H = enet.spread(self.Z, w / w[tr].sum(), tr, self.k), near[2]
-            b0, b, _ = enet.fit(self.Z, y, w, tr, self.k, self.lam, self.a, start=near[:2], H=H, sd=sd)
+            sd, H = enet.spread(self.X, w / w[tr].sum(), tr, self.k), near[2]
+            b0, b, _ = enet.fit(self.X, y, w, tr, self.k, self.lam, self.a, start=near[:2], H=H, sd=sd)
         else:
-            sd = enet.spread(self.Z, w / w[tr].sum(), tr, self.k)
-            b0, b, H = enet.fit(self.Z, y, w, tr, self.k, self.lam, self.a, sd=sd, start=None if old is None else old[:2])
+            sd = enet.spread(self.X, w / w[tr].sum(), tr, self.k)
+            b0, b, H = enet.fit(self.X, y, w, tr, self.k, self.lam, self.a, sd=sd, start=None if old is None else old[:2])
         if not boot:
             self.cache[(key, j)] = (b0, b, H, sd)
         self.now[(key, j)] = (b0, b)                       # the latest fit, also inside a bootstrap sample
@@ -152,7 +153,7 @@ class Study:
         """Probability of telling for every woman, learned from surveyed women who reported violence."""
         tr = surv[self.iv] & (self.foldV != j)
         old = self.cache.get((key, j))
-        b0, b, _ = enet.fit(self.ZV, told[self.iv].astype(float), w[self.iv], tr, self.k, self.lam_e, self.a_e, start=old)
+        b0, b, _ = enet.fit(self.XV, told[self.iv].astype(float), w[self.iv], tr, self.k, self.lam_e, self.a_e, start=old)
         if not boot:
             self.cache[(key, j)] = (b0, b)
         return 1 / (1 + np.exp(-enet.predict(self.Z, b0, b)))
@@ -210,8 +211,9 @@ class Study:
 
     def ranks(self, s, w):
         """Weighted percentile, 0 to 100, among women in the same country."""
-        r = np.empty(len(s), np.float32)
+        r = np.zeros(len(s), np.float32)
         for i in self.byg:
+            i = i[w[i] > 0]                                    # a bootstrap sample excludes some women
             o = i[np.argsort(s[i], kind="stable")]
             c = np.cumsum(w[o])
             r[o] = (c - w[o] / 2) / c[-1] * 100
@@ -370,6 +372,7 @@ class Study:
 
 
 def replicate(study, b, **kw):
+    study.moved = {}
     w = study.boot_weights(np.random.default_rng([C.SEED, 11, b]))
     return study.statistics(study.run(w, boot=True, **kw), w)
 

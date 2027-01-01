@@ -1,0 +1,11 @@
+Correction,Women surveyed,Gain,Gain when telling is random,Gain above random telling,"Gain in women found, 10% flagged","Gain in women found, 20% flagged"
+Correction in the paper,40%,0.26 (0.51),0.23,0.04 (0.63),0.8 (1.0),1.4 (1.4)
+Correction in the paper,20%,−0.24 (0.51),−0.16,−0.08 (0.74),0.5 (1.1),0.8 (1.4)
+Correction in the paper,10%,−0.77 (0.70),−0.74,−0.03 (0.93),−0.2 (1.2),−0.3 (1.6)
+"Survey answers only, no disclosed cases",40%,−0.18 (0.70),−0.12,−0.07 (0.80),1.0 (1.2),1.2 (1.6)
+"Survey answers only, no disclosed cases",20%,−1.06 (0.70),−1.04,−0.02 (0.93),0.2 (1.4),0.1 (1.8)
+"Survey answers only, no disclosed cases",10%,−2.52 (0.82),−2.30,−0.22 (0.91),−1.0 (1.4),−1.2 (1.9)
+Weights only,40%,0.28 (0.38),0.22,0.06 (0.55),0.4 (0.9),1.2 (1.1)
+"Survey answers and disclosed cases, no weights",40%,0.39 (0.41),0.40,−0.01 (0.56),0.6 (0.9),1.7 (1.1)
+"Unbiased risk estimator (Bekker et al., 2020)",40%,0.18 (0.41),0.11,0.07 (0.61),0.2 (0.9),1.0 (1.2)
+"Constant probability of telling (Elkan and Noto, 2008)",40%,−0.13 (0.36),−0.03,−0.10 (0.44),0.2 (0.7),0.5 (1.1)

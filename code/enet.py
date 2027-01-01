@@ -11,6 +11,10 @@ The function minimises
 where s is the weighted standard deviation of a column, so that the penalty is
 the same as with standardised predictors. The intercept has no penalty.
 test_enet.py compares the solution with scikit-learn.
+
+For speed, the predictors are combined in small groups. A group has one table
+entry for every combination of categories, so the sum of the coefficients of a
+woman needs one look-up per group.
 """
 import numpy as np
 from numba import njit
@@ -26,11 +30,47 @@ def _eta(Z, b0, b, out):
         out[i] = s
 
 
+class Groups:
+    """The matrix Z with the predictors combined in groups of at most `limit` combinations of categories."""
+
+    def __init__(self, Z, limit=600):
+        lo, size = Z.min(0), Z.max(0) - Z.min(0) + 1
+        groups, now, n = [], [], 1
+        for j in range(Z.shape[1]):
+            if now and n * size[j] > limit:
+                groups.append(now)
+                now, n = [], 1
+            now.append(j)
+            n *= size[j]
+        groups.append(now)
+        self.Z, codes, self.parts, first = Z, [], [], 0
+        for js in groups:
+            shape = [int(size[j]) for j in js]
+            n = int(np.prod(shape))
+            codes.append(np.ravel_multi_index([Z[:, j] - lo[j] for j in js], shape) + first)
+            entry = np.arange(first, first + n)
+            for j, c in zip(js, np.unravel_index(np.arange(n), shape)):
+                self.parts.append((entry, c + lo[j]))    # table entries and the column of predictor j in each
+            first += n
+        self.n = first
+        self.code = np.column_stack(codes).astype(np.uint16 if first < 65536 else np.int32)
+
+    def table(self, b):
+        """Sum of the coefficients for every combination of categories."""
+        t = np.zeros(self.n)
+        for entry, col in self.parts:
+            t[entry] += b[col]
+        return t
+
+    def columns(self, t, k):
+        """Totals by combination of categories turned into totals by column."""
+        return sum(np.bincount(col, weights=t[entry], minlength=k) for entry, col in self.parts)
+
+
 @njit(cache=True, fastmath=True)
-def _grad(Z, y, w, b0, b, use, g):
-    """Weighted gradient and log loss over the women with use = 1."""
-    n, m = Z.shape
-    g[:] = 0.0
+def _pass(code, y, w, b0, t, use, g):
+    """Weighted gradient by combination of categories and log loss over the women with use = 1."""
+    n, m = code.shape
     g0 = 0.0
     loss = 0.0
     for i in range(n):
@@ -39,14 +79,36 @@ def _grad(Z, y, w, b0, b, use, g):
             continue
         s = b0
         for j in range(m):
-            s += b[Z[i, j]]
-        p = 1.0 / (1.0 + np.exp(-s))
+            s += t[code[i, j]]
+        e = np.exp(-abs(s))
+        if s > 0:
+            p = 1.0 / (1.0 + e)
+            loss += wi * (np.log1p(e) + (1.0 - y[i]) * s)
+        else:
+            p = e / (1.0 + e)
+            loss += wi * (np.log1p(e) - y[i] * s)
         r = wi * (p - y[i])
         g0 += r
-        loss += wi * ((np.log1p(np.exp(-s)) if s > 0 else np.log1p(np.exp(s)) - s) + (1.0 - y[i]) * s)
         for j in range(m):
-            g[Z[i, j]] += r
+            g[code[i, j]] += r
     return g0, loss
+
+
+def _grad(Z, y, w, b0, b, use, g):
+    """Weighted gradient and log loss over the women with use = 1."""
+    t = np.zeros(Z.n)
+    g0, loss = _pass(Z.code, y, w, b0, Z.table(b), use, t)
+    g[:] = Z.columns(t, len(b))
+    return g0, loss
+
+
+@njit(cache=True)
+def _totals(code, w, use, t):
+    n, m = code.shape
+    for i in range(n):
+        if use[i] and w[i] != 0.0:
+            for j in range(m):
+                t[code[i, j]] += w[i]
 
 
 @njit(cache=True, fastmath=True)
@@ -118,11 +180,10 @@ def _solve(H, g, g0, b, l1, l2, d, sweeps, tol):
 
 def spread(Z, w, use, k):
     """Weighted standard deviation of every column."""
-    m = np.zeros(k)
-    ww = np.where(use, w, 0.0)
-    for j in range(Z.shape[1]):
-        m += np.bincount(Z[:, j], weights=ww, minlength=k)
-    m /= ww.sum()
+    Z = Z if isinstance(Z, Groups) else Groups(Z)
+    t = np.zeros(Z.n)
+    _totals(Z.code, w, use, t)
+    m = Z.columns(t, k) / w[use].sum()
     return np.sqrt(np.clip(m * (1 - m), 0, None))
 
 
@@ -136,6 +197,7 @@ def fit(Z, y, w, use, k, lam, a, start=None, H=None, sd=None, max_iter=60, tol=1
     With H given, the second derivatives stay fixed and only gradients are
     recomputed. The solution is the same, because the gradient sets the solution.
     """
+    Z = Z if isinstance(Z, Groups) else Groups(Z)
     y = y.astype(np.float64)
     W = float(w[use].sum())
     w = w / W
@@ -156,7 +218,7 @@ def fit(Z, y, w, use, k, lam, a, start=None, H=None, sd=None, max_iter=60, tol=1
     f = _objective(loss, b, l1, l2)
     for it in range(max_iter):
         if not fixed and it < 12:
-            _hess(Z, w, b0, b, use, HH)
+            _hess(Z.Z, w, b0, b, use, HH)
         _solve(HH, g, g0, b, l1, l2, d, 500, 1e-8)
         step, ok = 1.0, False
         for _ in range(12):

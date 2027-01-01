@@ -1,0 +1,10 @@
+Measure,DHS variables,Definition
+Sexual violence by a husband or partner,"D105H, D105I, D105K, D130B","Ever physically forced to have sexual intercourse, or ever forced to perform another sexual act, by the current, most recent or an earlier husband or partner. D105K counts only when the label in the survey file describes a forced sexual act"
+Sexual violence by another person,"D124, D125",Ever forced to have sexual intercourse or to perform a sexual act by a person other than a husband or partner
+Sexual violence,All variables above,Yes when a woman reported either form of sexual violence
+Told someone,"D119 series, D128","Yes when a woman sought help from any person or service, or told any person, family and friends included. Fighting back is not counted"
+Told a formal source,"D119XB, D119XE, D119XG, D119XH","Yes when a woman sought help from a social service organisation, the police, a lawyer or a doctor. Help from a source that the data file does not record is not counted. Local sources that only some surveys record are not counted either, namely village chiefs (Cambodia 2021–22), government officials (Philippines 2008), barangay (village) centres (Philippines 2022), and safe homes and judicial committees (Nepal 2022). With the local sources, the percentage in Table 1 of the paper would be 14.3% instead of 6.8% in Cambodia 2021–22, 9.0% instead of 6.7% in the Philippines 2008, 10.0% instead of 6.8% in the Philippines 2022 and 3.1% instead of 2.6% in Nepal 2022"
+Never told anyone,"D119 series, D128",Yes when a woman who experienced sexual violence neither sought help nor told any person
+Sexual violence only,"D105A–D105G, D105J, D115Y, D118Y, D130A",Yes when a woman reported sexual violence and no physical violence by any person
+Paid work for cash in the past 12 months,"V731, V741",Yes when a woman worked in the past 12 months and was paid in cash or in cash and kind
+No say in household decisions,"V743A, V743B, V743D",Yes when a woman in a union makes none of three decisions alone or jointly

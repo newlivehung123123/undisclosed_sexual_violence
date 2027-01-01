@@ -1,0 +1,19 @@
+file,women_file,women_report,units_file,units_report,strata_V022,strata_V023,strata_region_residence,source,strata_file,strata_report,women_check,units_check,strata_check
+AFIR71,29461,29461,956,,63,63,64,V022,63,,same,not in the report,not in the report
+KHIR73,17578,17578,611,611.0,38,38,38,V022,38,38.0,same,same,same
+KHIR82,19496,19496,709,709.0,49,49,49,V022,49,49.0,same,same,same
+IAIR52,124385,124385,3850,,73,29,58,V022,73,,same,not in the report,not in the report
+IAIR74,699686,699686,28521,28522.0,2514,2514,72,V022,2514,,same,different,not in the report
+IAIR7E,724115,724115,30161,30198.0,2710,2710,72,V022,2710,,same,different,not in the report
+MMIR71,12885,12885,441,441.0,30,30,30,V022,30,30.0,same,same,same
+NPIR61,12674,12674,289,289.0,25,13,6,V022,25,25.0,same,same,same
+NPIR7H,12862,12862,383,383.0,14,14,14,V022,14,14.0,same,same,same
+NPIR82,14845,14845,476,476.0,14,14,14,V022,14,14.0,same,same,same
+PKIR71,15068,15068,561,561.0,16,16,16,V022,16,16.0,same,same,same
+PGIR71,15198,15198,765,767.0,43,43,8,V022,43,43.0,same,different,same
+PHIR52,13594,13594,792,794.0,365,1,33,V022,365,,same,different,not in the report
+PHIR61,16155,16155,800,800.0,33,33,33,V022,33,,same,same,not in the report
+PHIR71,25074,25074,1248,1250.0,117,117,33,V022,117,117.0,same,different,same
+PHIR82,27821,27821,1247,1247.0,117,117,33,V022,117,117.0,same,same,same
+TLIR61,13137,13137,455,455.0,26,26,26,V022,26,26.0,same,same,same
+TLIR71,12607,12607,455,,26,26,26,V022,26,,same,not in the report,not in the report

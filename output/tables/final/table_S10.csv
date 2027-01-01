@@ -1,0 +1,21 @@
+Model,Tenth of predicted probability,"Predicted, %","Observed, %"
+All cases,1,1.16,1.23
+All cases,2,2.43,2.59
+All cases,3,3.50,3.06
+All cases,4,4.35,3.86
+All cases,5,5.16,4.93
+All cases,6,6.03,6.06
+All cases,7,7.06,6.77
+All cases,8,8.40,8.34
+All cases,9,10.46,11.21
+All cases,10,24.61,24.93
+Disclosed cases,1,0.58,0.59
+Disclosed cases,2,1.12,1.08
+Disclosed cases,3,1.54,1.29
+Disclosed cases,4,1.89,1.46
+Disclosed cases,5,2.22,2.17
+Disclosed cases,6,2.58,2.52
+Disclosed cases,7,3.01,2.55
+Disclosed cases,8,3.54,3.80
+Disclosed cases,9,4.37,4.37
+Disclosed cases,10,12.01,12.48
